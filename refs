@@ -10049,7 +10049,7 @@ https://live05.wecile.app/live/87379114.m3u8
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
 
-#EXTINF:-1 tvg-id="AFC CHAMPIONS LEAGUE ELITE" group-title="LIVE HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gsbq4k1719686780.png", 17:00 WIB |POHANG STEELERS VS SHANGHAI PORT - AFC CHAMPIONS LEAGUE ELITE| 
+#EXTINF:-1 tvg-id="AFC CHAMPIONS LEAGUE ELITE" group-title="EVENT 01/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gsbq4k1719686780.png", 17:00 WIB |POHANG STEELERS VS SHANGHAI PORT - AFC CHAMPIONS LEAGUE ELITE| 
 http://tv.cloudcdn.me:80/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 
 #EXTINF:-1 group-title="EVENT 01/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gsbq4k1719686780.png", 17:00 WIB |POHANG STEELERS VS SHANGHAI PORT - AFC CHAMPIONS LEAGUE ELITE|
@@ -10057,27 +10057,30 @@ http://tv.cloudcdn.me:80/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:0
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
 
-#EXTINF:-1 tvg-id="AFC CHAMPIONS LEAGUE ELITE" group-title="LIVE HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gsbq4k1719686780.png", 17:00 WIB |KASHIMA REYSOL VS - CONG AN HANOI - AFC CHAMPIONS LEAGUE ELITE| SERVER 1 rev
+#EXTINF:-1 tvg-id="AFC CHAMPIONS LEAGUE ELITE" group-title="EVENT 01/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gsbq4k1719686780.png", 17:00 WIB |KASHIMA REYSOL VS - CONG AN HANOI - AFC CHAMPIONS LEAGUE ELITE| SERVER 1 rev
 https://live05.wecile.app/live/33982309.m3u8
 
-#EXTINF:-1 tvg-id="AFC CHAMPIONS LEAGUE ELITE" group-title="LIVE HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gsbq4k1719686780.png", 17:00 WIB |KASHIMA REYSOL VS - CONG AN HANOI - AFC CHAMPIONS LEAGUE ELITE| SERVER 2
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=82dfca238e8c4b430a3269db71965db9:a00b28caf4ac628e77a553d440c0ddca
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:-1 tvg-id="AFC CHAMPIONS LEAGUE ELITE" group-title="EVENT 01/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gsbq4k1719686780.png", 17:00 WIB |KASHIMA REYSOL VS - CONG AN HANOI - AFC CHAMPIONS LEAGUE ELITE| SERVER 1 rev
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="AFC CHAMPIONS LEAGUE ELITE" group-title="EVENT 01/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gsbq4k1719686780.png", 19:15 WIB |BURIRAM UNITED VS KYOTO SANGA - AFC CHAMPIONS LEAGUE ELITE| 
-https://sw.run/CAMPWIKI-STARTING-SOON-HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
 
 -------
 
 #EXTINF:-1 tvg-id="AFC CHAMPIONS LEAGUE ELITE" group-title="EVENT 01/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gsbq4k1719686780.png", 19:15 WIB |BEIJING GUOAN VS RATCHABURI - AFC CHAMPIONS LEAGUE ELITE| 
-https://sw.run/CAMPWIKI-STARTING-SOON-HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
 
 #EXTINF:-1 tvg-id="AFC CHAMPIONS LEAGUE ELITE" group-title="EVENT 01/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gsbq4k1719686780.png", 19:15 WIB |JOHOR DT VS DAEJEON CITIZEN - AFC CHAMPIONS LEAGUE ELITE| 
-https://sw.run/CAMPWIKI-STARTING-SOON-HD
-
-
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
 
 
 
@@ -10086,7 +10089,30 @@ https://sw.run/CAMPWIKI-STARTING-SOON-HD
 #EXTINF:-1 group-logo="https://github.com/sinatra846/iptv-assets-/blob/main/Black%20and%20Dark%20Space%20Photo%20YouTube%20Thumbnail_20260424_222744_0000.png?raw=true", LIVE EVENT
 
 
+#EXTINF:-1 tvg-id="COPA DEL REY SPANYOL" group-title="LIVE HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/2ikh3a1671782958.png", 🔥01;00 WIB |ANTEQUERA VS LEVANTE - COPA DEL REY SPANYOL|
 
+#EXTINF:-1 tvg-id="COPA DEL REY SPANYOL" group-title="LIVE HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/2ikh3a1671782958.png", 🔥01;00 WIB |REDDIS VS RACING SANTANDER - COPA DEL REY SPANYOL|
+
+#EXTINF:-1 tvg-id="COPA DEL REY SPANYOL" group-title="LIVE HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/2ikh3a1671782958.png", 🔥01;30 WIB |HUESCA VS GIRONA - COPA DEL REY SPANYOL|
+
+#EXTINF:-1 tvg-id="COPA DEL REY SPANYOL" group-title="LIVE HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/2ikh3a1671782958.png", 🔥03;00 WIB |EUROPA VS RAYO VALLECANO - COPA DEL REY SPANYOL|
+
+#EXTINF:-1 tvg-id="COPA DEL REY SPANYOL" group-title="LIVE HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/2ikh3a1671782958.png", 🔥03;00 WIB |EXTREMADURA VS REAL BETIS  - COPA DEL REY SPANYOL|
+
+
+#EXTINF:-1 tvg-id="PL-PREMIER LEAGUE" group-title="LIVE HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png", 🔥03;00 WIB |COVENTRY CITY VS IPSWICH - PREMIER LEAGUE| 
+
+#EXTINF:-1 tvg-id="COPPA ITALIA" group-title="LIVE HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/hrm1vo1692679408.png", 🔥03;00 WIB |INTER VS GENOA - COPPA ITALIA|
+
+
+#EXTINF:-1 tvg-id="CUP DUG-DFB POKAL JERMAN" group-title="LIVE HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/tlczpm1780941454.png", 🔥00;00 WIB |STUTTGART VS DYNAMO DRESDEN - DFB POKAL JERMAN|
+
+#EXTINF:-1 tvg-id="CUP DUG-DFB POKAL JERMAN" group-title="LIVE HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/tlczpm1780941454.png", 🔥00;00 WIB |HOLSTEIN KIEL VS KOLN - DFB POKAL JERMAN|
+
+
+#EXTINF:-1 tvg-id="CUP DUG-DFB POKAL JERMAN" group-title="LIVE HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/tlczpm1780941454.png", 🔥02;45 WIB |BAYERN MUNCHEN VS HERTHA BSC - DFB POKAL JERMAN|
+
+#EXTINF:-1 tvg-id="CUP DUG-DFB POKAL JERMAN" group-title="LIVE HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/tlczpm1780941454.png", 🔥02;45 WIB |BORUSSIA M'GLADBACH VS DARMSTADT - DFB POKAL JERMAN|
 
 
 
