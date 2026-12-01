@@ -10044,8 +10044,18 @@ https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd
 #EXTINF:-1 tvg-id="AFC CHAMPIONS LEAGUE ELITE" group-title="EVENT 01/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gsbq4k1719686780.png", 17:00 WIB |VISSEL KOBE VS NEWCASTLE JETS - AFC CHAMPIONS LEAGUE ELITE| SERVER 2 coz
 https://live05.wecile.app/live/87379114.m3u8
 
+#EXTINF:-1 group-title="EVENT 01/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gsbq4k1719686780.png", 17:00 WIB |VISSEL KOBE VS NEWCASTLE JETS - AFC CHAMPIONS LEAGUE ELITE|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
+
 #EXTINF:-1 tvg-id="AFC CHAMPIONS LEAGUE ELITE" group-title="LIVE HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gsbq4k1719686780.png", 17:00 WIB |POHANG STEELERS VS SHANGHAI PORT - AFC CHAMPIONS LEAGUE ELITE| 
 http://tv.cloudcdn.me:80/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 group-title="EVENT 01/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gsbq4k1719686780.png", 17:00 WIB |POHANG STEELERS VS SHANGHAI PORT - AFC CHAMPIONS LEAGUE ELITE|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
 
 #EXTINF:-1 tvg-id="AFC CHAMPIONS LEAGUE ELITE" group-title="LIVE HARI INI" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gsbq4k1719686780.png", 17:00 WIB |KASHIMA REYSOL VS - CONG AN HANOI - AFC CHAMPIONS LEAGUE ELITE| SERVER 1 rev
 https://live05.wecile.app/live/33982309.m3u8
