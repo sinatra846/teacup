@@ -10005,23 +10005,14 @@ https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 
 
-
-
 <=================================== LIVE EVENT 2 ===================================>
 #EXTINF:-1 group-logo="https://github.com/sinatra846/iptv-assets-/blob/main/Black%20and%20Dark%20Space%20Photo%20YouTube%20Thumbnail_20260424_222744_0000.png?raw=true", LIVE EVENT
-
-#EXTINF:-1 tvg-id="PL-PREMIER LEAGUE" group-title="EVENT 03/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",02:30 WIB |MANCHESTER CITY VS LEEDS UNITED
-https://live05.wecile.app/live/08552895.m3u8
 
 #EXTINF:-1 group-title="EVENT 03/DESEMBER/2026" tvg-logo="https://iili.io/FtSr5Mb.jpg", 02:30 WIB Manchester City vs Leeds United
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
-
-#EXTINF:-1 tvg-id="PL-PREMIER LEAGUE" group-title="EVENT 03/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",02:30 WIB |MANCHESTER CITY VS LEEDS UNITED
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
-#EXTVLCOPT:http-referrer=https://aesport.tv/
-https://sw.run/CAMPWIKI-SKY-SPORTS
+#https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
+https://live2.streamhaulcdn.com/livecdn/channel-6.m3u8?auth_key=3000001796240154-0-0-388bda6f81e6430d0025432c2d1e8490
 
 #EXTINF:-1 tvg-id="PL-PREMIER LEAGUE" group-title="EVENT 03/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",02:30 WIB |CHELSEA VS CRYSTAL PALACE
 https://live05.wecile.app/live/16226575.m3u8
@@ -10052,9 +10043,6 @@ http://50.7.233.114:8278/eltasport1_twn/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
 
-#EXTINF:-1 tvg-id="PL-PREMIER LEAGUE" group-title="EVENT 03/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",03:15 WIB |BRENTFORD VS ARSENAL
-http://50.7.233.114:8278/eltasport2_twn/playlist.m3u8
-
 #EXTINF:-1 group-title="EVENT 03/DESEMBER/2026" tvg-logo="https://iili.io/FtSr5Mb.jpg", 03:15 WIB Brentford vs Arsenal
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
@@ -10070,7 +10058,9 @@ https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
 https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
 
 #EXTINF:-1 tvg-id="PL-PREMIER LEAGUE" group-title="EVENT 03/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",03:15 WIB |ASTON VILLA VS EVERTON
-http://tv.cloudcdn.me:80/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
 
 =====================
 
@@ -10104,15 +10094,16 @@ http://lite1kh.com:80/190799414865/CDt6HaugYo2jLWl/179122
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd
 
-#EXTINF:-1 tvg-id="COPPA ITALIA" group-title="EVENT 03/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/hrm1vo1692679408.png",03:00 WIB |COMO VS CREMONESE
-http://tv.cloudcdn.me:80/live.ts?channelId=134124&uid=19260&deviceMac=00:1A:79:00:02:27
-
-#EXTINF:-1 tvg-id="COPPA ITALIA" group-title="EVENT 03/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/hrm1vo1692679408.png",03:00 WIB |COMO VS CREMONESE
-http://124.222.153.240/kakaotv/get_channel.php?channel=spotv_prime2|User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36&Cookie=spotv_prime2_replace_cookie
+#EXTINF:-1 group-title="EVENT 03/DESEMBER/2026" tvg-logo="https://shorter.me/t_Z4S", 03:00 WIB Como vs Cremonese
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel8.m3u8
 
 =====================
 
 #EXTINF:-1 tvg-id="SERIE A BRASIL" group-title="EVENT 03/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/lywv7t1766787179.png",07:00 WIB |SANTOS VS BOTAFOGO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
 
 =====================
