@@ -3650,10 +3650,10 @@ http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
 ####EXTINF:-1 tvg-id="auto.astha.tv" tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/astha.png?raw=true" group-title="CHANNEL | DAERAH",•ASTHA TV
 https://hgmtv.com:19360/asthatv/asthatv.m3u8
 
-#EXTINF:-1 tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/astha.png?raw=true" group-title="CHANNEL | DAERAH", ASTHA TV
+EXTINF:-1 tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/astha.png?raw=true" group-title="CHANNEL | DAERAH", ASTHA TV
 https://hgmtv.com:2020/hls/asthalive/576p.m3u8
 
-#EXTINF:-1 tvg-logo="https://asthatv.com/wp-content/uploads/2026/02/Logo-Astha.png" group-title="CHANNEL | DAERAH", ASTHA TV
+EXTINF:-1 tvg-logo="https://asthatv.com/wp-content/uploads/2026/02/Logo-Astha.png" group-title="CHANNEL | DAERAH", ASTHA TV
 https://hgmtv.com:2020/hls/asthalive/576p.m3u8
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -3688,15 +3688,15 @@ http://khano.nng.cloudns.us/live/m3u8/id/1375b51bb1b2c31.m3u8
 #EXTINF:-1 tvg-id="ChannelJowo.id" tvg-name="Channel Jowo" tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/chjwo.png?raw=true" group-title="CHANNEL | DAERAH", Channel Jowo
 http://khano.nng.cloudns.us/live/m3u8/id/1de333734b1b7e0.m3u8
 
-##EXTINF:-1 group-title="CHANNEL | DAERAH" tvg-id="" tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/dta.png?raw=true", DUTA TV
-http://gvisiontv.channell.my.id/kitkat/untukstbkitkatmenolakpunah/https://dutatv.siar.us/dutatv/live/playlist.m3u8
+#EXTVLCOPT:http-referrer=https://kstv.co.id/
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="CHANNEL | DAERAH" tvg-id="" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml"  tvg-logo="https://wiki.edunitas.com/_sepakbola/_baca_image.php?td=21&kodegb=200px-Kilisuci_TV.png",Kilisuci TV Kediri
+https://5bf7b725107e5.streamlock.net/kstv/kstv/chunklist_w1799577873.m3u8
 
 #EXTINF:-1 group-title="CHANNEL | DAERAH" tvg-id="" tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/dta.png?raw=true", DUTA TV
 https://dutatv.siar.us/dutatv/live/playlist.m3u8
-
-##EXTINF:-1 tvg-id="CarubanTV.id@HD" tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/crbn.png?raw=true" http-referrer="https://stream.carubantv.id" group-title="CHANNEL | DAERAH", CARUBAN TV
-#EXTVLCOPT:http-referrer=https://stream.carubantv.id
-http://gvisiontv.channell.my.id/kitkat/untukstbkitkatmenolakpunah/https://stream.carubantv.id/hls/stream.m3u8
 
 #EXTINF:-1 group-title="CHANNEL | DAERAH" tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/crbn.png?raw=true", STARA CARUBAN TV CIREBON
 #EXTVLCOPT:http-referrer=https://stream.carubantv.id/
@@ -3875,9 +3875,6 @@ https://streaming.id18.tunnel.my.id/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/id/9/9e/STV_Samarinda.png" group-title="CHANNEL | DAERAH", STV SAMARINDA
 http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/matrixjogja.png?raw=true" group-title="CHANNEL | DAERAH",MATRIX TV  🔴
-https://stream.matrixtv.id/hls/1/stream.m3u8
 
 #EXTINF:-1 group-title="CHANNEL | DAERAH" tvg-logo="https://i.imgur.com/BiZPQPO.png", STARA BANYUMAS /SATELIT TV
 #EXTVLCOPT:http-referrer=https://banyumas.staratv.id/
@@ -4143,16 +4140,27 @@ https://tglmp02.akamaized.net/out/v1/06bffdc183074130a6faf73d04502eaa/manifest.m
 
 
 
-
-
-
-
 //========================================================================
 //Collected by andra|sinatra menampilkan playlist >>> CHANNEL | JAPAN 
 //========================================================================
-#EXTINF:-1 group-title="CHANNEL JAPAN" group-logo="https://raw.githubusercontent.com/sinatra846/andrasinatra/refs/heads/main/WhatsApp%20Image%202026-04-29%20at%2006.41.09.jpeg?raw=true",SEDANG PERBAIKAN
-https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd01#.m3u8
 
+#EXTINF:-1 tvg-id="CGNTVJapan.jp@SD" tvg-logo="https://i.imgur.com/5LNZeVq.png" http-referrer="http://japan.cgntv.net/HD_player_jp.html" group-title="CHANNEL | JAPAN",CGNTV Japan (1080p)
+https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
+
+#EXTINF:-1 tvg-id="GSTV.jp@SD" tvg-logo="https://i.imgur.com/ECnVG5I.png" group-title="CHANNEL | JAPAN",GSTV (720p)
+https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)
+
+#EXTINF:-1 tvg-id="MNBWorld.mn@SD" tvg-logo="https://www.mongolsat.mn/assets/img/channel/22.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="CHANNEL | JAPAN",MNB World (1080p)
+https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.mpd
+
+#EXTINF:-1 tvg-id="QVC.jp@SD" tvg-logo="https://i.imgur.com/6TWUVrh.png" group-title="CHANNEL | JAPAN",QVC (1080p)
+https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
+
+#EXTINF:-1 tvg-id="Weathernews.jp@SD" tvg-logo="https://i.imgur.com/A8uRSTS.png" group-title="CHANNEL | JAPAN",Weathernews (720p)
+https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
+
+EXTINF:-1 group-title="CHANNEL JAPAN" group-logo="https://raw.githubusercontent.com/sinatra846/andrasinatra/refs/heads/main/WhatsApp%20Image%202026-04-29%20at%2006.41.09.jpeg?raw=true",SEDANG PERBAIKAN
+https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd01#.m3u8
 EXTM3U url-tvg="https://akariko−bck1.sankuria.sbs/epg/kai-epg.xml" tvg-shift=0 m3uautoload=1
 EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="joakdtv.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7fe0-011-400x400.png",NHK G
 https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd01#.m3u8
