@@ -3174,15 +3174,9 @@ https://vidsemar.pages.dev/terraluna3/206.mpd
 #EXTINF:-1 tvg-id="MDTV.id" tvg-name="" tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/MDTV.1.png?raw=true" group-title="CHANNEL | INDONESIA",MDTV (DNS)
 https://op-flashcon-digdayahd-1.dens.tv/h/h223/02.m3u8
 
-##EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/MENTARI.1.png?raw=true",🆕MENTARI TV
-#EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
-#EXTVLCOPT:http-referrer=http://www.vidio.com/
-#EXTVLCOPT:http-origin=http://www.vidio.com
-http://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash
-
 ##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTINF:-1 tvg-id="Mentari.TV.id" tvg-name="Mentari TV" group-title="CHANNEL | INDONESIA" tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/MENTARI.1.png?raw=true",2️⃣MENTARI TV 
+#EXTINF:-1 tvg-id="Mentari.TV.id" tvg-name="Mentari TV" group-title="CHANNEL | INDONESIA" tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/MENTARI.1.png?raw=true",MENTARI TV 
 https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=8237
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
@@ -3204,6 +3198,16 @@ https://vidsemar.pages.dev/terraluna3/8237.mpd
 https://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8
 #http://202.150.161.212:5000/live/channel23/playlist.m3u8 back up
 
+===========
+
+##EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/umMl8Vv.png",RTV (VD_pidio)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.vidio.com/
+#EXTVLCOPT:http-origin=https://www.vidio.com
+https://nextgenz.my.id/event/pidio/play.mpd?id=1561&type=dash
+##https://vidsemar.pages.dev/terraluna3/1561.mpd
+##https://vidio123.mikrofast.web.id/vidio/1561/index.mpd
+
 #EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/umMl8Vv.png",RTV (VD_pidio)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
@@ -3211,6 +3215,8 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8
 https://nextgenz.my.id/event/pidio/play.mpd?id=1561&type=dash
 ##https://vidsemar.pages.dev/terraluna3/1561.mpd
 ##https://vidio123.mikrofast.web.id/vidio/1561/index.mpd
+
+===========
 
 #EXTINF:-1 tvg-id="6" tvg-logo="https://i.imgur.com/LhcfxeL.png" group-title="CHANNEL | INDONESIA",🆕METRO TV (1)
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
@@ -3235,6 +3241,8 @@ https://nextgenz.my.id/event/pidio/play.mpd?id=777&type=dash
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
 http://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8
 
+=======
+
 #EXTINF:-1 tvg-id="BTV.id@SD" group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/HrKuNf7.png",🆕BTV (V1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 https://op-flashcon-digdayahd-1.dens.tv/h/h313/S2/mnf.m3u8?app_type=web&userid=lite&chname=BTV
@@ -3247,11 +3255,26 @@ https://nextgenz.my.id/event/pidio/play.mpd?id=6165&type=dash
 ##https://vidsemar.pages.dev/terraluna3/6165.mpd
 ##https://vidio123.mikrofast.web.id/vidio/6165/index.mpd 
 
+========
+
+#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/umMl8Vv.png",RTV (VD_pidio)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.vidio.com/
+#EXTVLCOPT:http-origin=https://www.vidio.com
+https://nextgenz.my.id/event/pidio/play.mpd?id=1561&type=dash
+##https://vidsemar.pages.dev/terraluna3/1561.mpd
+##https://vidio123.mikrofast.web.id/vidio/1561/index.mpd
+
 #EXTINF:-1 tvg-id="" tvg-name="Trans TV HD" tvg-logo="https://i.imgur.com/pEDQ89y.png" group-title="CHANNEL | INDONESIA",Trans TV 1
 #EXTVLCOPT:http-referer=https://www.cnbcindonesia.com/
 #EXTVLCOPT:http-origin=https://20.detik.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://20.detik.com/
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bOSvPG1.png" group-title="CHANNEL | INDONESIA",Trans 7 1
+https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w26855752592_b744100_sleng.m3u8
 
 #EXTINF:-1 tvg-id="TransTV.id@SD" group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/pEDQ89y.png",🆕TransTV DTK (🌓MG16)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -3301,6 +3324,8 @@ https://tvstreamcast.com/indonesiana.m3u8
 #EXTINF:-1 tvg-id="Garuda TV.id" tvg-name="Garuda TV" tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/20260507_071135.png?raw=true" group-title="CHANNEL | INDONESIA",GARUDA TV (FEED)
 https://hgmtv.com:2020/hls/garudatvlivestreaming/garudatvlivestreaming.m3u8
 
+========
+
 ##EXTINF:-1 tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/VTV.1.png?raw=true" group-title="CHANNEL | INDONESIA",VTV 
 #EXTVLCOPT:http-user-agent=YouTV/1.5.6-prod.release (Linux;Android 7.1.1) ExoPlayerLib/2.12.3
 https://flv.intechmedia.net/live/ch107.m3u8
@@ -3308,6 +3333,8 @@ https://flv.intechmedia.net/live/ch107.m3u8
 #EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/VTV.1.png?raw=true",VTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 https://flv.intechmedia.net/live/ch107.m3u8|user-agent=Mozilla/5.0
+
+=========
 
 #EXTINF:-1 tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/OXYGEN%20TV.png?raw=true" group-title="CHANNEL | INDONESIA",Oxygen TV
 https://cdn4-reg2.mm.oxygen.id:8080/hls/oxygentv-web/index.m3u8
@@ -3335,14 +3362,14 @@ https://nextgenz.my.id/event/pidio/play.mpd?id=7432&type=dash
 https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash
 #https://beetv.my.id/xstreamx/vd.m3u8?ch=indosiar
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/FKedbzn.png" tvg-id="itzplay.id" group-title="CHANNEL | INDONESIA",🆕INDOSIAR(V2)(ULANGI-HINGGA-PLAY)
-#EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
-#EXTVLCOPT:http-referrer=http://www.vidio.com/
-#http://tvratu.my.id/nissa/index.mpd?id=205&type=dash
-#https://beetv.my.id/xstreamx/vd.m3u8?ch=indosiar
-https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash
+#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/FKedbzn.png",🆕INDOSIAR (VD_semar)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.vidio.com/
+#EXTVLCOPT:http-origin=https://www.vidio.com
+https://vidsemar.pages.dev/terraluna3/205.mpd
+##https://vidio123.mikrofast.web.id/vidio/205/index.mpd
 
-#EXTINF:-1 group-title="INDONESIA" tvg-logo="https://i.imgur.com/FKedbzn.png",🆕INDOSIAR HD VD
+#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/FKedbzn.png",🆕INDOSIAR HD VD
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
 #EXTVLCOPT:http-origin=https://m.vidio.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
@@ -3364,16 +3391,17 @@ https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnsM5HwvOUP-b6zZddY2tfdY
 https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
 #https://beetv.my.id/xstreamx/vd.m3u8?ch=sctv
 
-#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/umMl8Vv.png",🆕SCTV (VD_pidio)
-#EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/umMl8Vv.png" group-title="CHANNEL | INDONESIA",🆕SCTV (*)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
 #EXTVLCOPT:http-user-agent=VidioPlayer/6.41.11
 https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=204
+
+#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/umMl8Vv.png",🆕SCTV (VD_semar)
+#EXTVLCOPT:http-referrer=https://m.vidio.com/
+#EXTVLCOPT:http-origin=https://m.vidio.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://vidsemar.pages.dev/terraluna3/204.mpd
+##https://vidio123.mikrofast.web.id/vidio/204/index.mpd
 
 #EXTINF:-1 tvg-name="tvOne" tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/TVONE.1.png?raw=true" group-title="CHANNEL | INDONESIA" server="tvOne" event-duration="4",TVONE (1)
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
@@ -3410,29 +3438,28 @@ https://nextgenz.my.id/event/pidio/play.mpd?id=782&type=dash
 
 ======EDT=======
 
-EXTINF:-1 tvg-id="RCTI" tvg-name="RCTI - Server 4" tvg-logo="https://i.imgur.com/sypZ6oH.png" group-title="CHANNEL | INDONESIA",🆕RCTI (🌓MG16)
+#EXTINF:-1 tvg-id="RCTI.id@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://i.imgur.com/gvolxwd.png" group-title="CHANNEL | INDONESIA",RCTI (R+)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
+#http://beetv.my.id/xstreamx/rctiplus.m3u8?ch=rcti
 https://rplus.inisemar.my.id/rcti.m3u8
+https://r-plus.sedotcw3.workers.dev/index.m3u8?id=rcti
 
-EXTINF:-1 tvg-id="RCTI" tvg-name="RCTI - Server 4" tvg-logo="https://i.imgur.com/c1q9pjS.png" group-title="CHANNEL | INDONESIA",🆕MNC(🌓MG16)
-#EXTVLCOPT:http-user-agent=android-R+
+#EXTINF:-1 tvg-id="MNCTV.id@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://i.imgur.com/c1q9pjS.png" group-title="CHANNEL | INDONESIA",MNC TV (R+)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://rplus.inisemar.my.id/mnctv.m3u8
+https://linier-mnctv.rctiplus.id/mnctv-sdi-avc1_1000000=17-mp4a_96000=1.m3u8
 
-EXTINF:-1 tvg-id="RCTI" tvg-name="RCTI - Server 4" tvg-logo="https://i.imgur.com/gvolxwd.png" group-title="CHANNEL | INDONESIA",🆕GTV (🌓MG16)
-#EXTVLCOPT:http-user-agent=android-R+
+#EXTINF:-1 tvg-id="GTV.id@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://i.imgur.com/gvolxwd.png" group-title="CHANNEL | INDONESIA",Global TV (R+)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://rplus.inisemar.my.id/gtv.m3u8
+https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8
 
-EXTINF:-1 tvg-id="RCTI" tvg-name="RCTI - Server 4" tvg-logo="https://i.imgur.com/qIWPxUX.png" group-title="CHANNEL | INDONESIA",🆕INEWS (🌓MG16)
-#EXTVLCOPT:http-user-agent=android-R+
+#EXTINF:-1 tvg-id="iNews.id" tvg-logo="https://i.imgur.com/qIWPxUX.png",iNews (R+)
+#EXTGRP:CHANNEL | INDONESIA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://rplus.inisemar.my.id/inews.m3u8
+https://linier-inews.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8
 
 =======================================
 
