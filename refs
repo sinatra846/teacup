@@ -4802,20 +4802,26 @@ SEDANG PERBAIKAN SEDANG PERBAIKAN SEDANG PERBAIKAN SEDANG PERBAIKAN SEDANG PERBA
 https://pixeldrain.com/api/file/nYm6ev6w?download|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 
 #EXTM3U
-EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://shorter.me/_bDcr", 15:30 WIB 🔥|PSM MAKASSAR VS PERSIK KEDIRI|
+#EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://shorter.me/_bDcr", 15:30 WIB 🔥|AREMA FC VS JAVA UNITED F.C.|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
 
-EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://shorter.me/_bDcr", 19:00 WIB 🔥|MADURA UNITED VS BALI UNITED|
+#EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://shorter.me/_bDcr", 15:30 WIB 🔥|PSIM YOGYAKARTA VS PSS SLEMAN|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
+https://live3979.zundrixmediapipeline.com/live/channel22.m3u8
 
-EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://shorter.me/_bDcr", 19:00 WIB 🔥|ISENMULANG KALTENG VS PERSIJA JAKARTA|
+#EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://shorter.me/_bDcr", 19:00 WIB 🔥|BHAYANGKARA PRESISI VS GARUDAYAKSA FC|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
+https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
+
+#EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://shorter.me/_bDcr", 19:00 WIB 🔥|PERSEBAYA VS DEWA UNITED FC|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
+
 
 
 
@@ -4917,18 +4923,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bfigtl960n/out/v1
 
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/1/16/DD_Sports_logo.svg/1280px-DD_Sports_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="TENNIS | CHANNEL",DD Sports TENNIS
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
-
-#EXTINF:-1 tvg-id="0" group-title="TENNIS | CHANNEL" tvg-logo="http://51.158.145.100/picons/logos/USA/TENNIS-PLUS.png",SP - TENNIS PLUS 1 HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-https://fifabdmob.site/TG@RANAPKBD/MAC3/SBHGOLD/play.m3u8?id=487688
-
-#EXTINF:-1 tvg-id="0" group-title="TENNIS | CHANNEL" tvg-logo="http://51.158.145.100/picons/logos/USA/TENNIS-PLUS.png",SP - TENNIS PLUS 2 HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-https://fifabdmob.site/TG@RANAPKBD/MAC3/SBHGOLD/play.m3u8?id=487687
-
-#EXTINF:-1 tvg-id="0" group-title="TENNIS | CHANNEL" tvg-logo="http://51.158.145.100/picons/logos/USA/TENNIS-PLUS.png",SP - TENNIS PLUS 3 HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-https://fifabdmob.site/TG@RANAPKBD/MAC3/SBHGOLD/play.m3u8?id=487686  
 
 #EXTINF:-1 tvg-id="0" group-title="TENNIS | CHANNEL" tvg-logo="http://51.158.145.100/picons/logos/ITALYNEW/SKYSPORT.png",IT - SKY SUPER TENNIS HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
@@ -10025,28 +10019,63 @@ https://live1.quickscoreboardz.com/live/channel61/playlist.m3u8?wsSecret=2288d0b
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel63/off-tvc?is_off_add=false
 https://live1.quickscoreboardz.com/live/channel63/playlist.m3u8?wsSecret=89c7e6daa82eacb50a5ff5ea2f719f3e&wsABSTime=1796840695
 
+===================================
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-EXTINF:-1 group-title="EVENT 08/DESEMBER/2026" tvg-logo="https://shorter.me/_bDcr", 15:30 WIB 🔥|PSM MAKASSAR VS PERSIK KEDIRI|
+#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/_bDcr", 15:30 WIB 🔥|AREMA FC VS JAVA UNITED F.C.|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
+
+#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/_bDcr", 15:30 WIB 🔥|PSIM YOGYAKARTA VS PSS SLEMAN|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel22.m3u8
+
+#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/_bDcr", 19:00 WIB 🔥|BHAYANGKARA PRESISI VS GARUDAYAKSA FC|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
+
+#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/_bDcr", 19:00 WIB 🔥|PERSEBAYA VS DEWA UNITED FC|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
 
 ===================================
+
+#EXTINF:-1 tvg-id="ASEAN CUP CHAMPIONSIP" group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://media.suara.com/pictures/970x544/2024/04/05/44193-logo-asean-club-championship-shopee-cup.jpg", 18:30 WIB |TAMPINES ROVERS VS HỒ CHÍ MINH - ASEAN CUP CHAMPIONSIP|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false
+https://live1920.myloventransitcdn.com/livecdn/channel-5.m3u8?auth_key=3000001796801112-0-0-d6e90284781d121ba168a0d970d80a5a
+
+#EXTINF:-1 tvg-id="ASEAN CUP CHAMPIONSIP" group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://media.suara.com/pictures/970x544/2024/04/05/44193-logo-asean-club-championship-shopee-cup.jpg", 18:30 WIB |KUCHING CITY FC VS BORNEO FC- ASEAN CUP CHAMPIONSIP|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
+
+#EXTINF:-1 tvg-id="ASEAN CUP CHAMPIONSIP" group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://media.suara.com/pictures/970x544/2024/04/05/44193-logo-asean-club-championship-shopee-cup.jpg", 19:00 |RATCHABURI VS MANILA DIGGER FC- ASEAN CUP CHAMPIONSIP|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
+
+===================================
+
+#EXTINF:-1 tvg-id="AFC CHAMPIONS LEAGUE TWO" group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/sfg2dl1719686962.png", 20:45 WIB |GOL GOHAR FC VS AL-MUHARRAQ  - AFC CHAMPIONS LEAGUE TWO|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
+
+
+
+
+
+
+
+
+20:45
+
+
+
 
 EXTINF:-1 tvg-id="AFC CHAMPIONS LEAGUE ELITE" group-title="EVENT 08/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gsbq4k1719686780.png", 23:00 WIB |AL-GHARAFA SPORTS CLUB VS AL NASSR - AFC CHAMPIONS LEAGUE ELITE|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
