@@ -4239,6 +4239,23 @@ http://31.43.191.125:8080/VIP012161760275967100/195205e7df12/34433
 
 ===================
 
+#EXTINF:0 tvg-logo="https://i.imgur.com/dhbuIcw.jpeg" group-title="HBO GRUB",👩‍🚀 HBO ID (AST)
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/main/HboID.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/kkMv5vL.jpeg" group-title="HBO GRUB",👩‍🚀 HBO Family ID (AST)
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/main/HbofamilyID.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/SL2eG04.jpeg" group-title="HBO GRUB",👩‍🚀 HBO Hits ID (AST)
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/main/HbohitsID.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/X4vptVQ.jpeg" group-title="HBO GRUB",👩‍🚀 HBO Signature ID (AST)
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/main/HbosignatureID.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/nMGp9FR.jpeg" group-title="HBO GRUB",👩‍🚀 Cinemax ID (AST)
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/main/HbocinemaxID.m3u8
+
+===================
+
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=VLC%2F3.0.20%20LibVLC%2F3.0.20%20Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2010%3B%20Xstream%20Build%2FQKQ1.190828.002%29&Origin=https://www.transvision.co.id/&Referer=https://www.transvision.co.id/&X-Forwarded-For=9.9.9.9&Client-IP=9.9.9.9
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
