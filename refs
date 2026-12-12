@@ -4803,26 +4803,15 @@ SEDANG PERBAIKAN SEDANG PERBAIKAN SEDANG PERBAIKAN SEDANG PERBAIKAN SEDANG PERBA
 https://pixeldrain.com/api/file/nYm6ev6w?download|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 
 #EXTM3U
-EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://shorter.me/_bDcr", 15:30 WIB 🔥|AREMA FC VS JAVA UNITED F.C.|
+#EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhWXo5QVOQXwJ37zBIvXq1OKezvruKvZOIqsH5XI2bQ&s=10", 15:30 WIB Madura United vs Adhyaksa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
+https://live3979.zundrixmediapipeline.com/live/channel21.m3u8
 
-EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://shorter.me/_bDcr", 15:30 WIB 🔥|PSIM YOGYAKARTA VS PSS SLEMAN|
+#EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhWXo5QVOQXwJ37zBIvXq1OKezvruKvZOIqsH5XI2bQ&s=10", 19:00 WIB Persija vs Bali United
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel22.m3u8
-
-EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://shorter.me/_bDcr", 19:00 WIB 🔥|BHAYANGKARA PRESISI VS GARUDAYAKSA FC|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
-
-XTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://shorter.me/_bDcr", 19:00 WIB 🔥|PERSEBAYA VS DEWA UNITED FC|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
-
+https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
 
 
 
@@ -9960,14 +9949,6 @@ EXTINF:-1 tvg-id="PIALA DUNIA U17" group-title="𝗣𝗜𝗔𝗟𝗔 𝗗𝗨�
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
 
-
-
-
-
-
-
-
-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
 EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="FS1" tvg-logo="https://i.imgur.com/1pJHLzm.png" group-title="𝗣𝗜𝗔𝗟𝗔 𝗗𝗨𝗡𝗜𝗔 𝗨-𝟭𝟳 𝟮𝟬𝟮𝟲 𝗤𝗔𝗧𝗔𝗥", 20.00 WIB |JEPANG VS PRANCIS - PIALA DUNIA U-17 2026 QATAR| FS1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -10033,6 +10014,90 @@ https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
 
 <================================================>
 
+#EXTINF:-1 group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://g-sports.id/wp-content/uploads/2025/01/LOGO-LIGA-2-2024-2025-grafis-Menk-Karmawan-G-Sports.id_.jpg", 15:30 WIB PERSIPURA JAYAPURA VS PERSELA LAMONGAN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false
+https://live1.quickscoreboardz.com/live/channel2/playlist.m3u8?wsSecret=9f256b044c4ca15187ae6faffdaf30f2&wsABSTime=1797102205
+
+<================================================>
+
+#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 19:30 WIB |PRESTON NORTH VS MIDDLESBROUGH - EFL CHAMPIONSHIP|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel28.m3u8
+
+#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 19:30 WIB |QPR VS WATFORD - EFL CHAMPIONSHIP|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
+
+#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 19:30 WIB |STOKE CITY VS WEST BROM - EFL CHAMPIONSHIP|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel22.m3u8
+
+#EXTINF:-1 group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://api.mynex.co.id/assets/article/20250906_043534.jpg", 19:30 WIB Stoke City vs West Bromwich Albion
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+
+#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 22:00 WIB |SHEFFIELD UNITED VS BURNLEY - EFL CHAMPIONSHIP|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel22.m3u8
+
+#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 22:00 WIB |WEST HAM VS BRISTOL CITY - EFL CHAMPIONSHIP|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
+
+#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 22:00 WIB |WOLVERHAMPTON VS MILLWALL - EFL CHAMPIONSHIP|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel20.m3u8
+
+#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 22:00 WIB |CARDIFF CITY VS SOUTHAMPTON - EFL CHAMPIONSHIP|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel9.m3u8
+
+#EXTINF:-1 group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://api.mynex.co.id/assets/article/20250906_043534.jpg", 22:00 WIB Charlton Athletic vs Swansea City
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+
+<================================================>
+
+#EXTINF:-1 tvg-id="SAUDI PRO LEAGUE-VDOG A-RAP" group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png", 🔥19:40 WIB |NEOM SC VS AL TAAWOUN - LIGA PRO ARAB SAUDI|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel8.m3u8
+
+#EXTINF:-1 tvg-id="SAUDI PRO LEAGUE-VDOG A-RAP" group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png", 🔥21:25 WIB |AL-ETTIFAQ VS AL HAZEM - LIGA PRO ARAB SAUDI|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
+
+#EXTINF:-1 tvg-id="SAUDI PRO LEAGUE-VDOG A-RAP" group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png", 🔥23:00 WIB |AL NASSR VS AL SHABAB - LIGA PRO ARAB SAUDI|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-18/off-tvc?is_off_add=false
+https://live1920.myloventransitcdn.com/livecdn/channel-18.m3u8?auth_key=3000001797061298-0-0-c9d9a90afdbffcf5bc48844f6ab6f5f8
+
+#EXTINF:-1 group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGtzVwFwFSo-KNi3nzo7uNucgABD56aIT6YNDs9zDDAw&s=10", 23:00 WIB Al Nassr vs Al Shabab
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+
+<================================================>
+
 #EXTINF:-1 group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://iili.io/FtSr5Mb.jpg", 22:00 WIB Liverpool vs Leeds United
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
@@ -10058,6 +10123,11 @@ https://live3979.zundrixmediapipeline.com/live/channel21.m3u8
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
 
+#EXTINF:-1 tvg-id="LALIGA" group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png", 🔥22:15 WIB |ATHLETIC BILBAO VS REAL MADRID - LALIGA|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
+
 #EXTINF:-1 group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://iili.io/FtSMHX9.jpg", 22:15 WIB Villarreal vs Rayo Vallecano
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -10065,6 +10135,11 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+
+#EXTINF:-1 tvg-id="LALIGA" group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png", 🔥22:15 WIB |VILLARREAL VS RAYO VALLECANO - LALIGA|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
 
 <================>
 
@@ -10087,6 +10162,11 @@ https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 
+#EXTINF:-1 tvg-id="BUNDESLIGA" group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://i.imgur.com/LBjXo50.png", 𝙇𝙄𝙑𝙀 21:30 WIB |FC KÖLN VS RB LEIPZIG|  
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
+
 <================>
 
 #EXTINF:-1 group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://iili.io/FDOiPI4.jpg", 23:15 WIB PSG vs Paris
@@ -10095,25 +10175,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1
 https://live1.quickscoreboardz.com/live/channel11.m3u8?wsSecret=cb7e806c76ee2f7765cc7a8b822db986&wsABSTime=1797098339
 
 <================================================>
-
-#EXTINF:-1 group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://api.mynex.co.id/assets/article/20250906_043534.jpg", 19:30 WIB Stoke City vs West Bromwich Albion
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-
-#EXTINF:-1 group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://api.mynex.co.id/assets/article/20250906_043534.jpg", 22:00 WIB Charlton Athletic vs Swansea City
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-
-
-
 
 
 
@@ -10242,6 +10303,20 @@ https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 ===================================
 
+#EXTINF:-1 tvg-id="BUNDESLIGA" group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://i.imgur.com/LBjXo50.png", 𝙇𝙄𝙑𝙀 00:30 WIB |B. MONCHENGLADBACH VS EINTRACHT FRANKFURT|  
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
+
+===================================
+
+#EXTINF:-1 tvg-id="EREDIVISIE" group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/5cdsu21725984946.png", 🔥00:45 WIB |SC HEERENVEEN VS GO AHEAD EAGLES - EREDIVISIE| 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel8.m3u8
+
+===================================
+
 #EXTINF:-1 group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://iili.io/FtSMHX9.jpg", 00:30 WIB Málaga vs Barcelona
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -10250,6 +10325,11 @@ https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
 
+#EXTINF:-1 tvg-id="LALIGA" group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png", 🔥00:30 WIB |ATHLETIC BILBAO VS REAL MADRID - LALIGA|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false
+https://live1920.myloventransitcdn.com/livecdn/channel-6.m3u8?auth_key=3000001797062201-0-0-54c6e2d95dc176e38fa08d6a2d2a5f43
+
 #EXTINF:-1 group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://iili.io/FtSMHX9.jpg", 03:00 WIB Real Betis vs Racing Santander
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -10257,6 +10337,11 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+
+#EXTINF:-1 tvg-id="LALIGA" group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png", 🔥03:00 WIB WIB |REAL BETIS VS RACING SANTANDER - LALIGA|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false
+https://live1.quickscoreboardz.com/live/channel1/playlist.m3u8?wsSecret=20d7979602e84a7c9978fded46ab9ef0&wsABSTime=1797105594
 
 ===================================
 
@@ -10268,6 +10353,11 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 
+#EXTINF:-1 tvg-id="SERIE A ITALIA" group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/67q3q21679951383.png", 🔥00:00 WIB |GENOA VS TORINO - SERIE A ITALIA|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
+
 #EXTINF:-1 group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDteETwkjsHbZAkUTcWQ9xllXRdZXGjxf51ayFX3RCTA&s=10", 02:45 WIB Como vs Bologna
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -10276,14 +10366,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 
+#EXTINF:-1 tvg-id="SERIE A ITALIA" group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/67q3q21679951383.png", 🔥02:45 WIB |COMO VS BOLOGNA - SERIE A ITALIA|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false
+https://live1.quickscoreboardz.com/live/channel6/playlist.m3u8?wsSecret=3f97c4065f744c233c187655e61e711d&wsABSTime=1797106115
+
 ===================================
 
-#EXTINF:-1 group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGtzVwFwFSo-KNi3nzo7uNucgABD56aIT6YNDs9zDDAw&s=10", 00:30 WIB Al Nassr vs Al Shabab
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
 
 
