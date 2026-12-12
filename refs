@@ -3265,7 +3265,7 @@ https://nextgenz.my.id/event/pidio/play.mpd?id=1561&type=dash
 ##https://vidsemar.pages.dev/terraluna3/1561.mpd
 ##https://vidio123.mikrofast.web.id/vidio/1561/index.mpd
 
-#EXTINF:-1 tvg-id="" tvg-name="Trans TV HD" tvg-logo="https://i.imgur.com/pEDQ89y.png" group-title="CHANNEL | INDONESIA",Trans TV 1
+#EXTINF:-1 tvg-id="" tvg-name="Trans TV HD" tvg-logo="https://i.imgur.com/pEDQ89y.png" group-title="CHANNEL | INDONESIA",Trans TV (1)
 #EXTVLCOPT:http-referer=https://www.cnbcindonesia.com/
 #EXTVLCOPT:http-origin=https://20.detik.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
@@ -3273,18 +3273,12 @@ https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://20.detik.com/
-#EXTINF:-1 tvg-logo="https://i.imgur.com/bOSvPG1.png" group-title="CHANNEL | INDONESIA",Trans 7 1
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bOSvPG1.png" group-title="CHANNEL | INDONESIA",Trans 7 (1)
 https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w26855752592_b744100_sleng.m3u8
 
 #EXTINF:-1 tvg-id="TransTV.id@SD" group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/pEDQ89y.png",🆕TransTV DTK (🌓MG16)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Trans 7 (20D)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/indonesia/trans-7-id.png" group-title="INDONESIA",Trans 7 HD 3
-#EXTVLCOPT:http-referer=https://www.cnbcindonesia.com/
-#EXTVLCOPT:http-origin=https://20.detik.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Trans7.id@SD" group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/bOSvPG1.png",🆕Trans7  DTK(🌓MG16)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -3344,7 +3338,7 @@ https://cdn4-reg2.mm.oxygen.id:8080/hls/oxygentv-web/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
 https://op-flashcon-digdayahd-1.dens.tv/h/h37/01.m3u8
 
-#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/PV5mXAq.png",🆕NUSANTARATV (V1)(ULANGI-HINGGA-PLAY)
+#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/PV5mXAq.png",🆕NUSANTARATV (V1)(TUNGGU-HINGGA-PLAY)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
 #EXTVLCOPT:http-origin=https://www.vidio.com
@@ -3352,22 +3346,11 @@ https://nextgenz.my.id/event/pidio/play.mpd?id=7432&type=dash
 ##https://vidsemar.pages.dev/terraluna3/7432.mpd
 ##https://vidio123.mikrofast.web.id/vidio/7432/index.mpd
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/FKedbzn.png" group-title="CHANNEL | INDONESIA",🆕INDOSIAR (V1)(ULANGI-HINGGA-PLAY)
-#EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
-#EXTVLCOPT:http-referrer=http://www.vidio.com/
-#EXTVLCOPT:http-origin=http://www.vidio.com
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash
-#https://beetv.my.id/xstreamx/vd.m3u8?ch=indosiar
-
-#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/FKedbzn.png",🆕INDOSIAR (VD_semar)
+#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/FKedbzn.png",INDOSIAR (V1)(TUNGGU-HINGGA-PLAY)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
 #EXTVLCOPT:http-origin=https://www.vidio.com
-https://vidsemar.pages.dev/terraluna3/205.mpd
-##https://vidio123.mikrofast.web.id/vidio/205/index.mpd
+https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash
 
 #EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/FKedbzn.png",🆕INDOSIAR HD VD
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
@@ -3376,25 +3359,26 @@ https://vidsemar.pages.dev/terraluna3/205.mpd
 #EXTVLCOPT:http-user-agent=VidioPlayer/6.41.11
 https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=205
 
+#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/FKedbzn.png",🆕INDOSIAR (VD_semar)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.vidio.com/
+#EXTVLCOPT:http-origin=https://www.vidio.com
+https://vidsemar.pages.dev/terraluna3/205.mpd
+##https://vidio123.mikrofast.web.id/vidio/205/index.mpd
+
 #EXTINF:-1 xui-id="5679" tvg-id="Indosiar.id" tvg-name="Indosiar HD" group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/FKedbzn.png" group-title="CHANNEL | INDONESIA",2️⃣ INDOSIAR (DIG)
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnsM5HwvOUP-b6zZddY2tfdY
-
-++===
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/umMl8Vv.png" group-title="CHANNEL | INDONESIA",🆕SCTV
-#EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
-#EXTVLCOPT:http-referrer=http://www.vidio.com/
-#EXTVLCOPT:http-origin=http://www.vidio.com
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
-#https://beetv.my.id/xstreamx/vd.m3u8?ch=sctv
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/umMl8Vv.png" group-title="CHANNEL | INDONESIA",🆕SCTV (*)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
 #EXTVLCOPT:http-user-agent=VidioPlayer/6.41.11
 https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=204
+
+#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/umMl8Vv.png",SCTV (V1)(TUNGGU-HINGGA-PLAY)
+#EXTVLCOPT:http-referrer=https://m.vidio.com/
+#EXTVLCOPT:http-origin=https://m.vidio.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
 
 #EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/umMl8Vv.png",🆕SCTV (VD_semar)
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
@@ -10025,27 +10009,18 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tepjqej1ys/
 <=================================== LIVE EVENT 1 ===================================>
 #EXTINF:-1 group-logo="https://github.com/sinatra846/iptv-assets-/blob/main/Black%20and%20Dark%20Space%20Photo%20YouTube%20Thumbnail_20260424_222744_0000.png?raw=true", LIVE EVENT
 
-#EXTINF:-1 group-title="EVENT 011/DESEMBER/2026" tvg-logo="https://shorter.me/47hDj", 16:00 WIB HSBC BWF World Tour Finals Tiongkok
+#EXTINF:-1 group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://shorter.me/47hDj", 16:00 WIB HSBC BWF World Tour Finals Tiongkok
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel62/off-tvc?is_off_add=false
 https://live1.quickscoreboardz.com/live/channel62/playlist.m3u8?wsSecret=964443e6513fd440dfbfaed897bf0e2f&wsABSTime=1796841092
 
-#EXTINF:-1 group-title="EVENT 011/DESEMBER/2026" tvg-logo="https://shorter.me/47hDj", 16:00 WIB HSBC BWF World Tour Finals Tiongkok
+#EXTINF:-1 group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://shorter.me/47hDj", 16:00 WIB HSBC BWF World Tour Finals Tiongkok
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel61/off-tvc?is_off_add=false
 https://live1.quickscoreboardz.com/live/channel61/playlist.m3u8?wsSecret=2288d0b4d2507fea4c9991b9b9375d85&wsABSTime=1796840387
 
 ===================================
 
-#EXTINF:-1 tvg-id="SAUDI PRO LEAGUE-VDOG A-RAP" group-title="EVENT 011/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png", 🔥18:40 WIB |AL QADSIAH VS AL FATEH - LIGA PRO ARAB SAUDI|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
-
-#EXTINF:-1 tvg-id="SAUDI PRO LEAGUE-VDOG A-RAP" group-title="EVENT 011/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png", 🔥21:50 WIB |AL KHOLOOD VS AL HILAL - LIGA PRO ARAB SAUDI|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
 
 ===================================
 
