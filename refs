@@ -10014,13 +10014,6 @@ https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
 
 <================================================>
 
-#EXTINF:-1 group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://g-sports.id/wp-content/uploads/2025/01/LOGO-LIGA-2-2024-2025-grafis-Menk-Karmawan-G-Sports.id_.jpg", 15:30 WIB PERSIPURA JAYAPURA VS PERSELA LAMONGAN
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false
-https://live1.quickscoreboardz.com/live/channel2/playlist.m3u8?wsSecret=9f256b044c4ca15187ae6faffdaf30f2&wsABSTime=1797102205
-
-<================================================>
-
 #EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 19:30 WIB |PRESTON NORTH VS MIDDLESBROUGH - EFL CHAMPIONSHIP|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
@@ -10162,10 +10155,15 @@ https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 
-#EXTINF:-1 tvg-id="BUNDESLIGA" group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://i.imgur.com/LBjXo50.png", 𝙇𝙄𝙑𝙀 21:30 WIB |FC KÖLN VS RB LEIPZIG|  
+#EXTINF:-1 tvg-id="BUNDESLIGA" group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://abnnews.id/wp-content/uploads/2025/08/images-3-12.jpeg", 21:30 WIB |FC KÖLN VS RB LEIPZIG|  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
+
+#EXTINF:-1 tvg-id="BUNDESLIGA" group-title="EVENT 012/DESEMBER/2026" tvg-logo="https://abnnews.id/wp-content/uploads/2025/08/images-3-12.jpeg", 21:30 WIB |VFB STUTTGART VS UNION BERLIN|  
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
 
 <================>
 
@@ -10174,7 +10172,7 @@ https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live1.quickscoreboardz.com/live/channel11.m3u8?wsSecret=cb7e806c76ee2f7765cc7a8b822db986&wsABSTime=1797098339
 
-<================================================>
+
 
 
 
@@ -10303,7 +10301,7 @@ https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 ===================================
 
-#EXTINF:-1 tvg-id="BUNDESLIGA" group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://i.imgur.com/LBjXo50.png", 𝙇𝙄𝙑𝙀 00:30 WIB |B. MONCHENGLADBACH VS EINTRACHT FRANKFURT|  
+#EXTINF:-1 tvg-id="BUNDESLIGA" group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://i.imgur.com/LBjXo50.png", 00:30 WIB |B. MONCHENGLADBACH VS EINTRACHT FRANKFURT|  
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
@@ -10314,6 +10312,11 @@ https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel8.m3u8
+
+#EXTINF:-1 tvg-id="EREDIVISIE" group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/5cdsu21725984946.png", 🔥03:00 WIB |PEC ZWOLLE VS EXCELSIOR SBV - EREDIVISIE| 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel16.m3u8
 
 ===================================
 
@@ -10373,10 +10376,15 @@ https://live1.quickscoreboardz.com/live/channel6/playlist.m3u8?wsSecret=3f97c406
 
 ===================================
 
+#EXTINF:-1 tvg-id="LIGUE 1" group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://i.imgur.com/wsgHulY.png", 🔥02:45 WIB |BREST VS TROYES - LIGUE 1|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel22.m3u8
 
-
-
-
+#EXTINF:-1 tvg-id="LIGUE 1" group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://i.imgur.com/wsgHulY.png", 🔥02:45 WIB |OGC NICE VS RC LENS - LIGUE 1|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
 
 
 
