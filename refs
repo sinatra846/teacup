@@ -4915,12 +4915,10 @@ https://live2.jorvakstreamcache.com/live/channel20.m3u8
 
 #EXTINF:-1 group-logo="https://raw.githubusercontent.com/sinatra846/andrasinatra/refs/heads/main/WhatsApp%20Image%202026-04-29%20at%2006.41.09.jpeg?raw=true",LIVE | BADMINTON 2026
 
-#EXTM3U
 #EXTINF:-1 group-title="LIVE | BADMINTON" tvg-logo="https://cdn.skor.id/uploads/member/images/news/261126141311-384.jpeg", 13:00 WIB HSBC BWF World Tour Finals 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel60.flv?wsSecret=2534f77b40ec70d1e5e91156412f36e7&wsABSTime=1797185874
-
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel60/off-tvc?is_off_add=false
+https://live1.quickscoreboardz.com/live/channel60/playlist.m3u8?wsSecret=4142ae1989d1fd1e5a6ff78f811301e2&wsABSTime=1797203834
 
 
 
@@ -10068,10 +10066,8 @@ https://live3979.zundrixmediapipeline.com/live/channel13.m3u8
 
 #EXTINF:-1 group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://cdn.skor.id/uploads/member/images/news/261126141311-384.jpeg", 13:00 WIB HSBC BWF World Tour Finals 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live1.quickscoreboardz.com/live/channel60.flv?wsSecret=2534f77b40ec70d1e5e91156412f36e7&wsABSTime=1797185874
-
-===================================
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel60/off-tvc?is_off_add=false
+https://live1.quickscoreboardz.com/live/channel60/playlist.m3u8?wsSecret=4142ae1989d1fd1e5a6ff78f811301e2&wsABSTime=1797203834
 
 #EXTINF:-1 group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhWXo5QVOQXwJ37zBIvXq1OKezvruKvZOIqsH5XI2bQ&s=10", 15:30 WIB JAVA UNITED F.C. VS PSM MAKASSAR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
