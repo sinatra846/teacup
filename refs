@@ -4058,12 +4058,23 @@ SINGAPURA
 ===================
 #EXTINF:-1 group-logo="https://raw.githubusercontent.com/sinatra846/andrasinatra/refs/heads/main/WhatsApp%20Image%202026-04-29%20at%2006.41.09.jpeg?raw=true",CHANNEL | SINGAPORE
 
+
+
+#EXTINF:-1 group-title="CHANNEL | SINGAPORE" tvg-logo="https://i.postimg.cc/v8tfVgNR/ezgif-76bb25c76e43181c.png",CHANNEL 5
+https://cdn.qd.je/163189.php?id=ch5
+
+#EXTINF:-1 group-title="CHANNEL | SINGAPORE" tvg-logo="https://i.postimg.cc/v8tfVgNR/ezgif-76bb25c76e43181c.png",CHANNEL 5
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=176b0ec5458e446889fa61de42830e73:e0c9be2da2493753d8cc8d8b557bd19f
+https://d33avy946ydc0p.cloudfront.net/prod/ch5v4/manifest.mpd
+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc3767ece98a4bdeb39b9ad6b7b8d2fe:769e78dc02d8f73811c97e0f9d5f12fe
-#EXTINF:-1 tvg-id="Ch 5" tvg-logo="https://poster.starhubgo.com/Linear_channels2/102_1920x1080_HTV.png" group-logo="" group-title="CHANNEL | SINGAPORE",Channel 5
+##EXTINF:-1 tvg-id="Ch 5" tvg-logo="https://poster.starhubgo.com/Linear_channels2/102_1920x1080_HTV.png" group-logo="" group-title="CHANNEL | SINGAPORE",Channel 5
 https://tglmp02.akamaized.net/out/v1/a32e566460eb41ce9295b9c45fe25825/manifest.mpd
 
 EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0
@@ -4071,7 +4082,7 @@ EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gec
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc3767ece98a4bdeb39b9ad6b7b8d2fe:769e78dc02d8f73811c97e0f9d5f12fe
-EXTINF:-1 tvg-id="Ch 5" tvg-logo="https://poster.starhubgo.com/Linear_channels2/102_1920x1080_HTV.png" group-logo="" group-title="CHANNEL | SINGAPORE",Channel 5 
+##EXTINF:-1 tvg-id="Ch 5" tvg-logo="https://poster.starhubgo.com/Linear_channels2/102_1920x1080_HTV.png" group-logo="" group-title="CHANNEL | SINGAPORE",Channel 5 
 https://tglmp02.akamaized.net/out/v1/a32e566460eb41ce9295b9c45fe25825/manifest.mpd
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0
@@ -4166,135 +4177,533 @@ https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
 #EXTINF:-1 tvg-id="Weathernews.jp@SD" tvg-logo="https://i.imgur.com/A8uRSTS.png" group-title="CHANNEL | JAPAN",Weathernews (720p)
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
 
-EXTINF:-1 group-title="CHANNEL JAPAN" group-logo="https://raw.githubusercontent.com/sinatra846/andrasinatra/refs/heads/main/WhatsApp%20Image%202026-04-29%20at%2006.41.09.jpeg?raw=true",SEDANG PERBAIKAN
-https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd01#.m3u8
-EXTM3U url-tvg="https://akariko−bck1.sankuria.sbs/epg/kai-epg.xml" tvg-shift=0 m3uautoload=1
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="joakdtv.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7fe0-011-400x400.png",NHK G
-https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd01#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="joabdtv.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7fe1-021-400x400.png",NHK E
-https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd02#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="joaxdtv.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7fe2-041-400x400.png",NTV
-https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd03#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="joexdtv.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7fe5-051-400x400.png",TV Asahi
-https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd06#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="jorxdtv.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7fe3-061-400x400.png",TBS
-https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd04#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="jotxdtv.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7fe6-071-400x400.png",TV Tokyo
-https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd07#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="jocxdtv.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7fe4-081-400x400.png",Fuji TV
-https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd05#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="tokyomx1.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7e87-091-400x400.png",Tokyo MX1
-https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd08#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="tokyomx2.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7e87-093-400x400.png",Tokyo MX2
-https://akariko−bck1.sankuria.sbs/stream/jp/tokyo_mx2/stream-output.m3u8?mode=hls
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="nhkbs.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-101-400x400.png",NHK BS
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs11#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="bsnippontv.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-141-400x400.png",BS NTV
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs02#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="bsasahi.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-151-400x400.png",BS Asahi
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs03#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="bstbs.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-161-400x400.png",BS TBS
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs04#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="bstvtokyo.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-171-400x400.png",BS TV Tokyo
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs05#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="bsfuji.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-181-400x400.png",BS Fuji
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs06#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="nhkbsp4k.jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-000b-101-400x400.png",NHK BS4K
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs01#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="wowowprime.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/bs191.gif",WOWOW Prime 
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs12#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="wowowcinema.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/bs193.gif",WOWOW Cinema
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs20#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="wowowlive.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/bs192.gif",WOWOW Live
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs07#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="bs10プレミアム_jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/bs201.gif",BS 10 Premium
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs08#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="jsports1.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/bs242.gif",JSport 1
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs18#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="jsports2.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/bs243.gif",JSport 2
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs19#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="jsports3.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/bs244.gif",JSport 3
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs21#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="jsports4.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/bs245.gif",JSport 4
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs22#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="greenchannel.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/bs234.gif",Green Channel
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs14#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="animax.in" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/bs236.gif",Animax
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs15#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="nihoneigasenmonchannel.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/bs255.gif",Nihon Eiga Senmon
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs23#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="fishingvision.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/bs251.gif",Fishing Vision
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs25#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="disneychannel.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/bs256.gif",Disney Channel
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs24#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="j-com-bs_jp" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/bsd/logo-0004-260-400x400.png",Jcom BS
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs31#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="skya.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs250.gif",Sky A
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs01#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="gaorasports.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs254.gif",GAORA
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs17#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="spaceshowertv.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs322.gif",Space Shower TV
-https://naori-test.netgenx.site/pxx.php?shk_cid=bs26#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="mtv.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs323.gif",MTV
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs18#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="kayopops.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs329.gif",Kayo Pops
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs13#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="kidsstation.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs330.gif",Kids Station
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs07#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="familygekijyo.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs293.gif",Family Gekijo
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs20#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="mondotv.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs295.gif",Mondo TV
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs21#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="fujitvnext.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs309.gif",Fuji TV Next
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs26#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="toeichannel.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs218.gif",Toei Channel
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs27#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="homedramachannel.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs294.gif",Home Drama Channel
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs05#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="channelginga.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs305.gif",Channel Ginga
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs29#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="tabichannel.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/premium/544.gif",Tabi Channel
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs12#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="shopchannel.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/premium/523.gif",Shop Channel
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/YSRFhBRB/ezgif-3-f137a3918c.png" group-title="CHANNEL | JAPAN",NHK WORLD JAPAN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/nhkworld/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/YSRFhBRB/ezgif-3-f137a3918c.png" group-title="CHANNEL | JAPAN",NHK WORLD JAPAN LANDSCAPE
+https://masterpl.hls.nhkworld.jp/hls/wp/live/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/NfQnfsW8/ezgif-79a2f2e1a4a32c79.png" group-title="CHANNEL | JAPAN",NHK G TOKYO
+##http://anytv-test.anyvm.tech/NHK_G/index.mpd
+http://tsb-mega.i9.ee/stream/nhkg_avc_1080p
+##https://nhk4.mov3.co/hls/nhk.m3u8
+https://ri.shinori.my.id/pxx.php?shk_cid=hdgd01
+##https://haru.charandom.blog/stream/jp/nhk_g/stream-output.m3u8?mode=hls
+##https://haru.charandom.blog/stream/jp/nhk_g_2/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/NfQnfsW8/ezgif-79a2f2e1a4a32c79.png" group-title="CHANNEL | JAPAN",NHK G OSAKA
+https://ri.shinori.my.id/pxx.php?shk_cid=gx06
+##https://haru.charandom.blog/stream/jp/nhk_g_osaka/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/NfQnfsW8/ezgif-79a2f2e1a4a32c79.png" group-title="CHANNEL | JAPAN",NHK G YAMAGATA
+https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/2ykxm6V1/ezgif-76aeb4fd67c72afb.png" group-title="CHANNEL | JAPAN",NHK E
+https://ri.shinori.my.id/pxx.php?shk_cid=hdgd02
+https://ri.shinori.my.id/pxx.php?shk_cid=gd02
+##https://haru.charandom.blog/stream/jp/nhk_e/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Zndfq5Sq/ezgif-2282a30d11c88934.png" group-title="CHANNEL | JAPAN",NHK BS
+http://136.158.97.2:6610/001/2/ch00000090990000001214/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqvraU%2BA8%2FN%2B6NCam0oBPn1ytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001445&contentid=ch00000000000000001445&videoid=ch00000090990000001214&recommendtype=0&userid=1516257620825&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=N8EJG3JY51DXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+https://ri.shinori.my.id/pxx.php?shk_cid=bs11
+http://125.227.210.55:8210/VideoInput/play.ts
+##https://haru.charandom.blog/stream/jp/nhk_bs/stream-output.m3u8?mode=hls
+##https://haru.charandom.blog/stream/jp/nhk_bs_2/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZKNrXNwF/ezgif-25279f6db83a01c0.png" group-title="CHANNEL | JAPAN",NHK BSP4K
+https://ri.shinori.my.id/pxx.php?shk_cid=bs01
+http://125.227.210.55:8215/VideoInput/play.ts
+##https://haru.charandom.blog/stream/jp/nhk_bs4k/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://xuanzi-storage.netgenx.site/" group-title="CHANNEL | JAPAN",NHK BS8K
+##https://haru.charandom.blog/stream/jp/nhk_bs8k/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/pdfcv7qt/nippon-tv-jp.png" group-title="CHANNEL | JAPAN",NITTELE
+##https://ntv5.mov3.co/hls/ntv.m3u8
+https://ri.shinori.my.id/pxx.php?shk_cid=hdgd03
+##https://haru.charandom.blog/stream/jp/ntv/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bvMW4CdB/bs-nippon-tv-jp.png" group-title="CHANNEL | JAPAN",BS NITTELE
+http://136.158.97.2:6610/001/2/ch00000090990000001213/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqVCNWul70O3g%2BsOvpld6kgytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001422&contentid=ch00000000000000001422&videoid=ch00000090990000001213&recommendtype=0&userid=1829774634107&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=HQFPYZNKI2XXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+https://ri.shinori.my.id/pxx.php?shk_cid=bs02
+##https://haru.charandom.blog/stream/jp/bs_ntv/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bvMW4CdB/bs-nippon-tv-jp.png" group-title="CHANNEL | JAPAN",BS NITTELE 4K
+##https://haru.charandom.blog/stream/jp/bs_ntv_4k/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/13GDSXR6/ntv-g-plus-jp.png" group-title="CHANNEL | JAPAN",NITTELE G+
+https://ri.shinori.my.id/pxx.php?shk_cid=cs02
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wTHZKsTR/nittele-plus-jp.png" group-title="CHANNEL | JAPAN",NITTELE PLUS
+##https://haru.charandom.blog/stream/jp/nittele_plus/stream-output.m3u8?mode=hls
+##https://haru.charandom.blog/stream/jp/nittele_g+/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bJxkg57r/ezgif-22c5537b857750d9.png" group-title="CHANNEL | JAPAN",NTV NEWS24
+##https://haru.charandom.blog/stream/jp/ntv_news24/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/T2kHNSzM/ezgif-3-859b6fe546.png" group-title="CHANNEL | JAPAN",TBS
+##https://tbs5.mov3.co/hls/tbs.m3u8
+https://ri.shinori.my.id/pxx.php?shk_cid=hdgd04
+##https://haru.charandom.blog/stream/jp/tbs/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wvX2F0Nk/bs-tbs-jp.png" group-title="CHANNEL | JAPAN",BS-TBS
+https://ri.shinori.my.id/pxx.php?shk_cid=bs04
+##https://haru.charandom.blog/stream/jp/bs_tbs/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Y0X1yVCR/tbs-channel-1-jp.png" group-title="CHANNEL | JAPAN",TBS CHANNEL 1
+##https://haru.charandom.blog/stream/jp/tbs_channel_1/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/cJQfN6LP/tbs-channel-2-jp.png" group-title="CHANNEL | JAPAN",TBS CHANNEL 2
+##https://haru.charandom.blog/stream/jp/tbs_channel_2/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hGGYgMzh/ezgif-7e51f7310c043ec9.png" group-title="CHANNEL | JAPAN",TBS NEWS
+https://ri.shinori.my.id/pxx.php?shk_cid=cs11
+##https://haru.charandom.blog/stream/jp/tbs_news/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/zGFpj0gs/tv-asahi-jp.png" group-title="CHANNEL | JAPAN",TV ASAHI
+##https://tvasahi.mov3.co/hls/tvasahi.m3u8
+https://ri.shinori.my.id/pxx.php?shk_cid=gd06
+https://ri.shinori.my.id/pxx.php?shk_cid=hdgd06
+http://203.156.125.135:5002/hdgd06.m3u8?token=guoziyun&amp;gid=hdgd06&amp;channel=zhongying&amp;uin=213241&amp;ts=1745789747&amp;sign=71586aae3a1a8dbb37b4d453a7063ad5dcefcca28c16fe0d001fa1a5f2ae0cf5
+##https://haru.charandom.blog/stream/jp/tv_asahi/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sg8mZTqz/ezgif-2-840ac6172c.png" group-title="CHANNEL | JAPAN",6ABC
+https://ri.shinori.my.id/pxx.php?shk_cid=gx02
+##https://haru.charandom.blog/stream/jp/abc/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/2yqQjHVM/bs-asahi.png" group-title="CHANNEL | JAPAN",BS ASAHI
+https://ri.shinori.my.id/pxx.php?shk_cid=bs03
+##https://haru.charandom.blog/stream/jp/bs_asahi/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/2yqQjHVM/bs-asahi.png" group-title="CHANNEL | JAPAN",BS ASAHI 4K
+##https://haru.charandom.blog/stream/jp/bs_asahi_4k/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/3xjgw0JP/tv-asahi-channel-1-jp.png" group-title="CHANNEL | JAPAN",TELASA CH.1
+##https://haru.charandom.blog/stream/jp/tv_asahi_channel_1/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Tw1mQkjF/tv-asahi-channel-2-jp.png" group-title="CHANNEL | JAPAN",TELASA CH.2
+##https://haru.charandom.blog/stream/jp/tv_asahi_channel_2/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/vH3F45WM/ezgif-6-b8cd08b927.png" group-title="CHANNEL | JAPAN",TELETO
+##https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
+##https://haru.charandom.blog/stream/jp/tv_tokyo/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/N0THfThG/ezgif-6ff77eec36ed0802.png" group-title="CHANNEL | JAPAN",BS TELETO
+https://ri.shinori.my.id/pxx.php?shk_cid=bs05
+##https://haru.charandom.blog/stream/jp/bs_tv_tokyo/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/W4606CLP/ezgif-2fea9ec99d303c17.png" group-title="CHANNEL | JAPAN",BS TELETO 4K
+##https://haru.charandom.blog/stream/jp/bs_tv_tokyo_4k/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/6pbXmC3z/ezgif-6-c4c62c66d9.png" group-title="CHANNEL | JAPAN",FUJI TV
+https://ri.shinori.my.id/pxx.php?shk_cid=hdgd05#.m3u8
+https://ri.shinori.my.id/pxx.php?shk_cid=hdgd05
+https://ri.shinori.my.id/pxx.php?shk_cid=gd05
+##https://haru.charandom.blog/stream/jp/fuji_tv/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/kGk54F17/bs-fuji.png" group-title="CHANNEL | JAPAN",BS FUJI
+http://136.239.158.18:6610/001/2/ch00000090990000001165/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqH%2B5l99GK8Rg%2FAZvU0C4flytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001376&contentid=ch00000000000000001376&videoid=ch00000090990000001165&recommendtype=0&userid=1293542013193&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=FHCWZ7XXFIVXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+https://ri.shinori.my.id/pxx.php?shk_cid=bs06
+http://125.227.210.55:1092/VideoInput/play.ts
+##https://haru.charandom.blog/stream/jp/bs_fuji/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/kGk54F17/bs-fuji.png" group-title="CHANNEL | JAPAN",BS FUJI 4K
+##https://haru.charandom.blog/stream/jp/bs_fuji_4k/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rF34050d/fuji-tv-one.png" group-title="CHANNEL | JAPAN",FUJI TV ONE
+##https://haru.charandom.blog/stream/jp/fuji_tv_one/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZRbvtcgw/fuji-tv-two.png" group-title="CHANNEL | JAPAN",FUJI TV TWO
+##https://haru.charandom.blog/stream/jp/fuji_tv_two/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/3Ncn9HJd/fuji-tv-next.png" group-title="CHANNEL | JAPAN",FUJI TV NEXT
+https://ri.shinori.my.id/pxx.php?shk_cid=cs26
+##https://haru.charandom.blog/stream/jp/fuji_tv_next/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/K8V9TZLv/ezgif-4abbde9fad9f9.png" group-title="CHANNEL | JAPAN",TOKYO MX
+https://ri.shinori.my.id/pxx.php?shk_cid=hdgd08#.m3u8
+##https://haru.charandom.blog/stream/jp/tokyo_mx1/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sXZLH6rf/ezgif-70dfb601af598fd6.png" group-title="CHANNEL | JAPAN",TOKYO MX 2
+##https://haru.charandom.blog/stream/jp/tokyo_mx2/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bNWcm7sT/at-x-anime-theater.png" group-title="CHANNEL | JAPAN",AT*X
+##https://haru.charandom.blog/stream/jp/at-x/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/gkcDnSTj/ezgif-7fc96b4061b8c5d9.png" group-title="CHANNEL | JAPAN",MBS
+https://ri.shinori.my.id/pxx.php?shk_cid=gx01
+##https://haru.charandom.blog/stream/jp/mbs/stream-output.m3u8?mode=hls
+http://167.88.62.43:64002/0.ts
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/HLS20QcF/ezgif-75c482e2da9c1c5c.png" group-title="CHANNEL | JAPAN",8KANTELE
+https://ri.shinori.my.id/pxx.php?shk_cid=gx03
+##https://haru.charandom.blog/stream/jp/kansai_tv/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Vshqkfn0/ezgif-77036a7467d88760.png" group-title="CHANNEL | JAPAN",YTV°
+https://ri.shinori.my.id/pxx.php?shk_cid=gx04
+##https://haru.charandom.blog/stream/jp/ytv/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/qB6tQ86c/ezgif-77682f0458cf47a0.png" group-title="CHANNEL | JAPAN",TVO 7
+https://ri.shinori.my.id/pxx.php?shk_cid=gx05
+##https://haru.charandom.blog/stream/jp/tv_osaka/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/2Sq33Gnn/ezgif-2-ff3bb0b118.png" group-title="CHANNEL | JAPAN",SUN
+https://ri.shinori.my.id/pxx.php?shk_cid=gx07
+##https://haru.charandom.blog/stream/jp/sun/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/zvN1CZRg/ezgif-7fef4d2c3401d6ed.png" group-title="CHANNEL | JAPAN",KBS KYOTO
+##https://haru.charandom.blog/stream/jp/kbs/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wxtcnWDm/ezgif-23f83b6be7527894.png" group-title="CHANNEL | JAPAN",BS 10
+http://136.239.158.18:6610/001/2/ch00000090990000001165/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqH%2B5l99GK8Rg%2FAZvU0C4flytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001376&contentid=ch00000000000000001376&videoid=ch00000090990000001165&recommendtype=0&userid=1293542013193&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=FHCWZ7XXFIVXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+https://ri.shinori.my.id/pxx.php?shk_cid=bs08
+##https://haru.charandom.blog/stream/jp/bs10/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/VNNJgHbB/ezgif-8b5f8bb2b64042d5.png" group-title="CHANNEL | JAPAN",BS 10 PREMIUM
+##https://haru.charandom.blog/stream/jp/bs_10_premium/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rwJ2Ngwb/bs-11-jp.png" group-title="CHANNEL | JAPAN",BS 11
+##https://haru.charandom.blog/stream/jp/bs11/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/021ggh6G/bs-12-jp.png" group-title="CHANNEL | JAPAN",BS 12
+##https://haru.charandom.blog/stream/jp/bs_12/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/T2NVBCVV/wowow-cinema.png" group-title="CHANNEL | JAPAN",WOWOW CINEMA
+https://ri.shinori.my.id/pxx.php?shk_cid=bs07
+##https://haru.charandom.blog/stream/jp/wowow_cinema/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/NMfXzHLL/wowow-prime.png" group-title="CHANNEL | JAPAN",WOWOW PRIME
+https://ri.shinori.my.id/pxx.php?shk_cid=bs12
+##https://haru.charandom.blog/stream/jp/wowow_prime/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hjymWt73/wowow-live.png" group-title="CHANNEL | JAPAN",WOWOW LIVE
+https://ri.shinori.my.id/pxx.php?shk_cid=bs20
+##https://haru.charandom.blog/stream/jp/wowow_live/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RVbwkVHm/wowow-plus-jp.png" group-title="CHANNEL | JAPAN",WOWOW PLUS
+##https://haru.charandom.blog/stream/jp/wowow_plus/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/yYbg1DHs/ezgif-7bc79c4b91703ea2.png" group-title="CHANNEL | JAPAN",GREEN CHANNEL
+https://ri.shinori.my.id/pxx.php?shk_cid=bs14
+##https://haru.charandom.blog/stream/jp/green_channel/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://xuanzi-storage.netgenx.site/icons/icon_ouj.png" group-title="CHANNEL | JAPAN",HOSO DAIGAKU EX
+##https://haru.charandom.blog/stream/jp/hoso_daigaku_ex/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bJq8jMV3/j-sports-1-jp.png" group-title="CHANNEL | JAPAN",J SPORTS 1
+https://ri.shinori.my.id/pxx.php?shk_cid=bs18
+##https://haru.charandom.blog/stream/jp/jsport_1/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Gt2C4DCB/j-sports-2-jp.png" group-title="CHANNEL | JAPAN",J SPORTS 2
+https://ri.shinori.my.id/pxx.php?shk_cid=bs19
+##https://haru.charandom.blog/stream/jp/jsport_2/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RVWm9wGB/j-sports-3-jp.png" group-title="CHANNEL | JAPAN",J SPORTS 3
+https://ri.shinori.my.id/pxx.php?shk_cid=bs21
+##https://haru.charandom.blog/stream/jp/jsport_3/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bwbjS8KW/j-sports-4-jp.png" group-title="CHANNEL | JAPAN",J SPORTS 4
+https://ri.shinori.my.id/pxx.php?shk_cid=bs22
+##https://haru.charandom.blog/stream/jp/jsport_4/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/T1hzdXVs/sky-a-jp.png" group-title="CHANNEL | JAPAN",SKY A
+https://ri.shinori.my.id/pxx.php?shk_cid=cs01
+##https://haru.charandom.blog/stream/jp/sky_a/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hj4FYmfF/golf-network-jp.png" group-title="CHANNEL | JAPAN",GOLF NETWORK
+https://ri.shinori.my.id/pxx.php?shk_cid=cs03
+##https://haru.charandom.blog/stream/jp/golf_network/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/qB5fmz0k/gaora-sportspng-jp.png" group-title="CHANNEL | JAPAN",GAORA SPORTS
+https://ri.shinori.my.id/pxx.php?shk_cid=cs17
+##https://haru.charandom.blog/stream/jp/gaora_sports/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/fbZ13d7L/fighting-tv-samurai-jp.png" group-title="CHANNEL | JAPAN",FIGHTING TV SAMURAI!
+##https://haru.charandom.blog/stream/jp/fighting_tv_samurai/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/C5WQwnLy/sports-live-plus-jp.png" group-title="CHANNEL | JAPAN",SPORT LIVE +
+##https://haru.charandom.blog/stream/jp/sport_live_plus/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/14hJkxJK/channel-neco-jp.png" group-title="CHANNEL | JAPAN",CHANNEL NECO
+##https://haru.charandom.blog/stream/jp/neco_ch/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/PfFSZn1D/ezgif-4a0b364c23aa0638.png" group-title="CHANNEL | JAPAN",MEN'S NECO CHANNEL
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a4f627d962f2487f9d34c723f662ad5e:76b6fc1d5c60dcbadea1fe42338c95b4
+https://streaml01cf.nxtv.jp/p-menecoch01-amni5j72tc/index1/manifest.mpd
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rmrtsrvd/pigoo-jp.png" group-title="CHANNEL | JAPAN",IDOL SENMON CHANNEL PIGOO
+##https://haru.charandom.blog/stream/jp/pigoo_nsfw/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ncqJCn8T/v-paradise-jp.png" group-title="CHANNEL | JAPAN",V PARADISE
+##https://haru.charandom.blog/stream/jp/v_paradise_nsfw/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Hk3Fyx6S/mei-tele-next-jp.png" group-title="CHANNEL | JAPAN",ME~TELE NEXT
+##https://haru.charandom.blog/stream/jp/me-tele_next/stream-output.m3u8?mode=hls
+
+##EXTINF:-1 tvg-logo="https://i.postimg.cc/k4VjTLvw/ezgif-4de86442bd9f7adb.png",DANCE CHANNEL BY ENTERME~TELE
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wxmyznMh/ezgif-25ad72bb90dd1ed0.png" group-title="CHANNEL | JAPAN",ACTION CHANNEL
+##https://haru.charandom.blog/stream/jp/action_channel/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/KjSY4v4F/ezgif-2b30c781cd1bdc90.png" group-title="CHANNEL | JAPAN",MYSTERY CHANNEL
+##https://haru.charandom.blog/stream/jp/mystery_channel/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/s2c3cD7W/animax-jp.png" group-title="CHANNEL | JAPAN",ANIMAX JAPAN
+https://ri.shinori.my.id/pxx.php?shk_cid=bs15
+##https://haru.charandom.blog/stream/jp/animax/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bJGN8jgZ/ezgif-47ac5d8b2d5dc88b.png" group-title="CHANNEL | JAPAN",DISNEY CHANNEL JAPAN
+https://ri.shinori.my.id/pxx.php?shk_cid=bs24
+##https://haru.charandom.blog/stream/jp/disney_channel/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/NfyZ2dpC/dlife-jp.png" group-title="CHANNEL | JAPAN",DLIFE
+##https://haru.charandom.blog/stream/jp/dlife/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/k57R2bQY/nihon-eiga-senmon-channel.png" group-title="CHANNEL | JAPAN",NIHON EIGA SENMON CHANNEL
+https://ri.shinori.my.id/pxx.php?shk_cid=bs23
+##https://haru.charandom.blog/stream/jp/nihon_eiga_senmon/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/VN0bt3DL/ezgif-1a398781041eced8.png" group-title="CHANNEL | JAPAN",TSURI VISION
+https://ri.shinori.my.id/pxx.php?shk_cid=bs25
+##https://haru.charandom.blog/stream/jp/fishing_vision/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/1tqqg6pz/ezgif-72b1bcb6a63b6698.png" group-title="CHANNEL | JAPAN",SPACE SHOWER TV
+https://ri.shinori.my.id/pxx.php?shk_cid=bs26
+##https://haru.charandom.blog/stream/jp/space_shower_tv/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/gJtGy4Q8/ezgif-66f3ede521dabf8d.png" group-title="CHANNEL | JAPAN",J:COM BS
+https://ri.shinori.my.id/pxx.php?shk_cid=bs31
+##https://haru.charandom.blog/stream/jp/jcom_bs/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Wpgz7p2V/ezgif-1f3bf3577f45e4c3.png" group-title="CHANNEL | JAPAN",BS YOSHIMOTO
+##https://haru.charandom.blog/stream/jp/bs_yoshimoto/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/x8mLvScp/jidaigeki-senmon-channel.png" group-title="CHANNEL | JAPAN",JIDAIGEKI SENMON CHANNEL
+https://ri.shinori.my.id/pxx.php?shk_cid=cs04
+##https://haru.charandom.blog/stream/jp/jidaigeki_senmon/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SKK8Z9nP/home-drama-channel.png" group-title="CHANNEL | JAPAN",HOME DRAMA CHANNEL
+https://ri.shinori.my.id/pxx.php?shk_cid=cs05
+##https://haru.charandom.blog/stream/jp/home_drama_channel/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/nh2BY2cy/music-japan.png" group-title="CHANNEL | JAPAN",MUSIC JAPAN
+https://ri.shinori.my.id/pxx.php?shk_cid=cs06
+##https://haru.charandom.blog/stream/jp/music_japan_tv/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RhhyRd9W/kidsstation.png" group-title="CHANNEL | JAPAN",KIDS STATION
+https://ri.shinori.my.id/pxx.php?shk_cid=cs07
+##https://haru.charandom.blog/stream/jp/kids_station_tv/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MT9DhXsQ/discovery-channel-east-us.png" group-title="CHANNEL | JAPAN",DISCOVERY JAPAN
+https://ri.shinori.my.id/pxx.php?shk_cid=cs08
+##https://haru.charandom.blog/stream/jp/discovery_channel/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/C1N605xJ/ezgif-8555b7b37bf77e14.png" group-title="CHANNEL | JAPAN",HISTORY JAPAN
+https://ri.shinori.my.id/pxx.php?shk_cid=cs09
+##https://haru.charandom.blog/stream/jp/history/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/zvGZSh7s/ezgif-2dcbfe21e36f2e9c.png" group-title="CHANNEL | JAPAN",NATIONAL GEOGRAPHIC JAPAN
+https://ri.shinori.my.id/pxx.php?shk_cid=cs10
+##https://haru.charandom.blog/stream/jp/national_geographic_japan/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/nLxtKmGw/tabi-channel.png" group-title="CHANNEL | JAPAN",TABI CHANNEL
+https://ri.shinori.my.id/pxx.php?shk_cid=cs12
+##https://haru.charandom.blog/stream/jp/tabi_channel/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/65m2rztL/kayo-pops-jp.png" group-title="CHANNEL | JAPAN",KAYO POPS
+https://ri.shinori.my.id/pxx.php?shk_cid=cs13
+##https://haru.charandom.blog/stream/jp/kayo_pops/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/BZz9YkCp/movie-plus-jp.png" group-title="CHANNEL | JAPAN",MOVIE PLUS
+https://ri.shinori.my.id/pxx.php?shk_cid=cs14
+##https://haru.charandom.blog/stream/jp/movie_plus/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hjxcK4BL/ezgif-10ac70a3f04a76f8.png" group-title="CHANNEL | JAPAN",BBC JAPAN
+https://ri.shinori.my.id/pxx.php?shk_cid=cs15
+##https://haru.charandom.blog/stream/jp/bbc_news/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ydr5G30F/cnn-j-us-jp.png" group-title="CHANNEL | JAPAN",CNN J
+https://ri.shinori.my.id/pxx.php?shk_cid=cs16
+##https://haru.charandom.blog/stream/jp/cnnj/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Dw13nxbf/ezgif-116532a95cd5d013.png" group-title="CHANNEL | JAPAN",MTV JAPAN
+https://ri.shinori.my.id/pxx.php?shk_cid=cs18
+##https://haru.charandom.blog/stream/jp/mtv/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MTNN9RGp/ezgif-77b4010a614c76fe.png" group-title="CHANNEL | JAPAN",JOSEI CHANNEL LALA TV
+https://ri.shinori.my.id/pxx.php?shk_cid=cs19
+##https://haru.charandom.blog/stream/jp/lala_tv/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bNBjDc1F/family-gekijyo-jp-png-(132-99).png" group-title="CHANNEL | JAPAN",FAMILY GEKIJYO
+https://ri.shinori.my.id/pxx.php?shk_cid=cs20
+##https://haru.charandom.blog/stream/jp/family_gekijyo/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/J0XLc5SD/mondo-tv-jp.png" group-title="CHANNEL | JAPAN",MONDO TV
+https://ri.shinori.my.id/pxx.php?shk_cid=cs21
+##https://haru.charandom.blog/stream/jp/mondo_tv/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/0N1FD8jn/eisei-gekijo-png-(132-99).png" group-title="CHANNEL | JAPAN",EISEI GEKIJO
+https://ri.shinori.my.id/pxx.php?shk_cid=cs22
+##https://haru.charandom.blog/stream/jp/eisei_gekijo/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZYF3G1C8/ezgif-25b44273c3da45fc.png" group-title="CHANNEL | JAPAN",DISNEY JR. JAPAN
+https://ri.shinori.my.id/pxx.php?shk_cid=cs23
+##https://haru.charandom.blog/stream/jp/disney_junior/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/L4Y17Nfh/ezgif-2-1b576c2a7f.png" group-title="CHANNEL | JAPAN",ANIMAL PLANET JAPAN
+https://ri.shinori.my.id/pxx.php?shk_cid=cs24
+##https://haru.charandom.blog/stream/jp/animal_planet/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/g0ft8QZm/ezgif-7fcea27e75a5aab2.png" group-title="CHANNEL | JAPAN",CARTOON NETWORK JAPAN
+https://ri.shinori.my.id/pxx.php?shk_cid=cs25
+##https://haru.charandom.blog/stream/jp/cartoon_network/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/KzZWpJnQ/toei-channel-png-(132-99).png" group-title="CHANNEL | JAPAN",TOEI CH.
+https://ri.shinori.my.id/pxx.php?shk_cid=cs27
+##https://haru.charandom.blog/stream/jp/toei_channel/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/3wq829tF/takarazuka-sky-stage.png" group-title="CHANNEL | JAPAN",TAKARAZUKA SKY STAGE
+https://ri.shinori.my.id/pxx.php?shk_cid=cs28
+##https://haru.charandom.blog/stream/jp/takarazuka_sky_stage/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/j22Ft235/channel-ginga-png-(132-99).png" group-title="CHANNEL | JAPAN",CHANNEL GINGA
+https://ri.shinori.my.id/pxx.php?shk_cid=cs29
+##https://haru.charandom.blog/stream/jp/channel_ginga/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/90MWNR45/ezgif-25d2b32d74936b1c.png" group-title="CHANNEL | JAPAN",SUPER! DRAMA TV
+
+#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/mm/music_air_networks.png" group-title="CHANNEL | JAPAN",MUSIC AIR
+##https://haru.charandom.blog/stream/jp/music_air/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d3jcN99Z/music-on-tv.png" group-title="CHANNEL | JAPAN",MUSIC ON! TV
+##https://haru.charandom.blog/stream/jp/music_on_tv/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/0QvtX1XS/tetsudo-channel-jp.png" group-title="CHANNEL | JAPAN",TETSUDO CHANNEL
+##https://haru.charandom.blog/stream/jp/tetsudo_channel/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sDgLRyj9/the-cinema-jp.png" group-title="CHANNEL | JAPAN",THE CINEMA
+##https://haru.charandom.blog/stream/jp/the_cinema/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rp1xqbQH/ezgif-2fe1eff0726c7447.png" group-title="CHANNEL | JAPAN",WNI WEATHER NEWS
+##https://haru.charandom.blog/stream/jp/weather_news/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/t478Fbwc/igoshogi.png" group-title="CHANNEL | JAPAN",IGO SHOGI CHANNEL
+##https://haru.charandom.blog/stream/jp/shogi_channel/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/zf2B0qG4/kbs-world-jp.png" group-title="CHANNEL | JAPAN",KBS WORLD JAPAN
+##https://haru.charandom.blog/stream/jp/kbs_world/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Vk4KzJvh/ezgif-2076f155ab8be857.png" group-title="CHANNEL | JAPAN",KNTV
+##https://haru.charandom.blog/stream/jp/kntv/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/jdYj8gtp/m-net-jp.png" group-title="CHANNEL | JAPAN",MNET JAPAN
+##https://haru.charandom.blog/stream/jp/mnet/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/C10pk7nd/shop-channel-jp.png" group-title="CHANNEL | JAPAN",SHOP CHANNEL JAPAN
 https://stream3.shopch.jp/HLS/master.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="qvc.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/premium/525.gif",QVC
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wBKCY2V5/qvc-jp.png" group-title="CHANNEL | JAPAN",QVC JAPAN
 https://d1flvb4iqlercm.cloudfront.net/r-channel/live.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="gstv.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/premium/527.gif",GSTV
+https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/8549WSVw/gstv-us-jp.png" group-title="CHANNEL | JAPAN",GSTV
 https://rch01e-alive-hls.akamaized.net/15bcd044c531aa99/out/v1/339db39dc83c421f94a8cebb777e4d02/index.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="jidaigekisenmonchannel.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs292.gif",Jidaigeki Senmon
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs04#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="eiseigekijo.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs219.gif",Eisei Gekijo
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs22#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="movieplus.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs240.gif",Movie Plus
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs14#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="golfnetwork.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs262.gif",Golf Network
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs03#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="musicjapantv.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/premium/639.gif",Music Japan
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs06#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="lalatv.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs314.gif",LaLa TV
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs19#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="takarazukaskystage.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs290.gif",Sky Stage
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs28#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="nationalgeographic.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs343.gif",National Geographic
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs10#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="disneyjunior.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs339.gif",Disney Junior
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs23#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="discoverychannelsoutheastasia.sg@japan" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs340.gif",Discovery  
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs08#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="animalplanet.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs341.gif",Animal Planet
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs24#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="history.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs342.gif",History Channel
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs09#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="kntv.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/premium/657.gif",KNTV
-https://akariko−bck1.sankuria.sbs/stream/jp/kntv/stream-output.m3u8?mode=hls
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="ntvnews24.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs349.gif",NTV News24
-https://akariko−bck1.sankuria.sbs/stream/jp/ntv_news24/stream-output.m3u8?mode=hls
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="cnnj.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs354.gif",CNNj 
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs16#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="bbcnews.uk@asiapacific" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs353.gif",BBC News  
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs15#.m3u8
-EXTINF:-1 group-title="CHANNEL | JAPAN" tvg-id="tbsnewscs.jp" tvg-logo="https://www.skyperfectv.co.jp/library/common/img/channel/icon/basic/cs351.gif",TBS News
-https://naori-test.netgenx.site/pxx.php?shk_cid=cs11#.m3u8
+https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)
+
+#EXTINF:-1 tvg-logo="https://prcdn.freetls.fastly.net/release_image/4767/226/4767-226-3cda85565371451b13966bc6678fd8a2-2350x306.jpg" group-title="CHANNEL | JAPAN",STOCKVOICE TV JAPAN
+https://p14080-live02.videog.jp/stockvoice/abr-streamnt/playlist_dvr.m3u8
+
+#EXTINF:-1 tvg-logo="https://prcdn.freetls.fastly.net/release_image/4767/226/4767-226-3cda85565371451b13966bc6678fd8a2-2350x306.jpg" group-title="CHANNEL | JAPAN",STOCKVOICE TV LIVE
+https://p14080-live02.videog.jp/stockvoice/abr-streamnt/svlivent/1.5m/chunks_dvr.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/52Bf9BR6/ezgif-22ed79db444c36eb.png" group-title="CHANNEL | JAPAN",GTN TYPHOME TEAM GAKI 24/7
+https://hamada.gaki-no-tsukai.stream/hls/test.m3u8
+
+#EXTINF:-1 tvg-logo="https://statics.tver.jp/images/icon/ntv.jpg" group-title="CHANNEL | JAPAN",NITTELE SYSTEM
+https://live-tver-simul-ntv.streaks.jp/938232e586b34196b704a5839663984b/cb593b5eafbb4645907e979d757e1dd5/manifest_1.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bJxkg57r/ezgif-22c5537b857750d9.png" group-title="CHANNEL | JAPAN",NTV NEWS24
+##https://live-tver-splive.streaks.jp/31966fcb839e41d686f4de277069b7e7/f9ab86d37d93450d945901933d9d64f9/manifest_1.m3u8
+
+#EXTINF:-1 tvg-logo="https://statics.tver.jp/images/content/thumbnail/live/xlarge/lexcqiug5m.jpg" group-title="CHANNEL | JAPAN",TBS NEWS DIG
+##https://live-tver-splive.streaks.jp/05a91aefdac545aabba48738d9070a8b/b2a39ea960a24ca6a593dd1b0eaf8150/manifest_1.m3u8
+
+#EXTINF:-1 tvg-logo="https://statics.tver.jp/images/icon/tbs.jpg?v=2" group-title="CHANNEL | JAPAN",TBS SYSTEM
+https://ssai-variants.streaks.jp/v5/tver-simul-tbs/8e4c80725b9842cdb0f6f91260945222/b72f7e116957436b824f95d5138ea7a3/manifest/13df2e5de86b5ff0c5c3522d82e73a5fbf55aac1/pro-mt-176-7925/2a38d855-a521-4d96-a6c7-933a0bf29754/0.m3u8?pdt=-9133&session=2a38d855-a521-4d96-a6c7-933a0bf29754&vt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlZGdlIjoidGJzLWxpdmUtY2RuLnR2ZXIuanAiLCJvZmZzZXQiOjksInBkdCI6Ii05MTMzIn0.wWY9OBF4yy2xGYlTx_N_eud7S1bwrGw7oXya1meGNFY
+
+#EXTINF:-1 tvg-logo="https://statics.tver.jp/images/icon/cx.jpg?v=2" group-title="CHANNEL | JAPAN",FUJI TV SYSTEM
+https://ssai-variants.streaks.jp/v5/tver-simul-cx/a78ebf1910144ba287907ec691bdc863/4817bf371f214463a3609e17a365f098/manifest/13df2e5de86b5ff0c5c3522d82e73a5fbf55aac1/pro-mt-178-7884/2d0e62ec-afcb-4689-a1f0-d17fb79b5562/0.m3u8?pdt=-6627&session=2d0e62ec-afcb-4689-a1f0-d17fb79b5562&vt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlZGdlIjoiY3gtbGl2ZS1jZG4udHZlci5qcCIsIm9mZnNldCI6OSwicGR0IjoiLTY2MjcifQ.rGchZoAv-VWLdrkowF0VYMb-geWaK_ZcFhYhXb5HolM
+
+#EXTINF:-1 tvg-logo="https://statics.tver.jp/images/icon/ex.jpg?v=2" group-title="CHANNEL | JAPAN",TV ASAHI SYSTEM
+https://ssai-variants.streaks.jp/v5/tver-simul-ex/498c4512f66846f1b0a5a3320ee035c3/ce98cb0b48994b50a76dba08ea894e24/manifest/13df2e5de86b5ff0c5c3522d82e73a5fbf55aac1/pro-mt-175-8158/b92b4043-6632-4d74-b9c7-d8444a4eb355/0.m3u8?pdt=-16847&session=b92b4043-6632-4d74-b9c7-d8444a4eb355&vt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlZGdlIjoiZXgtbGl2ZS1jZG4udHZlci5qcCIsIm9mZnNldCI6OSwicGR0IjoiLTE2ODQ3In0.LmScKQAVVQYt76GM-z64D8Py0KfYRz-3H5zc6GDcBj0
+
+#EXTINF:-1 tvg-logo="https://statics.tver.jp/images/icon/tx.jpg?v=2" group-title="CHANNEL | JAPAN",TELETO SYSTEM
+https://ssai-variants.streaks.jp/v5/tver-simul-tx/035622a82bcb46bc8e41ca5351f95a00/3887c96991ce4ae1bec43ea19f24c4d5/manifest/13df2e5de86b5ff0c5c3522d82e73a5fbf55aac1/pro-mt-177-8159/0f5f5883-a6c1-4cd1-a4c6-0f0a14c9e49b/0.m3u8?pdt=-11501&session=0f5f5883-a6c1-4cd1-a4c6-0f0a14c9e49b&vt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlZGdlIjoidHgtbGl2ZS1jZG4udHZlci5qcCIsIm9mZnNldCI6OSwicGR0IjoiLTExNTAxIn0.ENL1yqihdtixoLM2vqtt9oZ3caukXFFuLBwGeXXwUH0
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/3NTtDrZ1/ezgif-19eba1f4bd3d1f42.png" group-title="CHANNEL | JAPAN",ANIMAX FREE
+https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/J4jXtcyv/ezgif-13bc425f8bb1e4e2.png" group-title="CHANNEL | JAPAN",JIDAIGEKI TV
+https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/L8D5cx7F/ezgif-1f4cf32f6c33ce69.png" group-title="CHANNEL | JAPAN",IGO SHOGI LITE
+https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/D037JGHv/ezgif-1248da812f0cd6a1.png" group-title="CHANNEL | JAPAN",LEMINO TV
+https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wTbbwzxB/ezgif-11babc0077f92c91.png" group-title="CHANNEL | JAPAN",ENTAME ASIA FREE
+https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/W4srrFR8/ezgif-13a60b80298c0555.png" group-title="CHANNEL | JAPAN",BUSINESS PREMIUM CHANNEL
+https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/gc3ZMHYK/ezgif-13b5ea35038adb73.png" group-title="CHANNEL | JAPAN",ORICON NEWS
+https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/vZRyB5Ry/ezgif-169ad8e8e661c5a9.png" group-title="CHANNEL | JAPAN",MARUGOTO KYUSHU CH
+https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/6625pW72/ezgif-1a1b65b9765ad619.png" group-title="CHANNEL | JAPAN",MARUGOTO HOKKAIDO CH
+https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/kgM0Ds17/ezgif-1f24effd07083675.png" group-title="CHANNEL | JAPAN",PIA RAKUGO ZANMAI
+https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wB0pxPcH/ezgif-112daa1bfbaf5e49.png" group-title="CHANNEL | JAPAN",F+
+https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hvbFw5jg/ezgif-103574073560c1fd.png" group-title="CHANNEL | JAPAN",TOKAI ROKIPO CH
+https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5t3C4xR7/ezgif-1598bb4387d83820.png" group-title="CHANNEL | JAPAN",PETTO TV
+https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY3L0Mhg/ezgif-12fd6ddd8c230c44.png" group-title="CHANNEL | JAPAN",CAMP OUTDOOR POWERED BY HAPPYCAN
+https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/x8S8Mhh0/ezgif-117c694bf1527719.png" group-title="CHANNEL | JAPAN",KYO NO GOHAN NANI?
+https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/jqXtMDJJ/ezgif-16eb24c084e8bfeb.png" group-title="CHANNEL | JAPAN",MIRU TABI
+https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/gjqVZvSY/ezgif-1180ae2c9464dd78.png" roup-title="CHANNEL | JAPAN",GOLF LIFE
+https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Pr7G7Yfr/ezgif-152b21f3c285acf0.png" group-title="CHANNEL | JAPAN",HANRYU CHANNEL
+https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/GmqJM9ND/ezgif-42bd599a9180b319.png" group-title="CHANNEL | JAPAN",FREE TV NEWS POWERED BY 17LIVE
+https://livetv.fastv.jp/channel_assembly/699989FA00007532CED8/master.m3u8
+
+=================================================================================================================================
+
+
 
 
 
@@ -4886,22 +5295,22 @@ SEDANG PERBAIKAN SEDANG PERBAIKAN SEDANG PERBAIKAN SEDANG PERBAIKAN SEDANG PERBA
 https://pixeldrain.com/api/file/nYm6ev6w?download|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 
 #EXTM3U
-#EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhWXo5QVOQXwJ37zBIvXq1OKezvruKvZOIqsH5XI2bQ&s=10", 15:30 WIB PERSITA VS BHAYANGKARA
+##EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhWXo5QVOQXwJ37zBIvXq1OKezvruKvZOIqsH5XI2bQ&s=10", 15:30 WIB PERSITA VS BHAYANGKARA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
 
-#EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhWXo5QVOQXwJ37zBIvXq1OKezvruKvZOIqsH5XI2bQ&s=10", 15:30 WIB PSIM YOGYAKARTA VS AREMA FC
+##EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhWXo5QVOQXwJ37zBIvXq1OKezvruKvZOIqsH5XI2bQ&s=10", 15:30 WIB PSIM YOGYAKARTA VS AREMA FC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
 
-#EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhWXo5QVOQXwJ37zBIvXq1OKezvruKvZOIqsH5XI2bQ&s=10", 19:00 WIB PERSIB BANDUNG VS PSS SLEMAN
+##EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhWXo5QVOQXwJ37zBIvXq1OKezvruKvZOIqsH5XI2bQ&s=10", 19:00 WIB PERSIB BANDUNG VS PSS SLEMAN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
 
-#EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhWXo5QVOQXwJ37zBIvXq1OKezvruKvZOIqsH5XI2bQ&s=10", 19:00 WIB PERSIK KEDIRI VS PERSIJAP JEPARA
+##EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhWXo5QVOQXwJ37zBIvXq1OKezvruKvZOIqsH5XI2bQ&s=10", 19:00 WIB PERSIK KEDIRI VS PERSIJAP JEPARA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel3.m3u8
@@ -5610,7 +6019,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #EXTINF:-1 tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-id="beIN Sports 3 Indonesia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c4/Logo_bein_sports_3.png" group-title="CHANNEL | SPORTS",beIN Sports 3
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/66/Logo_PSJ_TV.png" group-title="CHANNEL | SPORTS", PSJ TV
+##EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/66/Logo_PSJ_TV.png" group-title="CHANNEL | SPORTS", PSJ TV
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/cubmu/bintangstream/forsattv_pro/sultantvnew.php
 #KODIPROP:inputstream.adaptive.license_key=https://lic-cubmux.konslet.workers.dev/4rr0w/play.wv
@@ -5675,7 +6084,149 @@ https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 #EXTINF:-1 tvg-logo="https://imglink.cc/cdn/kIiut6WBq0.jpg" group-title="CHANNEL | SPORTS",BeIN Sports Xtra
 https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 
-#EXTINF:-1 tvg-id="auto.eurosport.2" group-title="CHANNEL | SPORTS" tvg-logo="https://i.imgur.com/w3DDnrr.jpeg", TRUE SPORTS 2
+====================================================================================================================
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT.png" group-title="CHANNEL | SPORTS",CANAL+SPORT
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/876
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT_2.png" group-title="CHANNEL | SPORTS",CANAL+SPORT 2
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/877
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT_3.png" group-title="CHANNEL | SPORTS",CANAL+SPORT 3
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/878
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT_4.png" group-title="CHANNEL | SPORTS",CANAL+SPORT 4
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/879
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT_5.png" group-title="CHANNEL | SPORTS",CANAL+SPORT 5
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/889
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/pl/CANAL_SPORT_6.png",CANAL+SPORT 6
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/158703
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/pl/CANAL_SPORT_7.png" group-title="CHANNEL | SPORTS",CANAL+SPORT 7
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/158702
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SKn1Tc2x/CANAL-EXTRA1.png" group-title="CHANNEL | SPORTS",CANAL+EXTRA 1
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/128981
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/CL42zhT6/CANAL-EXTRA2.png" group-title="CHANNEL | SPORTS",CANAL+EXTRA 2
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/128982
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/CLJvwcbh/CANAL-EXTRA3.png" group-title="CHANNEL | SPORTS",CANAL+EXTRA 3
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/128983
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/J05pDqgb/CANAL-EXTRA4.png" group-title="CHANNEL | SPORTS",CANAL+EXTRA 4
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/128984
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/D0nT3WFf/Canal360-1920x1080.png" group-title="CHANNEL | SPORTS",CANAL+360
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/132374
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/poland/ELEVEN_SPORTS_1.png" group-title="CHANNEL | SPORTS",ELEVEN SPORTS 1
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/880
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/poland/ELEVEN_SPORTS_2.png" group-title="CHANNEL | SPORTS",ELEVEN SPORTS 2
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/881
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/poland/ELEVEN_SPORTS_3.png" group-title="CHANNEL | SPORTS",ELEVEN SPORTS 3
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/882
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/poland/ELEVEN_SPORTS_4.png" group-title="CHANNEL | SPORTS",ELEVEN SPORTS 4
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/883
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/kg70fS4V/ezgif-528249ff5c6b1314.png" group-title="CHANNEL | SPORTS",POLSAT SPORT 1
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/34309
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/kXN42Wz8/ezgif-5dccd21b8cde8e25.png" group-title="CHANNEL | SPORTS",POLSAT SPORT 2
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/886
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/L4cYY9XM/ezgif-558dc91d0196fc03.png" group-title="CHANNEL | SPORTS",POLSAT SPORT 3
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/887
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/WzPWtRqV/ezgif-51484d7cb1f57878.png" group-title="CHANNEL | SPORTS",POLSAT SPORT FIGHT
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/888
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RhF37hH7/ezgif-5f907dc200001158.png" group-title="CHANNEL | SPORTS",POLSAT SPORT PREMIUM 1
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/870
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Y2sjcpgh/ezgif-51449f00407955a7.png" group-title="CHANNEL | SPORTS",POLSAT SPORT PREMIUM 2
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/871
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/pl/POLSAT_SPORT_EXTRA_1.png" group-title="CHANNEL | SPORTS",POLSAT SPORT EXTRA 1
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/874
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/pl/POLSAT_SPORT_EXTRA_2.png" group-title="CHANNEL | SPORTS",POLSAT SPORT EXTRA 2
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/875
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/pl/POLSAT_SPORT_EXTRA_3.png" group-title="CHANNEL | SPORTS",POLSAT SPORT EXTRA 3
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/872
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/pl/POLSAT_SPORT_EXTRA_4.png" group-title="CHANNEL | SPORTS",POLSAT SPORT EXTRA 4
+http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/873
+
+#EXTINF:-1 tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-cricket-501-au.png" group-title="CHANNEL | SPORTS",FOX SPORTS 501
+http://31.43.191.125:8080/restream/restream/25029
+
+#EXTINF:-1 tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-league-502-au.png" group-title="CHANNEL | SPORTS",FOX SPORTS 502
+http://31.43.191.125:8080/restream/restream/25030
+
+#EXTINF:-1 tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-503-au.png" group-title="CHANNEL | SPORTS",FOX SPORTS 503
+http://31.43.191.125:8080/restream/restream/25031
+
+#EXTINF:-1 tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-footy-504-au.png" group-title="CHANNEL | SPORTS",FOX SPORTS 504
+http://31.43.191.125:8080/restream/restream/25032
+
+#EXTINF:-1 tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-505-au.png" group-title="CHANNEL | SPORTS",FOX SPORTS 505
+http://31.43.191.125:8080/restream/restream/25033
+
+#EXTINF:-1 tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-506-au.png" group-title="CHANNEL | SPORTS",FOX SPORTS 506
+http://31.43.191.125:8080/restream/restream/25034
+
+#EXTINF:-1 tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-507-hd-au.png" group-title="CHANNEL | SPORTS",FOX SPORTS 507
+http://31.43.191.125:8080/restream/restream/25035
+
+#EXTINF:-1 tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-news-au.png" group-title="CHANNEL | SPORTS",FOX SPORTS NEWS
+http://31.43.191.125:8080/restream/restream/25036
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/newzealand/skysport1.png" group-title="CHANNEL | SPORTS",SKY SPORT 1
+http://31.43.191.125:8080/restream/restream/56471
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/newzealand/skysport2.png" group-title="CHANNEL | SPORTS",SKY SPORT 2
+http://31.43.191.125:8080/restream/restream/56472
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/newzealand/skysport4.png" group-title="CHANNEL | SPORTS",SKY SPORT 4
+http://31.43.191.125:8080/restream/restream/56474
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/newzealand/skysport5.png" group-title="CHANNEL | SPORTS",SKY SPORT 5
+http://31.43.191.125:8080/restream/restream/146817
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/newzealand/skysport6.png" group-title="CHANNEL | SPORTS",SKY SPORT 6
+http://31.43.191.125:8080/restream/restream/56476
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/newzealand/skysport7.png" group-title="CHANNEL | SPORTS",SKY SPORT 7
+http://31.43.191.125:8080/restream/restream/56477
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/newzealand/skysport9.png" group-title="CHANNEL | SPORTS",SKY SPORT 9
+http://31.43.191.125:8080/restream/restream/56479
+
+====================================================================================================================
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sxrWhXYv/ezgif-3f3ab74b1fad6153.png" group-title="CHANNEL | SPORTS",CANAL MOTOR
+http://digicom.hls.iptvdc.com/canalmotor/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://github.com/iprtl/p1/raw/master/logo/KANAL1SPORT.webp" group-title="CHANNEL | SPORTS",KANAL 1 SPORT
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://drm.antik.sk/widevine/key
+https://dash2.antik.sk/stream/hisi_arena_sport1/playlist_cbcs.mpd
+
+#EXTINF:-1 tvg-logo="https://github.com/iprtl/p1/raw/master/logo/KANAL1XTRA.webp" group-title="CHANNEL | SPORTS",KANAL 1 XTRA
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://drm.antik.sk/widevine/key
+https://dash2.antik.sk/stream/hisi_as2/playlist_cbcs.mpd
+
+====================================================================================================================
+
+#EXTINF:-1 tvg-id="auto.eurosport.2" tvg-logo="https://i.imgur.com/w3DDnrr.jpeg" group-title="CHANNEL | SPORTS", TRUE SPORTS 2
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1234&ch=truesporthd2
 #EXTVLCOPT:http-user-agent=Plus-Official-Box
@@ -5860,57 +6411,77 @@ https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd
 DALAM SATU BARIS DALAM SATU BARIS DALAM SATU BARIS DALAM SATU BARIS DALAM SATU BARIS DALAM SATU BARIS DALAM SATU BARIS DALAM SATU BARIS DALAM SATU BARIS
 ========================================================================================================================================================================
 
-#EXTINF:-1 tvg-id="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="CHANNEL | SPORTS", ESPN
-https://sw.run/CAMPWIKI-ESPN1
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/mgpcMhh5/ezgif-7756803966f786.png",ESPN
+http://go.iptvhn.net:25461/live/5794/57942022/836.ts
 
-#EXTINF:-1 tvg-id="ESPN2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="CHANNEL | SPORTS", ESPN 2
-https://sw.run/CAMPWIKI-ESPN2
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/4xvGk0RV/ezgif-77fcf5a0b6df68.png",ESPN 2
+http://181.224.255.210:8001/play/a0oj/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="CHANNEL | SPORTS", ESPN 3
-https://sw.run/CAMPWIKI-ESPN3
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/43dhYV58/espn-3-america-latina-us.png",ESPN 3
+http://go.iptvhn.net:25461/live/5794/57942022/838.ts
 
-#EXTINF:-1 tvg-id="ESPN4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="CHANNEL | SPORTS", ESPN 4
-https://sw.run/CAMPWIKI-ESPN4
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/yNtWW5W4/espn-4-america-latina-us.png",ESPN 4
+http://181.224.255.210:8001/play/a0og/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/ESPN_5_Logo.png/960px-ESPN_5_Logo.png" group-title="CHANNEL | SPORTS", ESPN 5
-https://sw.run/CAMPWIKI-ESPN5
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/267TC483/ezgif-767bd372c73d1d.png",ESPN 5
+http://181.224.255.210:8001/play/a0pr/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/3840px-ESPN_6_logo.svg.png" group-title="CHANNEL | SPORTS", ESPN 6
-https://sw.run/CAMPWIKI-ESPN6
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/d0qLzdpY/ezgif-751ad2edbfbc3e.png",ESPN 6
+http://181.224.255.210:8001/play/a0eq/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/1280px-ESPN_7_logo.svg.png" group-title="CHANNEL | SPORTS", ESPN 7
-https://sw.run/CAMPWIKI-ESPN7
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/6pYgtxqm/ezgif-76c650465e751a.png",ESPN 7
+http://181.224.255.210:8001/play/a0m5/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/3xMsDQ6W/ezgif-32b55de3b9425ca5.png",ESPN PREMIUM
+http://181.224.255.210:8001/play/a0pt/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/qv89sZHf/espnews.png",ESPNEWS
+http://41.205.93.154/ESPNNEWS/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/k417YCy5/espn-u.png",ESPNU
+http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/hGn4fpjT/espn-deportes.png",ESPN DEPORTES
+http://186.33.0.101:4430/play/espnhd/index.m3u8
 
 ========================================================================================================================================================================
 DALAM SATU BARIS DALAM SATU BARIS DALAM SATU BARIS DALAM SATU BARIS DALAM SATU BARIS DALAM SATU BARIS DALAM SATU BARIS DALAM SATU BARIS DALAM SATU BARIS
 ========================================================================================================================================================================
 
-
-=======TSN==========
-
-
-#EXTINF:-1 tvg-id="TSN1 HD.ca" group-title="CHANNEL | SPORTS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpPc01UhfLnI02koHLYrG9A_9nqO0QkEAp6ChXxGzLeBGxO6iBLEtUAu8&s=10",TSN 2
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/85dt2d9J/ezgif-1e230f661bf35e.png",TSN 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/140.0
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
 
-#EXTINF:-1 tvg-id="TSN3 HD.ca" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpPc01UhfLnI02koHLYrG9A_9nqO0QkEAp6ChXxGzLeBGxO6iBLEtUAu8&s=10 group-title="CHANNEL | SPORTS", TSN 3
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/9QTTgmvz/ezgif-16da96bd391506.png",TSN 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/Y0J1n7Yr/ezgif-6f2b538b75a1ba.png",TSN 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
 
-#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpPc01UhfLnI02koHLYrG9A_9nqO0QkEAp6ChXxGzLeBGxO6iBLEtUAu8&s=10", TSN 4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/k4kbqD60/ezgif-135a045b526fbf.png",TSN 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
 
-#EXTINF:-1 group-title="CHANNEL | SPORTS;LIVE FORMULA 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpPc01UhfLnI02koHLYrG9A_9nqO0QkEAp6ChXxGzLeBGxO6iBLEtUAu8&s=10", TSN 5
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/yNQnmwQd/ezgif-6c15321cb1fede.png",TSN 5
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-
 
 =======DIGI==========
 
@@ -7840,6 +8411,36 @@ https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/ftv.smil/manifest.mpd
 #EXTINF:-1 tvg-id="FashionTV.id" tvg-name="FashionTV.id" tvg-logo="https://i.imgur.com/UAHzNCj.jpeg" group-title="LIFESTYLE",FASHIONTV PARIS L'ORIGINAL (FEED)
 https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MptJrdMj/ezgif-17bd676d39583966.png" group-title="LIFESTYLE",FASHION BOX
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://webtv.sk/
+#EXTVLCOPT:http-origin=https://webtv.sk
+https://dash3.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://globalfashionchannel.com/wp-content/uploads/2016/03/GFC400r.png" group-title="LIFESTYLE",GLOBAL FASHION CHANNEL
+https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SKWhKQgF/fashion-one-tr.png" group-title="LIFESTYLE",FASHION ONE
+##https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2ee690051.smil/chunklist.m3u8
+http://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SxY4wf8h/world-fashion-channel-ru.png" group-title="LIFESTYLE",WFC.TV ENGLISH
+https://cdn.wfc.tv/cdn/stream-eng-720p.m3u8
+##https://cdn.wfc.tv/cdn/stream-eng-1080p.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SxY4wf8h/world-fashion-channel-ru.png" group-title="LIFESTYLE",WFC.TV RUSSIA
+https://cdn.wfc.tv/cdn/stream-rus-720p.m3u8
+##https://cdn.wfc.tv/cdn/stream-rus-1080p.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Mpg6TFx4/code-fashion-tv-bg.png" group-title="LIFESTYLE",CODE FASHION TV
+https://cdn2.invivo.bg/Codefashion_5500/index.fmp4.m3u8
+##https://cdn2.invivo.bg/Codefashion_5500/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Pq45mdQ6/ezgif-5792d8507d5acb39.png" group-title="LIFESTYLE",CODE HEALTH TV
+https://cdn2.invivo.bg/codehealth_test/index.fmp4.m3u8
+##https://cdn2.invivo.bg/codehealth_test/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 tvg-id="Food.Network.id" tvg-name="Food Network" tvg-logo="https://i.imgur.com/5EFjgG8.jpeg" group-title="LIFESTYLE",FOOD NETWORK (US)
 http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/VCQ4ADX96VH4G8PY7URBWRQU/2419/index.m3u8
@@ -8783,6 +9384,23 @@ https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeetv/default/manifest.mpd
 
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/f3/fc/38/f3fc382afdc0d9aac81da1b8fb268f32.jpg" group-title="FILM", MHz Choice 
 https://mhz-samsung-linear-ca.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/xd6GmPDR/ezgif-746e4d4d422302b2.png" group-title="FILM",FILMBOX+ ONE
+https://nosignal1.antenaplay.ro/hls/fb-one-sd/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/449t4Gdf/ezgif-7b2ddfe36fedee04.png" group-title="FILM",FILMBOX+ FESTIVAL
+https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/1zXSBWFD/ezgif-77e85cc1a820b6f4.png" group-title="FILM",FILMBOX+ EMOTION
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/CK328Jsd/ezgif-73b9a6f6f9577c7c.png" group-title="FILM",FILMBOX+ HITS
+https://nosignal1.antenaplay.ro/hls/fb-hits-sd/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Xqb2YnX8/ezgif-37590f31f4c4a5b9.png" group-title="FILM",FILMBOX+ COMEDY
+https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/fb121cNC/ezgif-348247830baa266b.png" group-title="FILM",FILMBOX+ LOVE & CRIME
+https://nosignal1.antenaplay.ro/hls/fb-love-and-crime-sd/index.m3u8
 
 
 
@@ -10088,12 +10706,12 @@ PIALA DUNIA U17 QATAR
 
 #EXTINF:-1 tvg-id="PIALA DUNIA U17" group-logo="https://i.imgur.com/1pJHLzm.png" group-title="𝗣𝗜𝗔𝗟𝗔 𝗗𝗨𝗡𝗜𝗔 𝗨-𝟭𝟳 𝟮𝟬𝟮𝟲 𝗤𝗔𝗧𝗔𝗥" tvg-logo="https://i.imgur.com/1pJHLzm.png",
 
-#EXTINF:-1 tvg-id="PIALA DUNIA U17" group-title="𝗣𝗜𝗔𝗟𝗔 𝗗𝗨𝗡𝗜𝗔 𝗨-𝟭𝟳 𝟮𝟬𝟮𝟲 𝗤𝗔𝗧𝗔𝗥" tvg-logo="https://i.imgur.com/1pJHLzm.png",19.30 WIB |SENEGAL U17 VS PRANCIS U17 - PIALA DUNIA U-17 2026 QATAR|
+##EXTINF:-1 tvg-id="PIALA DUNIA U17" group-title="𝗣𝗜𝗔𝗟𝗔 𝗗𝗨𝗡𝗜𝗔 𝗨-𝟭𝟳 𝟮𝟬𝟮𝟲 𝗤𝗔𝗧𝗔𝗥" tvg-logo="https://i.imgur.com/1pJHLzm.png",19.30 WIB |SENEGAL U17 VS PRANCIS U17 - PIALA DUNIA U-17 2026 QATAR|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
 
-#EXTINF:-1 tvg-id="PIALA DUNIA U17" group-title="𝗣𝗜𝗔𝗟𝗔 𝗗𝗨𝗡𝗜𝗔 𝗨-𝟭𝟳 𝟮𝟬𝟮𝟲 𝗤𝗔𝗧𝗔𝗥" tvg-logo="https://i.imgur.com/1pJHLzm.png",23.00 WIB |SPANYOL U17 VS ITALIA U17 - PIALA DUNIA U-17 2026 QATAR|
+##EXTINF:-1 tvg-id="PIALA DUNIA U17" group-title="𝗣𝗜𝗔𝗟𝗔 𝗗𝗨𝗡𝗜𝗔 𝗨-𝟭𝟳 𝟮𝟬𝟮𝟲 𝗤𝗔𝗧𝗔𝗥" tvg-logo="https://i.imgur.com/1pJHLzm.png",23.00 WIB |SPANYOL U17 VS ITALIA U17 - PIALA DUNIA U-17 2026 QATAR|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
