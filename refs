@@ -3164,34 +3164,21 @@ https://cdn.qd.je/163189.php?id=8tv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://op-flashcon-digdayahd-1.dens.tv/h/h207/index.m3u8
 
-#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/7njreRX.png",MOJI (VD_semar)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.vidio.com/
-#EXTVLCOPT:http-origin=https://www.vidio.com
-https://vidsemar.pages.dev/terraluna3/206.mpd
-##https://vidio123.mikrofast.web.id/vidio/206/index.mpd
-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTINF:-1 tvg-id="MDTV.id" tvg-name="" tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/MDTV.1.png?raw=true" group-title="CHANNEL | INDONESIA",MDTV (DNS)
 https://op-flashcon-digdayahd-1.dens.tv/h/h223/02.m3u8
 
-##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTINF:-1 tvg-id="Mentari.TV.id" tvg-name="Mentari TV" group-title="CHANNEL | INDONESIA" tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/MENTARI.1.png?raw=true",MENTARI TV 
-https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=8237
+#EXTINF:-1 tvg-id="Mentari.TV.id" tvg-name="Mentari TV" group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/f1zCeY6.png",1️⃣MENTARI TV 
+https://tvratu.my.id/nissa/index.mpd?id=8237&type=dash
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
 #EXTINF:-1 tvg-id="Mentari.TV.id" tvg-name="Mentari TV" group-title="CHANNEL | INDONESIA" tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/MENTARI.1.png?raw=true",2️⃣MENTARI TV 
 https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=8237
 
-##EXTINF:-1 tvg-id="MENTARI TV |V|" tvg-name="MENTARI TV |V|" tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/MENTARI.1.png?raw=true" group-title="CHANNEL | INDONESIA",0️⃣MENTARI TV 
-#EXTVLCOPT:http-user-agent=VidioPlayer/7.27.12
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-https://vidsemar.pages.dev/terraluna3/8237.mpd
-
-#EXTINF:-1 tvg-id="RTV" tvg-logo="https://i.imgur.com/umMl8Vv.png" group-title="CHANNEL | INDONESIA",🆕RTV (V1)
+#EXTINF:-1 tvg-id="RTV" tvg-logo="https://i.imgur.com/umMl8Vv.png" group-title="CHANNEL | INDONESIA",🆕RTV
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 #EXTVLCOPT:http-origin=https://www.dens.tv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
@@ -3201,25 +3188,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8
 
 ===========
 
-##EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/umMl8Vv.png",RTV (VD_pidio)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.vidio.com/
-#EXTVLCOPT:http-origin=https://www.vidio.com
-https://nextgenz.my.id/event/pidio/play.mpd?id=1561&type=dash
-##https://vidsemar.pages.dev/terraluna3/1561.mpd
-##https://vidio123.mikrofast.web.id/vidio/1561/index.mpd
-
-#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/umMl8Vv.png",RTV (VD_pidio)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.vidio.com/
-#EXTVLCOPT:http-origin=https://www.vidio.com
-https://nextgenz.my.id/event/pidio/play.mpd?id=1561&type=dash
-##https://vidsemar.pages.dev/terraluna3/1561.mpd
-##https://vidio123.mikrofast.web.id/vidio/1561/index.mpd
-
-===========
-
-#EXTINF:-1 tvg-id="6" tvg-logo="https://i.imgur.com/LhcfxeL.png" group-title="CHANNEL | INDONESIA",🆕METRO TV (1)
+#EXTINF:-1 tvg-id="6" tvg-logo="https://i.imgur.com/LhcfxeL.png" group-title="CHANNEL | INDONESIA",🆕METRO TV
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
 https://op-flashcon-digdayahd-1.dens.tv/h/h12/01.m3u8
@@ -3248,7 +3217,7 @@ http://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 https://op-flashcon-digdayahd-1.dens.tv/h/h313/S2/mnf.m3u8?app_type=web&userid=lite&chname=BTV
 
-#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/HrKuNf7.png",🆕BTV (VD_pidio)
+##EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/HrKuNf7.png",🆕BTV (VD_pidio)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
 #EXTVLCOPT:http-origin=https://www.vidio.com
@@ -3257,14 +3226,6 @@ https://nextgenz.my.id/event/pidio/play.mpd?id=6165&type=dash
 ##https://vidio123.mikrofast.web.id/vidio/6165/index.mpd 
 
 ========
-
-#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/umMl8Vv.png",RTV (VD_pidio)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.vidio.com/
-#EXTVLCOPT:http-origin=https://www.vidio.com
-https://nextgenz.my.id/event/pidio/play.mpd?id=1561&type=dash
-##https://vidsemar.pages.dev/terraluna3/1561.mpd
-##https://vidio123.mikrofast.web.id/vidio/1561/index.mpd
 
 #EXTINF:-1 tvg-id="" tvg-name="Trans TV HD" tvg-logo="https://i.imgur.com/pEDQ89y.png" group-title="CHANNEL | INDONESIA",Trans TV (1)
 #EXTVLCOPT:http-referer=https://www.cnbcindonesia.com/
@@ -3339,7 +3300,7 @@ https://cdn4-reg2.mm.oxygen.id:8080/hls/oxygentv-web/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
 https://op-flashcon-digdayahd-1.dens.tv/h/h37/01.m3u8
 
-#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/PV5mXAq.png",🆕NUSANTARATV (V1)(TUNGGU-HINGGA-PLAY)
+##EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/PV5mXAq.png",🆕NUSANTARATV (V1)(TUNGGU-HINGGA-PLAY)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
 #EXTVLCOPT:http-origin=https://www.vidio.com
@@ -3347,7 +3308,7 @@ https://nextgenz.my.id/event/pidio/play.mpd?id=7432&type=dash
 ##https://vidsemar.pages.dev/terraluna3/7432.mpd
 ##https://vidio123.mikrofast.web.id/vidio/7432/index.mpd
 
-#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/FKedbzn.png",INDOSIAR (V1)(TUNGGU-HINGGA-PLAY)
+##EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/FKedbzn.png",INDOSIAR (V1)(TUNGGU-HINGGA-PLAY)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
 #EXTVLCOPT:http-origin=https://www.vidio.com
@@ -3359,7 +3320,6 @@ https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=9type=license
 ##https://d2tjypxxy769fn.cloudfront.net/out/v1/e930be336fed49e6b26a7554e113f7a4/index.mpd
-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -3376,16 +3336,15 @@ https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=9
 #EXTVLCOPT:http-user-agent=VidioPlayer/6.41.11
 https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=205
 
-#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/FKedbzn.png",🆕INDOSIAR (VD_semar)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/INDOSIAR_Logo.png/1280px-INDOSIAR_Logo.png" group-title="CHANNEL | INDONESIA",INDOSIAR
+https://astatv.karaa.web.id/api/s/1053.m3u8
+
+##EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/FKedbzn.png",🆕INDOSIAR (VD_semar)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
 #EXTVLCOPT:http-origin=https://www.vidio.com
 https://vidsemar.pages.dev/terraluna3/205.mpd
 ##https://vidio123.mikrofast.web.id/vidio/205/index.mpd
-
-#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.postimg.cc/KvbHDrcf/indosiar-id.png",INDOSIAR (xcpro)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnsM5HwvOUP-b6zZddY2tfdY
 
 #EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.postimg.cc/KvbHDrcf/indosiar-id.png",INDOSIAR (flx)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
@@ -3397,7 +3356,6 @@ https://filex.me:8443/live/1234567/7654321/302264.ts
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=8type=license
 ##https://d3b0v7fggu5zwm.cloudfront.net/out/v1/9e9aba7068ca4c7f8a73381bef5f8742/index.mpd
- 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/dtHdpBFF/ezgif-728d64a21c1dd42b.png",SCTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -3413,13 +3371,16 @@ https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=8
 #EXTVLCOPT:http-user-agent=VidioPlayer/6.41.11
 https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=204
 
-#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/umMl8Vv.png",SCTV (V1)(TUNGGU-HINGGA-PLAY)
+#EXTINF:-1 tvg-logo="https://www.mncvision.id/userfiles/image/channel/sctv.png" group-title="CHANNEL | INDONESIA",SCTV
+https://astatv.karaa.web.id/api/s/871.m3u8
+
+##EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/umMl8Vv.png",SCTV (V1)(TUNGGU-HINGGA-PLAY)
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
 #EXTVLCOPT:http-origin=https://m.vidio.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
 
-#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/umMl8Vv.png",🆕SCTV (VD_semar)
+##EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/umMl8Vv.png",🆕SCTV (VD_semar)
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
 #EXTVLCOPT:http-origin=https://m.vidio.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
@@ -3542,16 +3503,6 @@ https://rplus.inisemar.my.id/gtv.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://rplus.inisemar.my.id/inews.m3u8
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -5290,12 +5241,12 @@ SEDANG PERBAIKAN SEDANG PERBAIKAN SEDANG PERBAIKAN SEDANG PERBAIKAN SEDANG PERBA
 https://pixeldrain.com/api/file/nYm6ev6w?download|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 
 #EXTM3U
-#EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhWXo5QVOQXwJ37zBIvXq1OKezvruKvZOIqsH5XI2bQ&s=10", 15:30 WIB PSM MAKASSAR VS GARUDAYAKSA FC
+EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhWXo5QVOQXwJ37zBIvXq1OKezvruKvZOIqsH5XI2bQ&s=10", 15:30 WIB PSM MAKASSAR VS GARUDAYAKSA FC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel3.m3u8
 
-#EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhWXo5QVOQXwJ37zBIvXq1OKezvruKvZOIqsH5XI2bQ&s=10", 19:00 WIB DEWA UNITED FC VS ISENMULANG KALTENG
+EXTINF:-1 group-title="LIGA 1 BRI" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhWXo5QVOQXwJ37zBIvXq1OKezvruKvZOIqsH5XI2bQ&s=10", 19:00 WIB DEWA UNITED FC VS ISENMULANG KALTENG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
@@ -10707,29 +10658,7 @@ https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
 <=================================== LIVE EVENT 1 ===================================>
 #EXTINF:-1 group-logo="https://github.com/sinatra846/iptv-assets-/blob/main/Black%20and%20Dark%20Space%20Photo%20YouTube%20Thumbnail_20260424_222744_0000.png?raw=true", LIVE EVENT
 
-#EXTINF:-1 group-title="EVENT 017/DESEMBER/2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhWXo5QVOQXwJ37zBIvXq1OKezvruKvZOIqsH5XI2bQ&s=10", 15:30 WIB PSM MAKASSAR VS GARUDAYAKSA FC
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel3.m3u8
-
-#EXTINF:-1 group-title="EVENT 017/DESEMBER/2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfhWXo5QVOQXwJ37zBIvXq1OKezvruKvZOIqsH5XI2bQ&s=10", 19:00 WIB DEWA UNITED FC VS ISENMULANG KALTENG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
-
-==================================
-
-#EXTINF:-1 tvg-id="SHOPEE CUP" group-title="EVENT 017/DESEMBER/2026" tvg-logo="https://i.imgur.com/I8OGFYn.png", 🔥18:30 WIB |SHAN UNITED VS PORT FC - KEJUARAAN KLUB ASEAN SHOPEE CUP|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
-
-#EXTINF:-1 tvg-id="SHOPEE CUP" group-title="EVENT 017/DESEMBER/2026" tvg-logo="https://i.imgur.com/I8OGFYn.png", 🔥19:00 WIB |SVAY RIENG FC VS LION CITY - KEJUARAAN KLUB ASEAN SHOPEE CUP|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
-
-#EXTINF:-1 tvg-id="SHOPEE CUP" group-title="EVENT 017/DESEMBER/2026" tvg-logo="https://i.imgur.com/I8OGFYn.png", 🔥19:00 WIB |PERSIB BANDUNG VS JOHOR DARUL TAKZIM - KEJUARAAN KLUB ASEAN SHOPEE CUP|
+EXTINF:-1 tvg-id="SHOPEE CUP" group-title="EVENT 017/DESEMBER/2026" tvg-logo="https://i.imgur.com/I8OGFYn.png", 🔥19:00 WIB |PERSIB BANDUNG VS JOHOR DARUL TAKZIM - KEJUARAAN KLUB ASEAN SHOPEE CUP|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
@@ -10741,12 +10670,10 @@ https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
 
-#EXTINF:-1 tvg-id="SAUDI PRO LEAGUE-VDOG A-RAP" group-title="EVENT 017/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png", 🔥23:00 WIB |AL HILAL VS ABHA - LIGA PRO ARAB SAUDI|
+EXTINF:-1 tvg-id="SAUDI PRO LEAGUE-VDOG A-RAP" group-title="EVENT 017/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png", 🔥23:00 WIB |AL HILAL VS ABHA - LIGA PRO ARAB SAUDI|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
-
-==================================
 
 ==================================
 
@@ -10754,15 +10681,7 @@ EXTINF:-1 tvg-id="PIALA INTERKONENTAL CUP" group-title="EVENT 016/DESEMBER/2026"
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
 <================================================>
-
-<================================================>
-
-EXTINF:-1 tvg-id="EREDIVISIE" group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/5cdsu21725984946.png", 🔥18:15 WIB |PSV EINDHOVEN VS SC TELSTAR - EREDIVISIE| 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
 
 EXTINF:-1 tvg-id="EREDIVISIE" group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/5cdsu21725984946.png", 🔥22:45 WIB |AZ ALKMAAR VS NEC NIJMEGEN - EREDIVISIE| 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -10787,8 +10706,6 @@ EXTINF:-1 tvg-id="LALIGA" group-title="EVENT 013/DESEMBER/2026" tvg-logo="https:
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
-
-<================================================>
 
 <================================================>
 
@@ -10891,33 +10808,6 @@ EXTINF:-1 tvg-id="SERIE A ITALIA" group-title="EVENT 09/DESEMBER/2026" tvg-logo=
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796533176-0-0-21f017b7fcfe15f44dd4d608f4e62731
 
-===================================
-
-EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 06/DESEMBER/2026" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 19:00 WIB |BURNLEY VS PRESTON NORTH - EFL CHAMPIONSHIP|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-===================================
-EXTINF:-1 tvg-id="LALIGA" group-title="EVENT 06/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png", 🔥22:15 WIB |ATHLETIC BILBAO VS REAL MADRID - LALIGA|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/ajax/chanel/type/7/link/channel80/off-tvc?is_off_add=false
-https://live1.quickscoreboardz.com/live/channel11/playlist.m3u8?wsSecret=3d182f3247ee649bb5fe0dfd4667d088&wsABSTime=1796577881
-
-===================================
-
-EXTINF:-1 tvg-id="BUNDESLIGA" group-title="EVENT 06/DESEMBER/2026" tvg-logo="https://i.imgur.com/LBjXo50.png", 𝙇𝙄𝙑𝙀 21;30 WIB |SCHALKE 04 VS DORTMUND|  
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
-
-===================================
-
-EXTINF:-1 tvg-id="EREDIVISIE" group-title="EVENT 06/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/5cdsu21725984946.png", 🔥18;15 WIB |SC HEERENVEEN VS SC CAMBUUR - EREDIVISIE| 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
-
 ==================================
 
 EXTINF:-1 tvg-id="SUPER LIG TURKI" group-title="EVENT 06/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/dikktz1785779891.png", 🔥23;00 WIB |BASAKSEHIR FK VS FENERBAHCE - SUPER LIG TURKI|
@@ -10948,135 +10838,31 @@ EXTINF:-1 tvg-id="SAUDI PRO LEAGUE-VDOG A-RAP" group-title="EVENT 04/DESEMBER/20
 <=================================== LIVE EVENT 2 ===================================>
 #EXTINF:-1 group-logo="https://github.com/sinatra846/iptv-assets-/blob/main/Black%20and%20Dark%20Space%20Photo%20YouTube%20Thumbnail_20260424_222744_0000.png?raw=true", LIVE EVENT
 
-#EXTINF:-1 tvg-id="PIALA KNVB" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0DfpOkZBV8n536WuKENnxh59n8Th6_G1cDHUmLJw562OjKNYjyLBz0TJO&s=10", 00:45 WIB |EXCELSIOR 31 VS NEC NIJMEGEN - PIALA KNVB|
+EXTINF:-1 tvg-id="PIALA KNVB" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0DfpOkZBV8n536WuKENnxh59n8Th6_G1cDHUmLJw562OjKNYjyLBz0TJO&s=10", 00:45 WIB |EXCELSIOR 31 VS NEC NIJMEGEN - PIALA KNVB|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel13.m3u8
 
 ===================================
 
-#EXTINF:-1 tvg-id="COPA DEL REY SPANYOL" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/2ikh3a1671782958.png", 🔥01:00 WIB |ANDORRA CF VS TENERIFE - COPA DEL REY SPANYOL|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel10.m3u8
-
-#EXTINF:-1 tvg-id="COPA DEL REY SPANYOL" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/2ikh3a1671782958.png", 🔥03:00 WIB |REAL AVILA CF VS REAL MADRID - COPA DEL REY SPANYOL|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797488416-0-0-ff2be2bb62575c6f1864ecc5bab95742
-
-#EXTINF:-1 tvg-id="COPA DEL REY SPANYOL" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/2ikh3a1671782958.png", 🔥03:00 WIB |GRANADA VS ATHLETIC BILBAO - COPA DEL REY SPANYOL|
+EXTINF:-1 tvg-id="COPA DEL REY SPANYOL" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/2ikh3a1671782958.png", 🔥03:00 WIB |GRANADA VS ATHLETIC BILBAO - COPA DEL REY SPANYOL|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
 
 ===================================
 
-#EXTINF:-1 tvg-id="UEFA CONFERENCE LEAGUE" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ymfo5j1718775759.png", 🔥03:00 WIB |MIDTJYLLAND VS HAJDUK SPLIT|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
-
-#EXTINF:-1 tvg-id="UEFA CONFERENCE LEAGUE" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ymfo5j1718775759.png", 🔥03:00 WIB |SPORTING BRAGA VS EGNATIA - UEFA EUROPA LEAGUE| 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
-
-#EXTINF:-1 tvg-id="UEFA CONFERENCE LEAGUE" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ymfo5j1718775759.png", 🔥03:00 WIB |CSKA SOFIA VS THUN - UEFA EUROPA LEAGUE| 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
-
-#EXTINF:-1 tvg-id="UEFA CONFERENCE LEAGUE" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ymfo5j1718775759.png", 🔥03:00 WIB |AS MONACO VS LINCOLN RED IMPS FC - UEFA EUROPA LEAGUE| 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
-
-#EXTINF:-1 tvg-id="UEFA CONFERENCE LEAGUE" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ymfo5j1718775759.png", 🔥03:00 WIB |AEP PAPHOS VS HEART MIDLOTHIAN - UEFA EUROPA LEAGUE| 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel20.m3u8
-
-#EXTINF:-1 tvg-id="UEFA CONFERENCE LEAGUE" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ymfo5j1718775759.png", 🔥03:00 WIB |INTER ESCALDES VS AARHUS AGF - UEFA EUROPA LEAGUE| 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel23.m3u8
-
-#EXTINF:-1 tvg-id="UEFA CONFERENCE LEAGUE" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ymfo5j1718775759.png", 🔥03:00 WIB |PANATHINAIKOS VS BRIGHTON - UEFA EUROPA LEAGUE| 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
-
-#EXTINF:-1 tvg-id="UEFA CONFERENCE LEAGUE" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ymfo5j1718775759.png", 🔥03:00 WIB |LUGANO VS SINT-TRUIDENSE - UEFA EUROPA LEAGUE| 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
-
-#EXTINF:-1 tvg-id="UEFA CONFERENCE LEAGUE" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ymfo5j1718775759.png", 🔥03:00 WIB |BORAC BANJA LUKA VS RIGA FC - UEFA EUROPA LEAGUE| 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel7.m3u8
-
-#EXTINF:-1 tvg-id="UEFA CONFERENCE LEAGUE" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ymfo5j1718775759.png", 🔥03:00 WIB |CRVENA ZVEZDA VS TRABZONSPOR - UEFA EUROPA LEAGUE| 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
-
-#EXTINF:-1 tvg-id="UEFA CONFERENCE LEAGUE" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ymfo5j1718775759.png", 🔥03:00 WIB |KAUNO ZALGIRIS VS SC FREIBURG - UEFA EUROPA LEAGUE| 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel16.m3u8
-
-#EXTINF:-1 tvg-id="UEFA CONFERENCE LEAGUE" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ymfo5j1718775759.png", 🔥03:00 WIB |KAA GENT VS BRANN - UEFA EUROPA LEAGUE| 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
-
-#EXTINF:-1 tvg-id="UEFA CONFERENCE LEAGUE" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ymfo5j1718775759.png", 🔥03:00 WIB |NORDSJAELLAND VS KUPS - UEFA EUROPA LEAGUE| 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel9.m3u8
-
-#EXTINF:-1 tvg-id="UEFA CONFERENCE LEAGUE" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ymfo5j1718775759.png", 🔥03:00 WIB |AFC AJAX VS GETAFE - UEFA EUROPA LEAGUE| 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
-
-#EXTINF:-1 tvg-id="UEFA CONFERENCE LEAGUE" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ymfo5j1718775759.png", 🔥03:00 WIB |UNIV. CRAIOVA VS COPENHAGEN - UEFA EUROPA LEAGUE| 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel3.m3u8
-
-#EXTINF:-1 tvg-id="UEFA CONFERENCE LEAGUE" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ymfo5j1718775759.png", 🔥03:00 WIB |TWENTE FC VS FC KAIRAT - UEFA EUROPA LEAGUE| 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel21.m3u8
-
-#EXTINF:-1 tvg-id="UEFA CONFERENCE LEAGUE" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ymfo5j1718775759.png", 🔥03:00 WIB |FK JABLONEC VS FC SABURTALO - UEFA EUROPA LEAGUE| 
+EXTINF:-1 tvg-id="UEFA CONFERENCE LEAGUE" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ymfo5j1718775759.png", 🔥03:00 WIB |FK JABLONEC VS FC SABURTALO - UEFA EUROPA LEAGUE| 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel8.m3u8
 
 ==================================
 
-#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 🔥03:00 WIB |FLEETWOOD TOWN VS EVERTON - EFL CHAMPIONSHIP|
+EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 018/DESEMBER/2026" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 🔥03:00 WIB |FLEETWOOD TOWN VS EVERTON - EFL CHAMPIONSHIP|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
-
-==================================
-
-==================================
-
-EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 017/DESEMBER/2026" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 02:30 WIB |CRYSTAL PALACE VS SUNDERLAND - EFL CHAMPIONSHIP|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
-
-EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 017/DESEMBER/2026" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 03:00 WIB |LIVERPOOL VS AFC BOURNEMOUTH - EFL CHAMPIONSHIP|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797413173-0-0-976d3df06b87e0ad0ad803f7364e1022
 
 ==================================
 
@@ -11086,13 +10872,6 @@ EXTINF:-1 tvg-id="COPPA ITALIA" group-title="EVENT 017/DESEMBER/2026" tvg-logo="
 https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
 
 <================================================>
-
-EXTINF:-1 tvg-id="COPPA ITALIA" group-title="EVENT 016/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/hrm1vo1692679408.png",🔥03-00 WIB |BOLOGNA VS PALERMO - COPPA ITALIA|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
-
-===================================
 
 EXTINF:-1 tvg-id="CARABAO ENG LC" group-title="EVENT 016/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/x1va771565372556.png",🔥03-00 WIB |MANCHESTER CITY VS BRADFORD CITY - PIALA LIGA INGGRIS|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -11139,27 +10918,12 @@ https://live1.quickscoreboardz.com/live/channel1/playlist.m3u8?wsSecret=20d79796
 
 ===================================
 
-
-EXTINF:-1 tvg-id="SERIE A ITALIA" group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/67q3q21679951383.png", 🔥00:00 WIB |GENOA VS TORINO - SERIE A ITALIA|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
-
 EXTINF:-1 tvg-id="SERIE A ITALIA" group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/67q3q21679951383.png", 🔥02:45 WIB |COMO VS BOLOGNA - SERIE A ITALIA|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false
 https://live1.quickscoreboardz.com/live/channel6/playlist.m3u8?wsSecret=3f97c4065f744c233c187655e61e711d&wsABSTime=1797106115
 
-===================================
 
-EXTINF:-1 tvg-id="LIGUE 1" group-title="EVENT 013/DESEMBER/2026" tvg-logo="https://i.imgur.com/wsgHulY.png", 🔥02:45 WIB |OGC NICE VS RC LENS - LIGUE 1|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
-
-
-===================================
-===================================
 
 
 
