@@ -3300,19 +3300,7 @@ https://cdn4-reg2.mm.oxygen.id:8080/hls/oxygentv-web/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
 https://op-flashcon-digdayahd-1.dens.tv/h/h37/01.m3u8
 
-##EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/PV5mXAq.png",🆕NUSANTARATV (V1)(TUNGGU-HINGGA-PLAY)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.vidio.com/
-#EXTVLCOPT:http-origin=https://www.vidio.com
-https://nextgenz.my.id/event/pidio/play.mpd?id=7432&type=dash
-##https://vidsemar.pages.dev/terraluna3/7432.mpd
-##https://vidio123.mikrofast.web.id/vidio/7432/index.mpd
-
-##EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/FKedbzn.png",INDOSIAR (V1)(TUNGGU-HINGGA-PLAY)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.vidio.com/
-#EXTVLCOPT:http-origin=https://www.vidio.com
-https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash
+=============================================
 
 #EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.postimg.cc/KvbHDrcf/indosiar-id.png",🍏INDOSIAR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
@@ -3328,6 +3316,10 @@ https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=9
 https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=9
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/INDOSIAR_Logo.png/1280px-INDOSIAR_Logo.png" group-title="CHANNEL | INDONESIA",INDOSIAR
+https://astatv.karaa.web.id/api/s/1053.m3u8
+
+=============================================
 
 #EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/FKedbzn.png",🆕INDOSIAR HD VD
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
@@ -3336,19 +3328,13 @@ https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=9
 #EXTVLCOPT:http-user-agent=VidioPlayer/6.41.11
 https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=205
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/INDOSIAR_Logo.png/1280px-INDOSIAR_Logo.png" group-title="CHANNEL | INDONESIA",INDOSIAR
-https://astatv.karaa.web.id/api/s/1053.m3u8
-
-##EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/FKedbzn.png",🆕INDOSIAR (VD_semar)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.vidio.com/
-#EXTVLCOPT:http-origin=https://www.vidio.com
-https://vidsemar.pages.dev/terraluna3/205.mpd
-##https://vidio123.mikrofast.web.id/vidio/205/index.mpd
+=============================================
 
 #EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.postimg.cc/KvbHDrcf/indosiar-id.png",INDOSIAR (flx)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://filex.me:8443/live/1234567/7654321/302264.ts
+
+=============================================
 
 #EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.postimg.cc/dtHdpBFF/ezgif-728d64a21c1dd42b.png",SCTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
@@ -3365,27 +3351,17 @@ https://filex.me:8443/live/1234567/7654321/302264.ts
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=8
 https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=8
+#EXTINF:-1 tvg-logo="https://www.mncvision.id/userfiles/image/channel/sctv.png" group-title="CHANNEL | INDONESIA",SCTV
+https://astatv.karaa.web.id/api/s/871.m3u8
+
+=============================================
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/umMl8Vv.png" group-title="CHANNEL | INDONESIA",🆕SCTV (*)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
 #EXTVLCOPT:http-user-agent=VidioPlayer/6.41.11
 https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=204
 
-#EXTINF:-1 tvg-logo="https://www.mncvision.id/userfiles/image/channel/sctv.png" group-title="CHANNEL | INDONESIA",SCTV
-https://astatv.karaa.web.id/api/s/871.m3u8
-
-##EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/umMl8Vv.png",SCTV (V1)(TUNGGU-HINGGA-PLAY)
-#EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
-
-##EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/umMl8Vv.png",🆕SCTV (VD_semar)
-#EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://vidsemar.pages.dev/terraluna3/204.mpd
-##https://vidio123.mikrofast.web.id/vidio/204/index.mpd
+=============================================
 
 #EXTINF:-1 tvg-name="tvOne" tvg-logo="https://github.com/sinatra846/iptv-assets-/blob/main/TVONE.1.png?raw=true" group-title="CHANNEL | INDONESIA" server="tvOne" event-duration="4",TVONE (1)
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
