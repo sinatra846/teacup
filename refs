@@ -5771,19 +5771,49 @@ https://60efd7a2b4d02.streamlock.net/a_kaernten/ngrp:livestream_all/playlist.m3u
 #EXTINF:-1 tvg-id="antenne.steiermark" tvg-logo="https://tse2.mm.bing.net/th/id/OIP.kEcm5-xI8z7U8Y6LnvuZPQHaD2?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="CHANNEL | MUSIC",Antenne Steiermark (720p)
 https://60efd7a2b4d02.streamlock.net/a_steiermark/ngrp:livestream_all/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US39000038W_20241125T235002SQUARE.png" group-title="CHANNEL | MUSIC", K-POP by CJ ENM
-https://jmp2.uk/stvp-US39000038W
+#EXTINF: -1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvfqubKdWWl4Bzgb2GuSz5RX26aU9uc2HlQ15EF79bFw&s=10" group-title="CHANNEL | MUSIC", K-PopByCjENM
+https://d3kmrn2mstrnk5.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7ppcp3lxg7oer/57f79b7c-3aac-40e3-a424-779160572f92/0.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9y2FGZQhoDXzFJqWh39Cv2n22dxbLSyGBgQcmBAwHRC3uecQYydXLLmg&s=10" group-title="CHANNEL | MUSIC",MBC  M [k-pop]
+https://newidco-newkid-1-eu.plex.wurl.tv/3000.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-id="StingrayTodaysKPop.ca" tvg-logo="https://i.imgur.com/mMbntB5.png" ,Stingray Today's K-POP
+https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8
+
+
+
+
+
+
+
 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ccb6b2930335ccf1de362b2dcfa53882:49854b26f0857b9eb491516793ac56b5
 #EXTINF:-1 tvg-id="kronehit1-x" tvg-name="KRONEHIT TV" tvg-logo="https://i.imgur.com/f4KOpQl.png"  group-title="CHANNEL | MUSIC",KRONEHIT TV
 https://ac-003.live.p7s1video.net/6e5a61c7/t_003/kronehittv-at/cenc-default.mpd 
 
-#EXTINF:-1 tvg-id="tving|C00579" tvg-name="M.net FHD" tvg-logo="https://i.ibb.co/nP7scdQ/mnet-old.png"  group-title="CHANNEL | MUSIC",M.net UHD
-http://warlock0.synology.me:9999/klive/api/url.m3u8?m=web_play&s=tving&i=C00579&q=FHD&apikey=5MY50EII66
+#EXTINF:-1  tvg-id="24.7.Dummy.us" tvg-logo="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::channels/0-2048/617-LG-Logo-PNG-100x100_v6.png" group-title="CHANNEL | MUSIC",511 NEW KPOP
+https://909b88a1a7814326b58f45aa4514efdc.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/LG-ca_NewKPop/playlist.m3u8
 
-#EXTINF:-176 tvg-logo="https://i.imgur.com/Tf0vweF.png" group-logo="https://i.imgur.com/9C0pL2G.png"  group-title="CHANNEL | MUSIC",Kpop TV Play
-https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/chunks.m3u8
+#EXTINF:-1 tvg-id="Trace Urban" tvg-name="Trace Urban" tvg-logo="https://cdn4.mbahnunungonline.net/img/eR3W6Vt.png?v=1.0.0.1" group-title="CHANNEL | MUSIC", Trace Urban
+https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="one.music.de" tvg-name="DE106:ONE MUSIC" tvg-logo="http://www.tvboxgroup.com/iptv/logo/DE/DE106Pro7.png" group-title="CHANNEL | MUSIC",1mus
+#KODIPROP:inputstream.adaptive.stream_headers=referer=http://hz1.teleport.cc/HD.html//&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36
+http://hz1.teleport.cc/HLS/HD.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmiF-IbIaYBxs61lWH885m8CPJAXpujoh8K6PDbVn5kw&s", 4KURD
+https://4kuhls.persiana.live/hls/stream.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPmuyjtVph0Ep3V-k2MVdUGfVKPw1u4pl1yRKGSzq3LQ&s=10", ZOOM TV
+https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCIkm2nIJw9C43IcSBUici5QZMpApbgDzIB7qCntb-sA&s=10" tvg-name="YRF Music HD" group-title="CHANNEL | MUSIC",YRF Music HD
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-Yv_cS7ElicxGO9TtvV7jlkHfmHJH4Jsic_2pcoVJFA&s=10" group-title=CHANNEL | MUSIC", Music Reload
+http://web.onair-radio.eu:1935/video/video/chunklist_w1235825277.m3u8
+
 
 #EXTINF:-1  tvg-name="" tvg-logo="https://github.com/And73Smi/IPTV-M3U/blob/main/logo/NOW_70s.png?raw=true"  group-title="CHANNEL | MUSIC",NOW 70s
 https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
@@ -5801,29 +5831,6 @@ https://amg01076-amg01076c3-mytvsuper-apac-7835.playouts.now.amagi.tv/playlist/a
 https://jmp2.uk/plu-6568a78d635c3c0008765f41.m3u8
 https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
 
-
-EXTINF:-1 tvg-id="Musik Indonesia.id" tvg-name="Musik Indonesia.id" tvg-logo="https://mimipipi22.github.io/logo/music/musikindonesia.jpg" group-title="CHANNEL | MUSIC",
-MUSIK INDONESIA
-
-EXTINF:-1 tvg-id="CitraDangdut.id" tvg-name="Citra Dangdut" tvg-logo="https://mimipipi22.github.io/logo/music/citradangdut.jpg" group-title="CHANNEL | 
-MUSIC",CITRA DANGDUT
-
-EXTINF:-1 tvg-id="CitraDangdut.id" tvg-name="Citra Dangdut" tvg-logo="https://mimipipi22.github.io/logo/music/citradangdut.jpg" group-title="CHANNEL | 
-MUSIC",CITRA DANGDUT
-
-EXTINF:-1 tvg-logo="https://cdn-icons-png.flaticon.com/128/9280/9280598.png" group-title="CHANNEL | MUSIC", CDI
-
-EXTINF:-1 tvg-logo="https://i.ibb.co.com/D12531s/univcinema.png" group-title="CHANNEL | MUSIC", MTV '80
-
-EXTINF:-1 tvg-id="Kplus.mv" tvg-name="KPOP+" tvg-logo="https://8upload.com/image/68553fc819866/kpopplushilay.png" group-title="CHANNEL | MUSIC",
-KPOP+
-
-EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-logo="https://www.opp.no/applefavicon.png",IMTV
-
-EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ea/California_Music_Channel_Logo_%28cropped%29.png" group-title="CHANNEL | MUSIC", 
-CMC
-
-
 #EXTINF:-1 tvg-id="66866fc995e91900088768a5" tvg-name="MTV Biggest Pop" tvg-logo="https://images.pluto.tv/channels/66866fc995e91900088768a5/colorLogoPNG.png" group-title="CHANNEL | MUSIC",MTV Biggest Pop
 https://jmp2.uk/plu-66866fc995e91900088768a5.m3u8
 
@@ -5839,22 +5846,7 @@ https://dash2.antik.sk/live/test_slager_premium_hd/playlist.m3u8
 #EXTVLCOPT:http-origin=https://webtv.sk
 https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
 
-EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://mimipipi22.github.io/logo/antik/mtvhits.jpg" group-title="CHANNEL | MUSIC",
-MTV HITS
-
-EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://mimipipi22.github.io/logo/antik/mtv90.jpg" group-title="CHANNEL | MUSIC",
-MTV '90
-
-EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://mimipipi22.github.io/logo/antik/clubmtv.jpg" group-title="CHANNEL | MUSIC",
-CLUB MTV
-
-EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://mimipipi22.github.io/logo/antik/mtv00.jpg" group-title="CHANNEL | MUSIC",
-MTV '00
-
-EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://mimipipi22.github.io/logo/antik/mtv80.jpg" group-title="CHANNEL | MUSIC",
-MTV '80
-
-#EXTINF:-1 tvg-id="auto.9xm.india" group-title="CHANNEL | MUSIC",9XM India
+##EXTINF:-1 tvg-id="auto.9xm.india" group-title="CHANNEL | MUSIC",9XM India
 https://9xjio.wiseplayout.com/9XM/master.m3u8
 
 #EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://mimipipi22.github.io/logo/antik/ocko.jpg" group-title="CHANNEL | MUSIC",OCKO
@@ -5898,6 +5890,18 @@ https://dash2.antik.sk/stream/hisi_retro_music/playlist_cbcs.mpd
 #EXTVLCOPT:http-referer=https://webtv.sk/
 #EXTVLCOPT:http-origin=https://webtv.sk
 https://dash3.antik.sk/live/test_rebel/playlist.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-id="" tvg-logo="",EIM
+http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-logo="",PERSIANA MUSIC
+https://musichls.persiana.live/hls/stream.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-logo="",PERSIANA SONNATI
+https://sonhls.persiana.live/hls/stream.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-logo="",Шансон ТВ
+https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-name="" tvg-id="" tvg-logo="https://mimipipi22.github.io/logo/antik/stingrayinconcerts.jpg" group-title="CHANNEL | MUSIC",STINGRAY ICONCERTS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
@@ -11081,6 +11085,11 @@ https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
 <=================================== LIVE EVENT 1 ===================================>
 #EXTINF:-1 group-logo="https://github.com/sinatra846/iptv-assets-/blob/main/Black%20and%20Dark%20Space%20Photo%20YouTube%20Thumbnail_20260424_222744_0000.png?raw=true", LIVE EVENT
 
+#EXTINF:-1 group-title="EVENT 020/DESEMBER/2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUHBAqJQ7LPbcPTznmTVQBMG_vhaT3q5SSpn3Nix4XdQ&s=10", 14:00 WIB SOOP Supers (W) vs KGC Daejeon (W)
+https://ex-nlive-streaming.navercdn.com/chzzk/lip2_kr/cflexnmss2u0002/02zd2po2mjqag0ehmtf7h0hq9spo0nyl2bj6/3klq1u2gdfyqtdktgixrct5bpo0nyl27z8_hls_playlist.m3u8?hdnts=st=1797749205~exp=1797810415~acl=*/02zd2po2mjqag0ehmtf7h0hq9spo0nyl2bj6/*~hmac=1d285b99f8a4dd5618e935d6707bd46d2ac4fc7e73f8f276ba584a565d85e7e7
+
+===================================
+
 #EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="EVENT 020/DESEMBER/2026" tvg-logo="https://i.imgur.com/I8OGFYn.png", 🔥15:30 WIB |AREMA FC VS PERSIB BANDUNG - LIGA 1 BRI|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
@@ -11126,12 +11135,12 @@ https://live3979.zundrixmediapipeline.com/live/channel13.m3u8
 
 ===================================
 
-#EXTINF:-1 tvg-id="PIALA PERANCIS" group-title="EVENT 020/DESEMBER/2026" tvg-logo="https://media.vivagoal.com/2022/05/PSG-vs-Nantes.jpg", 🔥20:45 WIB |LYON VS NANCY - PIALA INTERKONENTAL CUP|
+#EXTINF:-1 tvg-id="PIALA PERANCIS" group-title="EVENT 020/DESEMBER/2026" tvg-logo="https://asset.indosport.com/article/image/q/80/293651/coupe_de_la_ligue_1-169.jpg?w=750&h=423", 🔥20:45 WIB |LYON VS NANCY - PIALA PRANCIS|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel22.m3u8
 
-#EXTINF:-1 tvg-id="PIALA PERANCIS" group-title="EVENT 020/DESEMBER/2026" tvg-logo="https://media.vivagoal.com/2022/05/PSG-vs-Nantes.jpg", 🔥23:30 WIB |RIVIERA VS AS MONACO - PIALA INTERKONENTAL CUP|
+#EXTINF:-1 tvg-id="PIALA PERANCIS" group-title="EVENT 020/DESEMBER/2026" tvg-logo="https://asset.indosport.com/article/image/q/80/293651/coupe_de_la_ligue_1-169.jpg?w=750&h=423", 🔥23:30 WIB |RIVIERA VS AS MONACO - PIALA PRANCIS|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
