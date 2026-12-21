@@ -11066,9 +11066,8 @@ https://pixeldrain.com/api/file/nYm6ev6w?download|User-Agent=Mozilla/5.0 (Window
 #EXTM3U
 #EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="LIGA 1 BRI" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥15:30 WIB | ISENMULANG KALTENG VS PSM MAKASSAR- LIGA 1 BRI|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel16/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel16.m3u8
-
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel11.m3u8
 
 
 <=================================== LIVE EVENT 1 ===================================>
@@ -11086,24 +11085,16 @@ https://live1080.nyxelledgepipeline.com/live/channel11.m3u8
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel19.m3u8
 
+===================================
 
-
-
-
-
-
-
-
-
-
-
+===================================
 
 ##EXTINF:-1 tvg-id="PEGADAIAN" group-title="EVENT 020/DESEMBER/2026" tvg-logo="https://i.imgur.com/fiQfSXc.png",🔴 LIVE |BARITO PUTERA VS PSBS BIAK - LIGA 2 PEGADAIAN|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false
 https://live1.quickscoreboardz.com/live/channel4/playlist.m3u8?wsSecret=846df3c40b4c3e848c4fc24cf9101045&wsABSTime=1797783142
 
-#EXTINF:-1 tvg-id="PEGADAIAN" group-title="EVENT 020/DESEMBER/2026" tvg-logo="https://i.imgur.com/fiQfSXc.png",🔴 LIVE |PSPS RIAU VS SUMSEL UNITED - LIGA 2 PEGADAIAN|
+##EXTINF:-1 tvg-id="PEGADAIAN" group-title="EVENT 020/DESEMBER/2026" tvg-logo="https://i.imgur.com/fiQfSXc.png",🔴 LIVE |PSPS RIAU VS SUMSEL UNITED - LIGA 2 PEGADAIAN|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false
 https://live1.quickscoreboardz.com/live/channel3/playlist.m3u8?wsSecret=03d7c6bc8be2c3359765897a403fd708&wsABSTime=1797783139
@@ -11119,7 +11110,7 @@ https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
 
 ===================================
 
-#EXTINF:-1 tvg-id="PL-PREMIER LEAGUE" group-title="EVENT 020/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",🔥21:00 WIB |BRIGHTON VS IPSWICH - PREMIER LEAGUE|[skyspl]
+##EXTINF:-1 tvg-id="PL-PREMIER LEAGUE" group-title="EVENT 020/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",🔥21:00 WIB |BRIGHTON VS IPSWICH - PREMIER LEAGUE|[skyspl]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
