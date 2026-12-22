@@ -4034,6 +4034,84 @@ https://cdn.qd.je/163189.php?id=lhxj
 https://cdn.qd.je/163189.php?id=lhyp
 #EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://i.postimg.cc/gj9PqZ5Y/ezgif-8f2c1abf06b08a7b.png",ELTA LIFESTYLE TRAVEL
 http://nmk.ioapk.com:5050/4gtv-live120/index.m3u8
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://i.postimg.cc/HW794H5q/TVB1.png",TVB1
+https://cdn.qd.je/163189.php?id=tvb1
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://i.postimg.cc/x1PRJRHr/tvbj1.png",TVBJ1
+https://cdn.qd.je/163189.php?id=j1
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://thumb.wikimedia.org/wikipedia/zh/thumb/1/17/TVB_Xing_He_logo_2017.png/250px-TVB_Xing_He_logo_2017.png",TVB XING HE
+https://cdn.qd.je/163189.php?id=tvbxh
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://thumb.wikimedia.org/wikipedia/zh/thumb/b/ba/TVB_Classic_2026.png/250px-TVB_Classic_2026.png",TVB MILLENIUM CLASSIC
+https://cdn.qd.je/163189.php?id=tvbc
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://i.postimg.cc/XqwNNXPD/ezgif-6818d96bb6dd67b9.png",TVB DRAMA
+https://cdn.qd.je/163189.php?id=tvbd
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://images.ctfassets.net/8utyj17y1gom/38wF9Z9uxWPDdGx98c8dRR/54ced3182e9177154bccb83cec60b254/500-400-TVB-Vietnam.png",TVB VIETNAM
+https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist480p.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://logo.catvod.com/民視.png",FTV
+http://211.72.174.95:8115/0.ts
+##http://125.227.210.55:8093/VideoInput/play.ts
+##http://50.7.233.114:8278/ftvhd_taiwan/playlist.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://logo.catvod.com/民視新聞台.png",FTV NEWS
+http://211.72.174.95:8117/0.ts
+##http://125.227.210.55:3017/VideoInput/play.ts
+
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f4/CTi_News_logo.png",CTI TV NEWS
+##http://173.208.234.146/live/ctinews.m3u8
+https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
+##http://iactive-clink.com:8081/live/111ztxw.m3u8
+http://111.0.115.129:8081/live/000ztxw.m3u8
+##http://safe.shanghairta.com:8081/live/000ztxw.m3u8
+##http://hsjky.com.cn:8081/live/999ztxw.m3u8
+http://128.14.206.166/pull-f5-mptcp.flive.douyincdn.com/live/ztxw.flv
+  
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://logo.catvod.com/非凡新聞.png",USTV EXTRAORDINARY NEWS
+http://167.88.62.43:64018/0.ts
+
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="http://www.attnt.org.tw/images/CTV_hd_1.png",CTV
+http://211.72.174.95:8113/0.ts
+##http://220.135.241.47:8301/0.ts
+##http://125.227.210.55:3049/VideoInput/play.ts
+
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://logo.catvod.com/華視.png",ZHONGHUA CTS
+http://211.72.174.95:8114/0.ts
+##http://220.135.241.47:8317/0.ts
+
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://logo.catvod.com/公視台語台.png",PTS TAIGI
+https://livecdn9.ptsplus.tv/pts-taigi-A/playlist.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://logo.catvod.com/小公視.png",PTS XS
+https://livecdn9.ptsplus.tv/pts-youth-A/playlist.m3u8
+http://220.135.241.47:8312/0.ts
+
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://i.postimg.cc/c4jhqTYj/pts.png",PTS+
+https://livecdn9.ptsplus.tv/pts-FastTV-A/playlist.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://logo.catvod.com/台視.png",TTV
+http://211.72.174.95:8112/0.ts
+##http://125.227.210.55:1008/VideoInput/play.ts
+##http://125.227.210.55:3018/VideoInput/play.ts
+
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://logo.catvod.com/東森新聞.png",EBC NEWS
+https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
+http://125.227.210.55:4046/VideoInput/play.ts
+
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://logo.catvod.com/美食星球.png",GOURMET PLANET
+http://167.88.62.43:64017/0.ts
+
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://www.fairchildtv.com/images/schedule_logo1.png",FAIRCHILD TV
+http://167.88.62.43:64026/0.ts
+
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://www.fairchildtv.com/images/schedule_logo2.png",FAIRCHILD TV 2
+http://167.88.62.43:64022/0.ts
+
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://logo.catvod.com/NATIONALGEOGRAPHIC.png",NATIONAL GEOGRAPHIC TAIWAN
+http://167.88.62.43:64010/0.ts
+
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://logo.catvod.com/DMAX.png",DMAX TAIWAN
+http://167.88.62.43:64016/0.ts
+
+====================================================================================================================================
 
 
 
@@ -8494,6 +8572,255 @@ http://ali-xwl.cztv.com/live/channel11720Plxw.m3u8
 http://ali-xwl.cztv.com/live/channel12720Plxw.m3u8
 
 
+======================
+
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://i.postimg.cc/5tXSBMPw/tdm-macau-satellite.png",TDM MACAU SATELLITE
+https://live5.tdm.com.mo/ch3/ch3.live/playlist.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://i.postimg.cc/9F2bvKMj/tdm-aomen.png",TDM AOMEN
+https://live5.tdm.com.mo/ch1/ch1.live/playlist.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://i.postimg.cc/6p50QZng/canal-macau.png",CANAL MACAU
+https://live5.tdm.com.mo/ch2/ch2.live/playlist.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://i.postimg.cc/NfmkH2Cs/tdm-sport-mo.png",TDM SPORT
+https://live5.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://i.postimg.cc/RhB1xJvN/tdm-information.png",TDM INFORMATION
+https://live5.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://i.postimg.cc/c1RMMhcB/tdm-variety.png",TDM VARIETY
+https://live5.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
+https://globallive.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://i.postimg.cc/WzGnd69R/macau-lotus-tv.png",LOTUS MACAU
+http://136.239.159.20:6610/001/2/ch00000090990000001196/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BrUraXHxRLZkchi69sJ%2B10xytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001400&contentid=ch00000000000000001400&videoid=ch00000090990000001196&recommendtype=0&userid=1065444060343&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=9JQRNS5OZKWXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+
+======================
+
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/东方卫视.png",DRAGON TV
+##http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd
+http://173.208.212.130:8181/720p/dfws.m3u8
+http://204.12.221.218:8181/3m1080p/dfws.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://i.postimg.cc/fLYH66Wv/resize-m-lfit-w-400-limit-1.png",DRAGON TV 4K
+http://192.187.124.34:81/live/dfws4k.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfws4k
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://i.postimg.cc/fLYH66Wv/resize-m-lfit-w-400-limit-1.png",DRAGON TV 4K BESTV
+https://bp-resource-dfl.bestv.cn/148/1/video.m3u8
+##https://bp-resource-dfl.bestv.cn/148/2/video.m3u8
+##https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+
+======================
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/湖南卫视.png",HUNAN TV
+##http://38.75.136.137:98/gslb/dsdqpub/hnwshd.m3u8?auth=testpub
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnwshd
+http://173.208.212.130:8181/720p/hnws.m3u8
+http://204.12.221.218:8181/3m1080p/hnws.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://i.postimg.cc/4d16vZNt/resize-m-lfit-limit-1-h-700.png",HUNAN TV 4K
+##http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+http://192.187.124.34:81/live/hnws4k.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnws4k
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/湖南经视.png",HUNAN ECONOMIC TV
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnjs
+http://192.187.124.34:81/live/hnjsa.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/湖南爱晚.png",HUNAN ELDERLY
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hngg
+http://192.187.124.34:81/live/hngga.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/湖南国际.png",HUNAN TV INTERNATIONAL
+http://192.187.124.34:81/live/hngj.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hngj
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/湖南都市.png",HUNAN CITY
+http://192.187.124.34:81/live/hndsa.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnds
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/湖南电影.png",HUNAN MOVIES
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hndy
+http://192.187.124.34:81/live/hndya.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/湖南娱乐.png",HUNAN ENTERTAINMENT
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnyl
+http://107.150.60.122/live/hnyl.m3u8
+##http://192.187.124.34:81/live/hnyla.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/湖南电视剧.png",HUNAN TV SERIES
+http://192.187.124.34:81/live/hndsja.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hndsj
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/金鹰纪实.png",GOLDEN EAGLE DOCUMENTARY
+http://192.187.124.34:81/live/hnjyjsa.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnjyjs
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/湖南卫视.png",HUNAN TV GUIDE
+http://192.187.124.34:81/live/hnda.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnda
+
+======================
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/江苏卫视.png",JIANGSU SATELLITE TV
+##http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd
+http://173.208.212.130:8181/720p/jsws.m3u8
+http://204.12.221.218:8181/3m1080p/jsws.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://i.postimg.cc/9MHbtJPy/resize-m-lfit-limit-1-h-700.png",JIANGSU SATELLITE TV 4K
+http://192.187.124.34:81/live/jsws4k.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jsws4k
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/优漫卡通.png",YOU MAN CARTOON CHANNEL
+http://38.75.136.137:98/gslb/dsdqpub/ymkt.m3u8?auth=testpub
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ymkt
+
+======================
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/河北经济.png",HEBEI ECONOMIC LIFE
+http://tv.pull.hebtv.com/jishi/jingjishenghuo.m3u8?t=1893427200&k=ad907331c90d847d7e7ae51764d8a09a            
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://i.postimg.cc/T3JZdDVv/1-2512201AZ4Y1.png",HEBEI AGRICULTURE RURAL AND FARMERS CHANNEL
+http://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1893427200&k=f07ae1d5be12d118d136be90e032bfce        
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/河北都市.png",HEBEI CITY
+http://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1893427200&k=49867ab5d80a7564abaf8ee18868992f       
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/河北影视.png",HEBEI FILM & TV
+http://tv.pull.hebtv.com/jishi/yingshijupindao.m3u8?t=1893427200&k=2bbbb53c494c02c044ed8805c541df4e          
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://i.postimg.cc/y8jb4zKk/ezgif-7a690ccb6e809681.png",HEBEI CHILDREN'S SCIENCE EDUCATION
+http://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1893427200&k=d4a455b288ebbc0f53903f4750372b0f           
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="http://www.lyngsat.com/logo/tv/hh/hebei-culture-tourism-and-public-cn.png",HEBEI CULTURE AND PUBLIC TOURISM
+##http://tv.pull.hebtv.com/jishi/gonggongpindao.m3u8?t=1893427200&k=0b0e2c7cf0820ad8b22ae063511c4104   
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/三佳购物.png",HEBEI BEST SHOPPING
+http://tv.pull.hebtv.com/jishi/sanjiagouwu.m3u8?t=1893427200&k=6bd4aeba4f185e4918a1408e970f4064
+
+======================
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/求索纪录.png",QIUSUO DOCUMENTARY
+http://192.187.124.34:81/live/qsjl.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qsjl
+
+======================
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/浙江卫视.png",ZHEJIANG SATELLITE TV
+##http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
+##http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd
+http://173.208.212.130:8181/720p/zjws.m3u8
+http://204.12.221.218:8181/3m1080p/zjws.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/浙江钱江都市.png",ZHEJIANG QIANJIANG CHANNEL
+http://ali-xwl.cztv.com/live/channel02720Plxw.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/浙江经济生活.png",ZHEJIANG ECONOMIC & LIFE
+http://ali-xwl.cztv.com/live/channel03720Plxw.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/浙江教科影视.png",ZHEJIANG EDUCATIONAL SCIENCE & PLAY
+http://ali-xwl.cztv.com/live/channel04720Plxw.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/浙江民生休闲.png",ZHEJIANG PEOPLE'S LIVELIHOOD & LEISURE 
+http://ali-xwl.cztv.com/live/channel06720Plxw.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/浙江新闻.png",ZHEJIANG NEWS
+http://ali-xwl.cztv.com/live/channel07720Plxw.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/浙江少儿.png",ZHEJIANG CHILDREN
+http://ali-xwl.cztv.com/live/channel08720Plxw.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/浙江国际.png",ZHEJIANG SATELLITE TV INTERNATIONAL
+http://ali-xwl.cztv.com/live/channel10720Plxw.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/好易购.png",ZHEJIANG HAOYIGOU
+http://ali-xwl.cztv.com/live/channel11720Plxw.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://i.postimg.cc/YS6qw38c/18d8bc3eb13533fa828bef5ee586ea1f4134970aed3c.png",ZHEJIANG ZHIJIANG DOCUMENTARY 
+http://ali-xwl.cztv.com/live/channel12720Plxw.m3u8
+
+======================
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/睛彩广场舞.png",BSPORT JINGCAI SQUARE DANCE 
+http://192.187.124.34:81/live/jcgcw.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jcgcw
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/睛彩竞技.png",BSPORT JINGCAI COMPETITION
+http://192.187.124.34:81/live/jcjj.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jcjj
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/睛彩青少.png",BSPORT JINGCAI YOUTH
+http://192.187.124.34:81/live/jcqs.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jcqs
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/安徽卫视.png",ANHUI SATELLITE TV
+##http://38.75.136.137:98/gslb/dsdqpub/ahwshd.m3u8?auth=testpub
+http://173.208.212.130:8181/720p/ahws.m3u8
+http://204.12.221.218:8181/3m1080p/ahws.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/北京卫视.png",BEIJING SATELLITE TV
+##http://38.75.136.137:98/gslb/dsdqpub/bjwshd.m3u8?auth=testpub
+http://107.150.60.122/live/bjwshd.m3u8 
+http://173.208.212.130:8181/720p/bjws.m3u8
+http://204.12.221.218:8181/3m1080p/bjws.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd
+
+======================
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/卡酷少儿.png",BRTV KAKU
+##http://38.75.136.137:98/gslb/dsdqpub/btvkk.m3u8?auth=testpub
+http://107.150.60.122/live/btvkk.m3u8
+##http://114.242.62.109:888/hls/26/index.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btvkk
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/北京文艺.png",BRTV LITERATURE
+##http://114.242.62.109:888/hls/18/index.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv2
+http://107.150.60.122/live/btv2.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/北京纪实科教.png",BRTV DOCUMENTARY SCIENCE & EDUCATION
+##http://38.75.136.137:98/gslb/dsdqpub/btv3.m3u8?auth=testpub
+http://107.150.60.122/live/btv3.m3u8 
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv3
+##http://114.242.62.109:888/hls/19/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://i.postimg.cc/d10MSmxh/5bafa40f4bfbfbedab6484902ba5e036afc37831b19d.png",BRTV FILMS
+##http://114.242.62.109:888/hls/20/index.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv4
+http://107.150.60.122/live/btv4.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/北京财经.png",BRTV FINANCE
+##http://114.242.62.109:888/hls/21/index.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv5
+http://107.150.60.122/live/btv5.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/北京体育休闲.png",BRTV SPORTS LEISURE
+##http://114.242.62.109:888/hls/22/index.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv6
+http://107.150.60.122/live/btv6.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/北京生活.png",BRTV ILIFE
+##http://114.242.62.109:888/hls/23/index.m3u8
+##http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv7
+http://107.150.60.122/live/btv7.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/北京新闻.png",BRTV NEWS
+##http://114.242.62.109:888/hls/25/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | CCTV CHINA" tvg-logo="https://logo.catvod.com/北京国际.png",BRTV INTERNATIONAL
+##http://114.242.62.109:888/hls/27/index.m3u8
+
+
+
+
 
 
 <=============== Kids Channels =====================>
@@ -11064,7 +11391,7 @@ https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
 https://pixeldrain.com/api/file/nYm6ev6w?download|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 
 #EXTM3U
-#EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="LIGA 1 BRI" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥15:30 WIB | ISENMULANG KALTENG VS PSM MAKASSAR- LIGA 1 BRI|
+##EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="LIGA 1 BRI" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥15:30 WIB | ISENMULANG KALTENG VS PSM MAKASSAR- LIGA 1 BRI|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel11.m3u8
@@ -11073,14 +11400,14 @@ https://live1080.nyxelledgepipeline.com/live/channel11.m3u8
 <=================================== LIVE EVENT 1 ===================================>
 #EXTINF:-1 group-logo="https://github.com/sinatra846/iptv-assets-/blob/main/Black%20and%20Dark%20Space%20Photo%20YouTube%20Thumbnail_20260424_222744_0000.png?raw=true", LIVE EVENT
 
-#EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="EVENT 021/DESEMBER/2026" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥15:30 WIB | ISENMULANG KALTENG VS PSM MAKASSAR- LIGA 1 BRI|
+##EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="EVENT 021/DESEMBER/2026" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥15:30 WIB | ISENMULANG KALTENG VS PSM MAKASSAR- LIGA 1 BRI|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel11.m3u8
 
 ===================================
 
-#EXTINF:-1 tvg-id="SAUDI PRO LEAGUE-VDOG A-RAP" group-title="EVENT 021/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png", 🔥21:45 WIB |AL RIYADH VS AL HILAL - LIGA PRO ARAB SAUDI|
+##EXTINF:-1 tvg-id="SAUDI PRO LEAGUE-VDOG A-RAP" group-title="EVENT 021/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png", 🔥21:45 WIB |AL RIYADH VS AL HILAL - LIGA PRO ARAB SAUDI|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel19.m3u8
@@ -11417,7 +11744,7 @@ https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
 <=================================== LIVE EVENT 2 ===================================>
 #EXTINF:-1 group-logo="https://github.com/sinatra846/iptv-assets-/blob/main/Black%20and%20Dark%20Space%20Photo%20YouTube%20Thumbnail_20260424_222744_0000.png?raw=true", LIVE EVENT
 
-#EXTINF:-1 tvg-id="SAUDI PRO LEAGUE-VDOG A-RAP" group-title="EVENT 022/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png", 🔥00:00 WIB |AL ITTIHAD(KSA) VS AL SHABAB - LIGA PRO ARAB SAUDI|
+##EXTINF:-1 tvg-id="SAUDI PRO LEAGUE-VDOG A-RAP" group-title="EVENT 022/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png", 🔥00:00 WIB |AL ITTIHAD(KSA) VS AL SHABAB - LIGA PRO ARAB SAUDI|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel18.m3u8
