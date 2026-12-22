@@ -11391,28 +11391,59 @@ https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
 https://pixeldrain.com/api/file/nYm6ev6w?download|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 
 #EXTM3U
-##EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="LIGA 1 BRI" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥15:30 WIB | ISENMULANG KALTENG VS PSM MAKASSAR- LIGA 1 BRI|
+#EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="LIGA 1 BRI" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥15:30 WIB |JAVA UNITED F.C. VS PSS SLEMAN - LIGA 1 BRI|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false
+https://live2.vortexstreamnodecdn.com/livecdn/channel-6.m3u8?auth_key=3000001797925254-0-0-b80006834958fab9cdfe50552524dfcb
+
+#EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="LIGA 1 BRI" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥15:30 WIB |PSIM YOGYAKARTA VS GARUDAYAKSA FC- LIGA 1 BRI|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel19.m3u8
+
+#EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="LIGA 1 BRI" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥15:30 WIB |DEWA UNITED FC VS BALI UNITED- LIGA 1 BRI|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel18.m3u8
+
+#EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="LIGA 1 BRI" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥19:00 WIB |PERSEBAYA VS PERSIK KEDIRI- LIGA 1 BRI|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel11.m3u8
+
+#EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="LIGA 1 BRI" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥19:00 WIB |PERSIJAP JEPARA VS PERSIJA JAKARTA- LIGA 1 BRI|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel12.m3u8
 
 
 <=================================== LIVE EVENT 1 ===================================>
 #EXTINF:-1 group-logo="https://github.com/sinatra846/iptv-assets-/blob/main/Black%20and%20Dark%20Space%20Photo%20YouTube%20Thumbnail_20260424_222744_0000.png?raw=true", LIVE EVENT
 
-##EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="EVENT 021/DESEMBER/2026" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥15:30 WIB | ISENMULANG KALTENG VS PSM MAKASSAR- LIGA 1 BRI|
+#EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="EVENT 022/DESEMBER/2026" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥15:30 WIB |JAVA UNITED F.C. VS PSS SLEMAN - LIGA 1 BRI|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false
+https://live2.vortexstreamnodecdn.com/livecdn/channel-6.m3u8?auth_key=3000001797925254-0-0-b80006834958fab9cdfe50552524dfcb
+
+#EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="EVENT 022/DESEMBER/2026" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥15:30 WIB |PSIM YOGYAKARTA VS GARUDAYAKSA FC- LIGA 1 BRI|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel19.m3u8
+
+#EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="EVENT 022/DESEMBER/2026" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥15:30 WIB |DEWA UNITED FC VS BALI UNITED- LIGA 1 BRI|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel18.m3u8
+
+#EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="EVENT 022/DESEMBER/2026" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥19:00 WIB |PERSEBAYA VS PERSIK KEDIRI- LIGA 1 BRI|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel11.m3u8
 
-===================================
-
-##EXTINF:-1 tvg-id="SAUDI PRO LEAGUE-VDOG A-RAP" group-title="EVENT 021/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png", 🔥21:45 WIB |AL RIYADH VS AL HILAL - LIGA PRO ARAB SAUDI|
+#EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="EVENT 022/DESEMBER/2026" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥19:00 WIB |PERSIJAP JEPARA VS PERSIJA JAKARTA- LIGA 1 BRI|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel19.m3u8
-
-===================================
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel12.m3u8
 
 ===================================
 
@@ -11432,8 +11463,6 @@ https://live1.quickscoreboardz.com/live/channel3/playlist.m3u8?wsSecret=03d7c6bc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
-
-
 
 ===================================
 
@@ -11743,6 +11772,15 @@ https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
 
 <=================================== LIVE EVENT 2 ===================================>
 #EXTINF:-1 group-logo="https://github.com/sinatra846/iptv-assets-/blob/main/Black%20and%20Dark%20Space%20Photo%20YouTube%20Thumbnail_20260424_222744_0000.png?raw=true", LIVE EVENT
+
+#EXTINF:-1 tvg-id="SERIE A ITALIA" group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/67q3q21679951383.png", 🔥03:00 WIB |GENOA VS TORINO - SERIE A ITALIA|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false
+https://live1.zelvarmediatransit.com/live/channel5/playlist.m3u8?wsSecret=c250a22fa694692ef48abaf3b8e25ad7&wsABSTime=1797969521
+
+===================================
+
+===================================
 
 ##EXTINF:-1 tvg-id="SAUDI PRO LEAGUE-VDOG A-RAP" group-title="EVENT 022/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png", 🔥00:00 WIB |AL ITTIHAD(KSA) VS AL SHABAB - LIGA PRO ARAB SAUDI|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
