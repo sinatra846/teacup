@@ -3142,14 +3142,52 @@ http://tv.cloudcdn.me/live.ts?channelId=93778&uid=10223&deviceMac=00:1A:79:07:07
 https://cdn.qd.je/163189.php?id=aod
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/z7Qjj4R/ASTROTV-shareext-Group.png" group-title="CHANNEL | MALAYSIA", Astro欢喜台 (MLY) 
 https://cdn.qd.je/163189.php?id=hxt
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/z7Qjj4R/ASTROTV-shareext-Group.png" group-title="CHANNEL | MALAYSIA", 八度空间 (MLY) 
-https://cdn.qd.je/163189.php?id=8tv
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/z7Qjj4R/ASTROTV-shareext-Group.png" group-title="CHANNEL | MALAYSIA", IQIYI.爱奇艺 (MLY) 
 https://cdn.qd.je/163189.php?id=iqiyi
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/z7Qjj4R/ASTROTV-shareext-Group.png" group-title="CHANNEL | MALAYSIA",ASTRO HUANXI (MLY)
 https://cdn.qd.je/163189.php?id=hxt
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/z7Qjj4R/ASTROTV-shareext-Group.png" group-title="CHANNEL | MALAYSIA",8TV (MLY)
 https://cdn.qd.je/163189.php?id=8tv
+
+========================================================================
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/X7dw6BC2/astro-aec-my-png-(200-150).png" group-title="CHANNEL | MALAYSIA",ASTRO AEC
+https://cdn.qd.je/163189.php?id=aec
+http://tv.cloudcdn.me:80/live.ts?channelId=132479&uid=10223&deviceMac=00:1A:79:07:07:43
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/mrX9yQv8/astro-qj-my-png-(200-150).png" group-title="CHANNEL | MALAYSIA",ASTRO QJ
+http://tv.cloudcdn.me:80/live.ts?channelId=133055&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/FsV7xycL/astro-football-my-png-(132-99).png" group-title="CHANNEL | MALAYSIA",ASTRO FOOTBALL
+http://tv.cloudcdn.me:80/live.ts?channelId=93742&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/cLd3HT1r/astro-golf-my.png" group-title="CHANNEL | MALAYSIA",ASTRO GOLF
+http://tv.cloudcdn.me:80/live.ts?channelId=133089&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/7YnCp73s/astro-arena-my.png" group-title="CHANNEL | MALAYSIA",ASTRO ARENA
+http://tv.cloudcdn.me:80/live.ts?channelId=93729&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/N0SL1xtF/astro-arena-2-my.png" group-title="CHANNEL | MALAYSIA",ASTRO ARENA 2
+http://tv.cloudcdn.me:80/live.ts?channelId=132148&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZqB5KyNk/astro-arena-bola-my.png" group-title="CHANNEL | MALAYSIA",ASTRO ARENA BOLA
+http://tv.cloudcdn.me:80/live.ts?channelId=133062&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hPsjCngg/astro-arena-bola-2-my.png" group-title="CHANNEL | MALAYSIA",ASTRO ARENA BOLA 2
+http://tv.cloudcdn.me:80/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+
+========================================================================
+
+#EXTINF:-1 tvg-logo="http://www.lyngsat.com/logo/tv/rr/rtb-sukmaindera-bn.png" group-title="CHANNEL | MALAYSIA",RTB SUKMAINDERA
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-referrer=https://www.rtbgo.bn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; rv:109.0) Gecko/20100101 Firefox/115.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://d1211whpimeups.cloudfront.net/smil:rtb1/chunklist_b4096000_slENG.m3u8?id=2
+
+
+
+
 
 
 
@@ -4046,6 +4084,19 @@ https://cdn.qd.je/163189.php?id=tvbc
 https://cdn.qd.je/163189.php?id=tvbd
 #EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://images.ctfassets.net/8utyj17y1gom/38wF9Z9uxWPDdGx98c8dRR/54ced3182e9177154bccb83cec60b254/500-400-TVB-Vietnam.png",TVB VIETNAM
 https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist480p.m3u8
+
+====================================================================================================================================
+
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://logo.catvod.com/RTHK31.png",RTHK 31
+##http://120.234.44.98:18180/TV00000000000000000019@HHZT
+https://cdn.qd.je/163189.php?id=rthk31
+
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://logo.catvod.com/RTHK32.png",RTHK 32
+##http://120.234.44.98:18180/TV00000000000000000017@HHZT
+https://cdn.qd.je/163189.php?id=rthk32
+
+#EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://logo.catvod.com/RTHK33.png",RTHK 33
+https://cdn.qd.je/163189.php?id=rthk33
 
 #EXTINF:-1 group-title="CHANNEL | HK/TAIWAN" tvg-logo="https://logo.catvod.com/民視.png",FTV
 http://211.72.174.95:8115/0.ts
@@ -9635,6 +9686,72 @@ https://dp3r8qzh7xgdp.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRAH4602000A_20230322T010922SQUARE.png_20230322010923.png" group-title="CHANNEL | KOREAN",  현대홈쇼핑+Shop
 https://dtvstreaming.hyundaihmall.com/newcjp3/_definst_/newcjpstream.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d36mh4sP/ezgif-152d7f19baf9e583.png" group-title="CHANNEL | KOREAN",KBS 1
+http://124.222.153.240/kakaotv/get_channel.php?channel=kbs1
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZqHghF3t/ezgif-19c2bab4eb98fe09.png" group-title="CHANNEL | KOREAN",KBS 2
+http://124.222.153.240/kakaotv/get_channel.php?channel=kbs2
+ 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/yNr6mNj7/ezgif-132e817d89130ea7.png" group-title="CHANNEL | KOREAN",KBS LIFE
+http://koreatv.dothome.co.kr/kbslife.php
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/qvxWmRBZ/kbs-story.png" group-title="CHANNEL | KOREAN",KBS STORY
+http://koreatv.dothome.co.kr/kbsstory.php
+http://167.88.62.43:64005/0.ts
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rwm3g4PZ/ezgif-8cccdc6309c98d88.png" group-title="CHANNEL | KOREAN",KBS LIVECAM DOKDO
+http://kbs-dokdo.gscdn.com/dokdo_300/dokdo_300.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/1370vgDS/ktv-kr.png" group-title="CHANNEL | KOREAN",KTV
+https://mlive.ktv.go.kr/live/klive_m.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/mrSM1tVT/jtbc-kr.png" group-title="CHANNEL | KOREAN",JTBC
+http://124.222.153.240/kakaotv/get_channel.php?channel=jtbc
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/PqBsfvK6/ezgif-1f64753dfd90e901.png" group-title="CHANNEL | KOREAN",JTBC SPORTS
+##http://125.227.210.55:3066/VideoInput/play.ts
+http://211.110.63.98/jtbc3sports1/_definst_/92EE8BC280FBC3F170429AC55F0234B0E9A288DD1A54804514EA4B2D1D861D79/chunklist_w2059444615.m3u8
+##http://124.222.153.240/kakaotv/get_channel.php?channel=jtbc_sports1
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/QCGMBTJ8/m-net-kr.png" group-title="CHANNEL | KOREAN",MNET
+http://167.88.62.43:64015/0.ts
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/nc56gdBZ/ezgif-13078f8a3a4f7bd0.png" group-title="CHANNEL | KOREAN",SBS
+http://124.222.153.240/kakaotv/get_channel.php?channel=sbs 
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/3N296KYJ/sbs-golf-kr.png" group-title="CHANNEL | KOREAN",SBS GOLF
+http://124.222.153.240/kakaotv/get_channel.php?channel=sbs_golf
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/FRPjyMMt/mbc-kr.png" group-title="CHANNEL | KOREAN",MBC
+##http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
+##http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
+http://124.222.153.240/kakaotv/get_channel.php?channel=mbc
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/J4HbXdPh/mbc-america-kr-us.png" group-title="CHANNEL | KOREAN",MBC AMERICA
+https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/624ff8f9-db18-da92-4d42-896fa2ff3eb3/source/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/QMn4PWLt/mbc-sports.png" group-title="CHANNEL | KOREAN",MBC SPORTS+
+http://124.222.153.240/kakaotv/get_channel.php?channel=mbc_sports
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/15H3VnWp/1280px-ENA-SPORTS-logo-galohyeong-svg-png-utm-source-commons-wikimedi.png" group-title="CHANNEL | KOREAN",ENA SPORTS
+#EXTVLCOPT:http-Cookie=sky_sports_replace_cookie
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+http://124.222.153.240/kakaotv/get_channel.php?channel=sky_sports
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/KzZ1J8VP/golf.png" group-title="CHANNEL | KOREAN",SPOTV GOLF+
+#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+http://124.222.153.240/kakaotv/get_channel.php?channel=spotv_golf_health|User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36&Cookie=spotv_golf_health_replace_cookie
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/7hSKfsfd/tvn-story.png" group-title="CHANNEL | KOREAN",TVN STORY
+https://d2zyqoz1zsj2mq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-i9yul1lyegl6e-ssai-prd/6d07fe2a_003a_4879_acfc_44e3c3c10f03/hls/playlist.m3u8?tvN%20Movies
+
+
+
+
+
+
+
 
 
 #======================================================== END LIST ====================================================================
