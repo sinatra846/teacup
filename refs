@@ -5776,16 +5776,6 @@ https://live2.jorvakstreamcache.com/live/channel20.m3u8
 
 
 
-//========================================================================
-// LIVE | BADMINTON
-//========================================================================
-
-##EXTINF:-1 group-logo="https://raw.githubusercontent.com/sinatra846/andrasinatra/refs/heads/main/WhatsApp%20Image%202026-04-29%20at%2006.41.09.jpeg?raw=true",LIVE | BADMINTON 2026
-
-##EXTINF:-1 group-title="LIVE | BADMINTON" tvg-logo="https://cdn.skor.id/uploads/member/images/news/261126141311-384.jpeg", 13:00 WIB HSBC BWF World Tour Finals 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel60/off-tvc?is_off_add=false
-https://live1.quickscoreboardz.com/live/channel60/playlist.m3u8?wsSecret=4142ae1989d1fd1e5a6ff78f811301e2&wsABSTime=1797203834
 
 
 
@@ -11493,17 +11483,39 @@ https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
 
 
 
+
+
+
+
+
+//========================================================================
+// LIVE | BADMINTON
+//========================================================================
+
+##EXTINF:-1 group-logo="https://raw.githubusercontent.com/sinatra846/andrasinatra/refs/heads/main/WhatsApp%20Image%202026-04-29%20at%2006.41.09.jpeg?raw=true",LIVE | BADMINTON 2026
+
+#EXTINF:-1 group-title="LIVE | BADMINTON" tvg-logo="https://i1.hoopchina.com.cn/editor/07eab34e97e144039962b875069564df_w_3200_h_1800_.jpeg?x-oss-process=image/resize,w_1000/format,png", 12:30 WIB CHINA BADMINTON SUPER LEAGUE 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel60/off-tvc?is_off_add=false
+https://live1.zelvarmediatransit.com/live/channel60/playlist.m3u8?wsSecret=35912b6614cf228597095203fc1378c5&wsABSTime=1798136933
+
+
+
+
+
+
+
 ========== BRI LIGA 1 ===========
 #EXTINF:-1 tvg-id="auto.coming" group-title="LIGA 1 BRI" group-logo="https://i.imgur.com/vzXPJsq.png" tvg-name="COMING SOON VIDEO" tvg-logo="https://i.imgur.com/vzXPJsq.png",COMING SOON 2026-2027
 https://pixeldrain.com/api/file/nYm6ev6w?download|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 
 #EXTM3U
-#EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="LIGA 1 BRI" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥15:30 WIB |MADURA UNITED VS PERSITA- LIGA 1 BRI|
+##EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="LIGA 1 BRI" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥15:30 WIB |MADURA UNITED VS PERSITA- LIGA 1 BRI|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel11.m3u8
 
-#EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="LIGA 1 BRI" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥19:00 WIB |PERSIB BANDUNG VS BHAYANGKARA PRESISI- LIGA 1 BRI|
+##EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="LIGA 1 BRI" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥19:00 WIB |PERSIB BANDUNG VS BHAYANGKARA PRESISI- LIGA 1 BRI|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel12.m3u8
@@ -11515,19 +11527,39 @@ https://live1080.nyxelledgepipeline.com/live/channel12.m3u8
 <=================================== LIVE EVENT 1 ===================================>
 #EXTINF:-1 group-logo="https://github.com/sinatra846/iptv-assets-/blob/main/Black%20and%20Dark%20Space%20Photo%20YouTube%20Thumbnail_20260424_222744_0000.png?raw=true", LIVE EVENT
 
-#EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="EVENT 023/DESEMBER/2026" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥15:30 WIB |MADURA UNITED VS PERSITA- LIGA 1 BRI|
+#EXTINF:-1 group-title="EVENT 024/DESEMBER/2026" tvg-logo="https://i1.hoopchina.com.cn/editor/07eab34e97e144039962b875069564df_w_3200_h_1800_.jpeg?x-oss-process=image/resize,w_1000/format,png", 12:30 WIB CHINA BADMINTON SUPER LEAGUE 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel60/off-tvc?is_off_add=false
+https://live1.zelvarmediatransit.com/live/channel60/playlist.m3u8?wsSecret=35912b6614cf228597095203fc1378c5&wsABSTime=1798136933
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+##EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="EVENT 023/DESEMBER/2026" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥15:30 WIB |MADURA UNITED VS PERSITA- LIGA 1 BRI|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel11.m3u8
 
-#EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="EVENT 023/DESEMBER/2026" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥19:00 WIB |PERSIB BANDUNG VS BHAYANGKARA PRESISI- LIGA 1 BRI|
+##EXTINF:-1 tvg-id="LIGA 1 BRI" group-title="EVENT 023/DESEMBER/2026" tvg-logo="https://i.imgur.com/I8OGFYn.png",🔥19:00 WIB |PERSIB BANDUNG VS BHAYANGKARA PRESISI- LIGA 1 BRI|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel12.m3u8
 
 ===================================
 
-#EXTINF:-1 tvg-id="PIALA SUPER SAUDI" group-title="EVENT 023/DESEMBER/2026" tvg-logo="https://assets.khelnow.com/news/uploads/2024/08/Saudi-Super-Cup-trophy-copy.jpg", 🔥23:00 WIB |AL AHLI SC VS AL NASSR -PIALA SUPER SAUDI|
+##EXTINF:-1 tvg-id="PIALA SUPER SAUDI" group-title="EVENT 023/DESEMBER/2026" tvg-logo="https://assets.khelnow.com/news/uploads/2024/08/Saudi-Super-Cup-trophy-copy.jpg", 🔥23:00 WIB |AL AHLI SC VS AL NASSR -PIALA SUPER SAUDI|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001798009634-0-0-7e1563cf86ea4ba16d67665a54c328a1
