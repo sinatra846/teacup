@@ -4405,7 +4405,7 @@ https://cdn4.skygo.mn/live/disk1/ETV/HLSv3-FTA/ETV.m3u8
 #EXTINF:-1 group-title="CHANNEL | MONGOLIA" tvg-logo="https://new.skytel.mn/uploads/channel/suld-6791bb16a8a96.jpeg",SULD TV
 https://cdn4.skygo.mn/live/disk1/SuldTV/HLSv3-FTA/SuldTV.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/BlqDPVz.png",MALCHIN TV
+#EXTINF:-1 group-title="CHANNEL | MONGOLIA" tvg-logo="https://i.imgur.com/BlqDPVz.png",MALCHIN TV
 https://cdn4.skygo.mn/live/disk1/Malchin/HLSv3-FTA/Malchin.m3u8
 
 #EXTINF:-1 group-title="CHANNEL | MONGOLIA" tvg-logo="https://i.imgur.com/SRQ478q.png",MONGOLIAN NEWS CHANNEL
@@ -5085,7 +5085,7 @@ https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/jqXtMDJJ/ezgif-16eb24c084e8bfeb.png" group-title="CHANNEL | JAPAN",MIRU TABI
 https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/gjqVZvSY/ezgif-1180ae2c9464dd78.png" roup-title="CHANNEL | JAPAN",GOLF LIFE
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/gjqVZvSY/ezgif-1180ae2c9464dd78.png" group-title="CHANNEL | JAPAN",GOLF LIFE
 https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Pr7G7Yfr/ezgif-152b21f3c285acf0.png" group-title="CHANNEL | JAPAN",HANRYU CHANNEL
@@ -5902,7 +5902,7 @@ https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCIkm2nIJw9C43IcSBUici5QZMpApbgDzIB7qCntb-sA&s=10" tvg-name="YRF Music HD" group-title="CHANNEL | MUSIC",YRF Music HD
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-Yv_cS7ElicxGO9TtvV7jlkHfmHJH4Jsic_2pcoVJFA&s=10" group-title=CHANNEL | MUSIC", Music Reload
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-Yv_cS7ElicxGO9TtvV7jlkHfmHJH4Jsic_2pcoVJFA&s=10" group-title="CHANNEL | MUSIC", Music Reload
 http://web.onair-radio.eu:1935/video/video/chunklist_w1235825277.m3u8
 
 
@@ -6491,7 +6491,7 @@ http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/879
 #EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT_5.png" group-title="CHANNEL | SPORTS",CANAL+SPORT 5
 http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/889
 
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/pl/CANAL_SPORT_6.png",CANAL+SPORT 6
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/pl/CANAL_SPORT_6.png" group-title="CHANNEL | SPORTS",CANAL+SPORT 6
 http://31.43.191.125:8080/K7NbHu4NGss4/NVr2w4XFquZe/158703
 
 #EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/pl/CANAL_SPORT_7.png" group-title="CHANNEL | SPORTS",CANAL+SPORT 7
@@ -9889,7 +9889,16 @@ https://dsgtq5sngxkde.cloudfront.net/celestialmovies/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/celestialclassic/index.m3u8
-#EXTINF:-1 tvg-id="tvNMoviesAsia.hk@SD" group-title="FILM" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_tvnmovies.png",tvN Movies
+#EXTINF:-1 group-title="FILM" tvg-logo="https://i.postimg.cc/GtS2jh0j/tvnmovies.png",TVN MOVIES
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-origin=https://www.rctiplus.com
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=46
+https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=46
+#EXTINF:-1 group-title="FILM" tvg-logo="https://i.postimg.cc/GtS2jh0j/tvnmovies.png",TVN MOVIES
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/tvnmovies/index.m3u8
@@ -9963,7 +9972,7 @@ DALAM PERBAIKAN DALAM PERBAIKAN DALAM PERBAIKAN DALAM PERBAIKAN DALAM PERBAIKAN 
 ============================================================================================================================================================
 
 
-#EXTINF:-1 tvg-id="73" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687502977_tvchannels_v1.jpg" group-title="FILM", MY CINEMA EUROPE HD
+##EXTINF:-1 tvg-id="73" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687502977_tvchannels_v1.jpg" group-title="FILM", MY CINEMA EUROPE HD
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
 https://op-flashcon-digdayahd-1.dens.tv/h/h18/01.m3u8
@@ -10157,8 +10166,6 @@ https://nosignal1.antenaplay.ro/hls/fb-one-sd/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/449t4Gdf/ezgif-7b2ddfe36fedee04.png" group-title="FILM",FILMBOX+ FESTIVAL
 https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/1zXSBWFD/ezgif-77e85cc1a820b6f4.png" group-title="FILM",FILMBOX+ EMOTION
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CK328Jsd/ezgif-73b9a6f6f9577c7c.png" group-title="FILM",FILMBOX+ HITS
 https://nosignal1.antenaplay.ro/hls/fb-hits-sd/index.m3u8
@@ -10378,12 +10385,12 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h37/01.m3u8
 #EXTINF:-1 tvg-id="tvg-id="BTV - [Channel 103].id" tvg-logo="https://www.lyngsat.com/logo/tv/bb/btv-id.svg" group-title="CHANNEL | DENS TV", BTV
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-https://op-flashcon-digdayahd-1.dens.tv/h/h313/S1/mnf.m3u8
+https://op-flashcon-digdayahd-1.dens.tv/h/h313/S2/mnf.m3u8
 
 #EXTINF:-1 tvg-id="135" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1735687939_tvchannels_v1.jpeg" group-title="CHANNEL | DENS TV", Berita Satu
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-https://op-flashcon-digdayahd-1.dens.tv/h/h314/S1/mnf.m3u8
+https://op-flashcon-digdayahd-1.dens.tv/h/h314/S2/mnf.m3u8
 
 #EXTINF:-1 tvg-id="13" tvg-logo="https://www.dens.tv/images/channel-logo/13.jpg" group-title="CHANNEL | DENS TV", MDTV
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
@@ -10430,20 +10437,25 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h312/01.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
 https://op-flashcon-digdayahd-1.dens.tv/h/h202/02.m3u8
 
-#EXTINF:-1 tvg-id="73" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687502977_tvchannels_v1.jpg" group-title="CHANNEL | DENS TV", MY CINEMA EUROPE HD
+#EXTINF:-1 tvg-id="152" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1796789733_tvchannels_v1.jpg" group-title="CHANNEL | DENS TV", ASIA ONE
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-https://op-flashcon-digdayahd-1.dens.tv/h/h18/01.m3u8
+https://op-flashcon-digdayahd-1.dens.tv/s/s03/01.m3u8
 
-#EXTINF:-1 tvg-id="128" tvg-logo="https://www.dens.tv/images/channel-logo/128.jpg" group-title="CHANNEL | DENS TV", Stingray Classica
+#EXTINF:-1 tvg-id="151" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1796789738_tvchannels_v1.jpg" group-title="CHANNEL | DENS TV", ONE SPORTS
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-https://op-flashcon-digdayahd-1.dens.tv/h/h304/S2/mnf.m3u8
+https://op-flashcon-digdayahd-1.dens.tv/h/h224/02.m3u8?app_type=web&userid=lite&chname=One_Sports
 
-#EXTINF:-1 tvg-id="178" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/motorvision+@3x.jpg" group-title="CHANNEL | DENS TV", Motor Vision+
+#EXTINF:-1 tvg-id="153" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1796789739_tvchannels_v1.jpg" group-title="CHANNEL | DENS TV", SUN TV
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-https://op-flashcon-digdayahd-1.dens.tv/h/h09/01.m3u8
+https://op-flashcon-digdayahd-1.dens.tv/h/h211/02.m3u8
+
+#EXTINF:-1 tvg-id="149" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1796789736_tvchannels_v1.jpg" group-title="CHANNEL | DENS TV", GOLDEN EAGLE CARTOON
+#EXTVLCOPT:http-referrer=http://www.dens.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+https://op-flashcon-digdayasd-1.dens.tv/s/s26/01.m3u8?app_type=web&userid=lite&chname=Golden_Eagle_Cartoon
 
 #EXTINF:-1 tvg-id="61" tvg-logo="https://www.dens.tv/images/channel-logo/61.jpg" group-title="CHANNEL | DENS TV", CNA
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
@@ -10469,11 +10481,6 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h20/01.m3u8
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
 https://op-flashcon-digdayahd-1.dens.tv/h/h307/S2/mnf.m3u8
-
-#EXTINF:-1 tvg-id="104" tvg-logo="https://www.dens.tv/images/channel-logo/104.jpg" group-title="CHANNEL | DENS TV", FREEDOM
-#EXTVLCOPT:http-referrer=http://www.dens.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
-https://op-flashcon-digdayahd-1.dens.tv/h/h101/S4/mnf.m3u8
 
 #EXTINF:-1 tvg-id="27" tvg-logo="https://www.dens.tv/images/channel-logo/27.jpg" group-title="CHANNEL | DENS TV", Al Jazeera Arabic
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
