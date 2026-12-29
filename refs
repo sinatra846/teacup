@@ -3109,32 +3109,20 @@ https://d1sq2slp9afh7o.cloudfront.net/smil:fitrah/chunklist_b2596000_slENG.m3u8
 #EXTINF:-1 tvg-logo="https://rtm-images.glueapi.io/320x0/fast_channel/JR_CHANNEL.jpg" group-title="CHANNEL | MALAYSIA",JR.
 https://d1sq2slp9afh7o.cloudfront.net/smil:jr/chunklist_b2596000_slENG.m3u8
 
-#EXTINF:-1 group-title="CHANNEL | MALAYSIA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b2/Sukan_RTM_1_April.png", SUKAN RTM
-https://shorter.me/SUKAN
- 
-#EXTINF:-1 group-title="CHANNEL | MALAYSIA" tvg-logo="https://i.imgur.com/EpQCkcy.png", MYSPORTS
-https://cuwf8jayq1.tenbytecdn.com/live/mysport/abr/mysport_720p/chunks.m3u8?md5=bdP8cbWMDLGkyqjwqUJ6KQ&expires=1791228591
+#EXTINF:-1 group-title="CHANNEL | MALAYSIA" tvg-logo="https://raw.githubusercontent.com/endahe/logo/refs/heads/main/selangor.png" group-title="Malaysia 🇲🇾", Selangor TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; rv:109.0) Gecko/20100101 Firefox/115.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://dedm91s0p00ib.cloudfront.net/smil:selangor/index.m3u8
 
-#EXTINF:-1 group-title="CHANNEL | MALAYSIA" tvg-logo="https://i.imgur.com/3g3oZ5a.png", TV OKEY
-https://cuwf8jayq1.tenbytecdn.com/live/tvokey/abr/tvokey_1080p/chunks.m3u8?md5=vSHmoPyovEsJyxo9uXgjfg&expires=1791226922
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KzkRbdI.jpg" group-title="CHANNEL | MALAYSIA", OKEY TV 
+https://d25tgymtnqzu8s.cloudfront.net/smil:okey/manifest.mpd
 
-##EXTINF:-1 group-title="CHANNEL | MALAYSIA" tvg-logo="https://i.imgur.com/PZcz6Pw.png", FREE MOVIES
-https://cuwf8jayq1.tenbytecdn.com/live/freemovies/abr/freemovies_1080p/chunks.m3u8?md5=9TG9j_y0NfXDler8ZMMRpA&expires=1791227645
+#EXTINF:-1 group-title="CHANNEL | MALAYSIA" tvg-logo="https://i.postimg.cc/RZtqgc5Y/rtm-tv-1-my.png",RTM TV 1
+https://d25tgymtnqzu8s.cloudfront.net/main/A0jyR3/dl_1080p.m3u8
+https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/manifest.mpd?id=1
 
-#EXTINF:-1 group-title="CHANNEL | MALAYSIA" tvg-logo="https://i.imgur.com/XvwwD2T.png", TV 1
-https://cuwf8jayq1.tenbytecdn.com/live/tv1/playlist.m3u8?md5=G-4cSa-H6862aWGy5h070Q&expires=1791657810
+#EXTINF:-1 group-title="CHANNEL | MALAYSIA" tvg-logo="https://i.postimg.cc/zv0YyGb1/rtm-tv-2.png",RTM TV 2
+https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/manifest.mpd?id=2
 
-#EXTINF:-1 group-title="CHANNEL | MALAYSIA" tvg-logo="https://i.imgur.com/cydpJji.png", TV 2
-https://cuwf8jayq1.tenbytecdn.com/live/tv2/playlist.m3u8?md5=A6xt4QGoFw-kZy-yBt6HfQ&expires=1791658297
-
-#EXTINF:-1 tvg-id="" tvg-name="TV 3 MALAYSIA" tvg-logo="https://tv.cic.net.id/uploads/TV3.png" group-title="CHANNEL | MALAYSIA",MY: TV 3
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/34537
-#EXTINF:-1 tvg-id="" tvg-name="TV 7 MALAYSIA" tvg-logo="https://tv.cic.net.id/uploads/TV7_MY.png" group-title="CHANNEL | MALAYSIA",MY: NTV7
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/34621
-EXTINF:-1 tvg-id="" tvg-name="TV 7 MALAYSIA" tvg-logo="https://tv.cic.net.id/uploads/TV7_MY.png" group-title="CHANNEL | MALAYSIA",TV 7 
-http://tv.cloudcdn.me/live.ts?channelId=93771&uid=10223&deviceMac=00:1A:79:07:07:43
-#EXTINF:-1 tvg-id="" tvg-name="TV 8 MALAYSIA" tvg-logo="https://tv.cic.net.id/uploads/TV8.png" group-title="CHANNEL | MALAYSIA",TV 8 
-http://31.43.191.125:8080/vip6821768502490/6c17bae55394/34619
 #EXTINF:-1 tvg-id="" tvg-name="TV 9 MALAYSIA" tvg-logo="https://tv.cic.net.id/uploads/TV9_MY.png" group-title="CHANNEL | MALAYSIA",TV 9 
 http://tv.cloudcdn.me/live.ts?channelId=93777&uid=10223&deviceMac=00:1A:79:07:07:43
 #EXTINF:-1 tvg-id="" tvg-name="TV ALHIJRAH" tvg-logo="https://tv.cic.net.id/uploads/ALHIJRAH_MY.png" group-title="CHANNEL | MALAYSIA",TV ALHIJRAH 
@@ -3187,9 +3175,18 @@ http://tv.cloudcdn.me:80/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; rv:109.0) Gecko/20100101 Firefox/115.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 https://d1211whpimeups.cloudfront.net/smil:rtb1/chunklist_b4096000_slENG.m3u8?id=2
 
+========================================================================
 
+========================================================================
 
-
+##EXTINF:-1 tvg-id="" tvg-name="TV 3 MALAYSIA" tvg-logo="https://tv.cic.net.id/uploads/TV3.png" group-title="CHANNEL | MALAYSIA",MY: TV 3
+http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/34537
+##EXTINF:-1 tvg-id="" tvg-name="TV 7 MALAYSIA" tvg-logo="https://tv.cic.net.id/uploads/TV7_MY.png" group-title="CHANNEL | MALAYSIA",MY: NTV7
+http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/34621
+##EXTINF:-1 tvg-id="" tvg-name="TV 7 MALAYSIA" tvg-logo="https://tv.cic.net.id/uploads/TV7_MY.png" group-title="CHANNEL | MALAYSIA",TV 7 
+http://tv.cloudcdn.me/live.ts?channelId=93771&uid=10223&deviceMac=00:1A:79:07:07:43
+##EXTINF:-1 tvg-id="" tvg-name="TV 8 MALAYSIA" tvg-logo="https://tv.cic.net.id/uploads/TV8.png" group-title="CHANNEL | MALAYSIA",TV 8 
+http://31.43.191.125:8080/vip6821768502490/6c17bae55394/34619
 
 
 
@@ -6932,6 +6929,90 @@ https://dokagents.site/live/pr5/mono.m3u8
 
 =======ARENA SPORT==========
 
+=========================================================================================================================
+
+=========================================================================================================================
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://www.lyngsat.com/logo/tv/aa/arena-sport-1-rs.png",ARENA SPORT 1
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7263/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/2550/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7329/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31602/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://www.lyngsat.com/logo/tv/aa/arena-sport-2-rs.png",ARENA SPORT 2
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7264/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7330/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://www.lyngsat.com/logo/tv/aa/arena-sport-3-rs.png",ARENA SPORT 3
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7265/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7331/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31603/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://www.lyngsat.com/logo/tv/aa/arena-sport-4-rs.png",ARENA SPORT 4
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7266/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7332/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31605/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://www.lyngsat.com/logo/tv/aa/arena-sport-5-rs.png",ARENA SPORT 5
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7267/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7333/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31606/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://www.lyngsat.com/logo/tv/aa/arena-sport-6-rs.png",ARENA SPORT 6
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7268/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7334/index.m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31607/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://www.lyngsat.com/logo/tv/aa/arena-sport-7-rs.png",ARENA SPORT 7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c18b6aa739be4c0b774605fcfb5d6b68:e41c3a6f7532b2e3a828d9580124c89d
+https://webtvstream.bhtelecom.ba/hls10/arena7.mpd?n=browsernull-cdn.sam.net
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://www.lyngsat.com/logo/tv/aa/arena-sport-7-rs.png",ARENA SPORTS 7
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31608/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://www.lyngsat.com/logo/tv/aa/arena-sport-8-rs.png",ARENA SPORTS 8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31609/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://www.lyngsat.com/logo/tv/aa/arena-sport-9-rs.png",ARENA SPORT 9
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31610/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/23/Arena_Sport_1x2.png",ARENA SPORT 1x2
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31611/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/83/Arena_Esport_svg.svg",ARENA ESPORTS
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31597/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5b/Arena_Fight_svg.svg",ARENA FIGHT
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31598/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0d/Arena_Sport_Premium_1_2021.png",ARENA 1 PREMIUM
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31599/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/22/Arena_Premium_M2.png",ARENA M2 PREMIUM
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31600/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/9f/Arena_Sport_Premium_3_2021.png",ARENA 3 PREMIUM
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31601/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6f/Arena_Sport_4_Premium_%282025%29.png",ARENA 4 PREMIUM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c18b6aa739be4c0b774605fcfb5d6b68:e41c3a6f7532b2e3a828d9580124c89d
+https://webtvstream.bhtelecom.ba/hls15/as_premium4.mpd?n=browsernull-cdn.sam.net
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3c/Arena_Sport_5_Premium_%282025%29.png",ARENA 5 PREMIUM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c18b6aa739be4c0b774605fcfb5d6b68:e41c3a6f7532b2e3a828d9580124c89d
+https://webtvstream.bhtelecom.ba/hls15/as_premium5.mpd?n=browsernull-cdn.sam.net
+
+=========================================================================================================================
+
+=========================================================================================================================
 
 #EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.pinimg.com/736x/0e/96/3c/0e963cdb5e91944561a6ae37eace1f9c.jpg",Arena1 SK
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
@@ -6967,6 +7048,10 @@ https://webtvstream.bhtelecom.ba/hls15/as_premium5.mpd?n=browsernull-cdn.sam.net
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c18b6aa739be4c0b774605fcfb5d6b68:e41c3a6f7532b2e3a828d9580124c89d
 https://webtvstream.bhtelecom.ba/hls10/arena7.mpd?n=browsernull-cdn.sam.net
+
+=========================================================================================================================
+
+=========================================================================================================================
 
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -7076,16 +7161,28 @@ https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=wG
 
 =======SPORT KLUB==========
 
-#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/mqed821604073947.png" group-title="CHANNEL | SPORTS", SPORT KLUB 1 🇭🇷
-https://raw.githubusercontent.com/B-inal-123/s-eropa/inal-22/SportKlubSL1.m3u8
+=========================================================================================================================
 
-#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/axtu9e1604073980.png" group-title="CHANNEL | SPORTS", SPORT KLUB 2 🇭🇷
-https://raw.githubusercontent.com/B-inal-123/s-eropa/inal-22/SportKlubSL2.m3u8
 
-#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/0swmzk1604074014.png" group-title="CHANNEL | SPORTS", SPORT KLUB 3 🇭🇷
-https://raw.githubusercontent.com/B-inal-123/s-eropa/inal-22/SportKlubSL3.m3u8
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/K88c764w/sport-klub-rs-1.png",SPORT KLUB 1
+http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/551927.m3u8
 
-=================
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/wBt6ZDXh/sport-klub-rs-2.png",SPORT KLUB 2
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7270/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/hv0gTsB2/sport-klub-rs-3.png",SPORT KLUB 3
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7271/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/nh0mvrVb/ezgif-7abb19d513d36d57.png",SPORT KLUB 4
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7272/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/3wkj54P6/ezgif-75e131a68db3d7eb.png",SPORT KLUB 5
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7273/index.m3u8
+
+#EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://i.postimg.cc/Y2RvR2P2/ezgif-70222181a875ff65.png",SPORT KLUB 6
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/7274/index.m3u8
+
+=========================================================================================================================
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2bb7f4489e5f421eb0de90035cffb2bc:96b09b69c638dac184f42910e0095933
@@ -8862,7 +8959,7 @@ http://107.150.60.122/live/btv7.m3u8
 #EXTINF:-1 tvg-id="KidsTV.id@SD" group-title="KIDS" tvg-logo="https://www.visionplus.id/images/repository/868/576868-SQUARE-l.jpg",Kids TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/hapykids/index.m3u8
+https://dsgtq5sngxkde.cloudfront.net/kidstv/index.m3u8
 #EXTINF:-1 tvg-id="MoonbugKids.uk@SD" group-title="KIDS" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_moonbug%20kids.png",Moonbug
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
@@ -8887,20 +8984,31 @@ https://dsgtq5sngxkde.cloudfront.net/animax/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/dreamworks/index.m3u8
-#EXTINF:-1 tvg-id="MentariTV.id@SD" group-title="Kids" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_mentaritv.png",Mentari TV
+#EXTINF:-1 tvg-id="MentariTV.id@SD" group-title="KIDS" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_mentaritv.png",Mentari TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://bintangstreaming.my.id/000/vip.php/.mpd?id=8237&type=dash
-#EXTINF:-1 tvg-id="NickelodeonAsia.sg@SD" group-title="Kids" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_nick.png",Nickelodeon
+#EXTINF:-1 tvg-id="NickelodeonAsia.sg@SD" group-title="KIDS" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_nick.png",Nickelodeon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/nickelodeon/index.m3u8
 
+======================
+
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="KIDS" tvg-id="ANIPLUS HD.sg" tvg-url="https://www.bevy.be/bevyfiles/singaporepremium.xml" tvg-logo="https://i.ibb.co.com/q0xKr36/aniplus.png", ANIPLUS
+https://op-flashcon-digdayahd-1.dens.tv/h/h201/02.m3u8?app_type=web&userid=lite&chname=ANIPLUS
 
 ===================== END LIST =====================
 
 #EXTINF:-1 group-title="KIDS" tvg-id="ebskids.kr" tvg-logo="https://i.imgur.com/GgOj2Su.jpeg",EBS Kids
 #EXTVLCOPT:http-user-agent=MNCNow/6.33.3 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
 https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+
+#EXTINF:-1 group-title="KIDS" tvg-logo="https://i.postimg.cc/jjdjTVhY/disney-xd-us.png",DISNEY XD
+http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8
 
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://mrpw.ptmnc01.verspective.net/?deviceId=ZmFiYmFjZmQtYzYyZi0zMGQxLWIzZTctNWFiMzZjMDA1ZWZl
@@ -11467,6 +11575,194 @@ https://raw.githubusercontent.com/sinatra846/andrasinatra/refs/heads/main/The%20
 https://raw.githubusercontent.com/sinatra846/andrasinatra/refs/heads/main/R.L.%20Stine%E2%80%99s%20Pumpkinhead%20(2025).m3u8
 #EXTINF:-1 tvg-id="tloh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFPkI555LM6hmgJfdowq_peTt-nqqRXEYf72mnYbNbHg&s=10" group-title="VOD | KIDS ANIMATION",THE LEGEND OF HEI 2 (2025)
 https://raw.githubusercontent.com/sinatra846/andrasinatra/refs/heads/main/The%20Legend%20of%20Hei%202%20(2025).m3u8
+
+
+
+
+
+
+=========================================== CCTV INDO ===========================================
+#EXTINF:-1 group-logo="https://raw.githubusercontent.com/sinatra846/andrasinatra/refs/heads/main/WhatsApp%20Image%202026-04-29%20at%2006.41.09.jpeg?raw=true",CHANNEL | MALAYSIA
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/vdO7eGs.jpg" group-title="CCTV INDO", LAPANG GASIBU 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/DAHUA/GASIBU.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/qXY0yCL.jpg" group-title="CCTV INDO", LAPANG GASIBU 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/DAHUA/GASI.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/JxX6nus.jpg" group-title="CCTV INDO", LAPANG GASIBU 3 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/DAHUA/Surat.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/U6UJvm3.jpg" group-title="CCTV INDO", LAPANG GASIBU 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/DAHUA/Sura.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/xD5G6HK.jpg" group-title="CCTV INDO", JL.BRAGA 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/braga.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/wRi8nN3.jpg" group-title="CCTV INDO", JL.BRAGA 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/bragaa.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/2mCeiBh.jpg" group-title="CCTV INDO", JL.BRAGA 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/bragaaa.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/m2Zkzvp.jpg" group-title="CCTV INDO", JL.BRAGA 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/Nari.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/B5PT5Kv.jpg" group-title="CCTV INDO", JL.BRAGA 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/Nar.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/Wkj0L6q.jpg" group-title="CCTV INDO", JL.ASIA AFRIKA 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/asiaafrika.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/R7DqW7k.jpg" group-title="CCTV INDO", JL.ASIA AFRIKA 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/AsiaAfrikaSimpangBragatiga.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/FjvAMDm.jpg" group-title="CCTV INDO", JL.ASIA AFRIKA 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/AsiaAfrikaBRITowerdua.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/TjJMhCS.jpg" group-title="CCTV INDO", ALUN-ALUN BANDUNG 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/DAHUA/DepanTop.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/fQwVETT.jpg" group-title="CCTV INDO", ALUN-ALUN BANDUNG 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/ 
+https://pelindung.bandung.go.id:3443/video/DAHUA/ALUN.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/Mdd64aa.jpg" group-title="CCTV INDO", Jl.DIPATIUKUR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/Dipaunp.m3u8
+#https://pelindung.bandung.go.id:3443/video/DAHUA/GASI.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/JnxSRE7.jpg" group-title="CCTV INDO", SIMPANG DAGO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/DAHUA/DAG.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/RDFP7na.jpg" group-title="CCTV INDO", DAGO BAWAH
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/Dagcik.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/G7A4wQj.jpg" group-title="CCTV INDO", CIHAMPELAS PEREMPATAN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/DISHUB/spcihampelas.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/RgKgGe6.jpg" group-title="CCTV INDO", JL.CIHAMPELAS BAWAH
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/DAHUA/CIH.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/Fd2zTaF.jpg" group-title="CCTV INDO", TEGALEGA 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/DAHUA/TEGALEGA.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/9qUQFOK.jpg" group-title="CCTV INDO", TEGALEGA 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/DAHUA/TEGA.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/cYOJZum.jpg" group-title="CCTV INDO", TEGALEGA 3 PEREMPATAN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/DISHUB/sptegalega.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/BfGtPMQ.jpg" group-title="CCTV INDO", PASTEUR 1 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/DrDjunjunanBTC.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/Ih2fNUc.jpg" group-title="CCTV INDO", PASTEUR 2 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/DrDjunjunanBTCdua.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/NhbjQmM.jpg" group-title="CCTV INDO", TOL PASTEUR (EXIT)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/DISHUB/sppasteur.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/h8an32V.jpg" group-title="CCTV INDO", Jl.PASOEPATI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/DAHUA/PAST.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/3rwOtXn.jpg" group-title="CCTV INDO", Jl.SUKAJADI 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/sukajadisukagalihh.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/MA5HoA2.jpg" group-title="CCTV INDO", Jl.SUKAGALIH
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/sukajadisukagalih.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/qx9wCsX.jpg" group-title="CCTV INDO", DEPAN PVJ SUKAJADI 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/SukajadiPVJ.m3u8 
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/nWBOkAg.jpg" group-title="CCTV INDO", CEMARA PERTIGAAN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/Setiabbudibungur.m3u8 
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/bukTbqY.jpg" group-title="CCTV INDO", JL.RIAU PEREMPATAN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/ 
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/riausiter.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/f6XUO4J.jpg" group-title="CCTV INDO", JL.BANDA PEREMPATAN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/banda.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/hrFXSfx.jpg" group-title="CCTV INDO", CIBADUYUT PEREMPATAN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/DISHUB/spcibaduyut.m3u8
+ 
+#EXTINF:0 tvg-logo="https://i.imgur.com/KRIweVI.jpg" group-title="CCTV INDO", BUAH BATU PEREMPATAN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pelindung.bandung.go.id/
+https://pelindung.bandung.go.id:3443/video/DISHUB/spbuahbatu.m3u8
+
+
+
+
+
+
+
+
+
 
 
 
