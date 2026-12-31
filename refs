@@ -9197,6 +9197,25 @@ https://op-flashcon-digdayasd-1.dens.tv/h/h215/stream.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://op-flashcon-digdayasd-1.dens.tv/h/h215/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg" group-title="LIFESTYLE", BBC lifestyle (udp)
+http://202.169.224.203:8800/udp/239.9.1.31:1234
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg" group-title="LIFESTYLE", BBC eartt (udp)
+http://202.169.224.203:8800/udp/239.9.1.30:1234
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg" group-title="LIFESTYLE", HGTV (udp)
+http://202.169.224.203:8800/udp/239.9.1.3:1234
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg" group-title="LIFESTYLE", NHK world (udp)
+http://202.169.224.203:8800/udp/239.9.1.2:1234
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg" group-title="LIFESTYLE", TLC (udp)
+http://202.169.224.203:8800/udp/239.9.1.4:1234
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg" group-title="LIFESTYLE", Food network (udp)
+http://202.169.224.203:8800/udp/239.9.1.5:1234
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg" group-title="LIFESTYLE", Discovery (udp)
+http://202.169.224.203:8800/udp/239.9.1.6:1234
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg" group-title="LIFESTYLE", Animal Planet (udp)
+http://202.169.224.203:8800/udp/239.9.1.7:1234
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/N3HbgWQ/IMG-20220828-165715.jpg" group-title="LIFESTYLE",AFN
+http://202.169.224.203:8800/udp/239.9.1.5:1234
+
 #EXTINF:-1 tvg-id="" tvg-name="IDS: HGTV VIP" tvg-logo="https://i.imgur.com/J0qUa2G.jpeg" group-title="LIFESTYLE",HGTV INDO FOXF
 http://31.43.191.125:8080/VIP012161760275967100/195205e7df12/34357
 
@@ -9253,6 +9272,8 @@ https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/index.m3u8
 
 #EXTINF:-1 tvg-id="china-travel" tvg-logo="https://a.jsrdn.com/hls/23232/china-travel/poster_20251105_004701.jpg" group-title="LIFESTYLE",CHINA TRAVEL (FEED)
 https://amg01314-amg01314c7-distrotv-us-10219.playouts.now.amagi.tv/playlist/amg01314-cgtn-cgtnchinatravel-distrotvus/playlist.m3u8
+
+
 
 
 //========================================================================
