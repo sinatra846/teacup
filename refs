@@ -3257,64 +3257,45 @@ https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
 
 ========
 
-##EXTINF:-1 tvg-id="TransTV.id@SD" group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/pEDQ89y.png",╰┈➤2️⃣TRANS TV (XTR) 
+#EXTINF:-1 tvg-id="TransTV.id@SD" group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/pEDQ89y.png",╰┈➤2️⃣TRANS TV (⚡MG24) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_uakgnhip
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_uakgnhip
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_uakgnhip
 
-##EXTINF:-1 tvg-id="Trans7.id@SD" group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/bOSvPG1.png",╰┈➤2️⃣TRANS 7 (XTR)
+#EXTINF:-1 tvg-id="TransTV.id@SD" group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/pEDQ89y.png",╰┈➤1️TRANS TV (⚡MG24) 
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://vplus.dopaminetv.my.id/license?id=6
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+#https://d2xz2v5wuvgur6.cloudfront.net/out/v1/7a69cfc9e135493f87ac4efd63000429/index.mpd
+https://d2fju9wjtramfs.cloudfront.net/live/str0/transtv/dash/transtv.mpd
+
+#EXTINF:-1 tvg-id="Trans7.id@SD" group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/bOSvPG1.png",╰┈➤1️TRANS 7 (⚡MG24)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_a7dno7wk
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_a7dno7wk
+https://bintangstreaming.my.id/1maxstream1/stream1php/.mpd?id=0_a7dno7wk
+
+#EXTINF:-1 tvg-id="Trans7.id@SD" group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/bOSvPG1.png",╰┈➤2️⃣TRANS 7 (⚡MG24)
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://vplus.dopaminetv.my.id/license?id=7
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+#https://d2tjypxxy769fn.cloudfront.net/out/v1/0fd7b7d368bc44bc9b4dece20acc3e33/index.mpd
+https://d2fju9wjtramfs.cloudfront.net/live/str0/trans7/dash/trans7.mpd
+
+========
  
-#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.imgur.com/pEDQ89y.png",TRANS 7
+#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="",TRANS 7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnkVXeCd6S_Wt28LRiOkqhJE
 
-#EXTINF:-1 tvg-logo ="https://i.imgur.com/pEDQ89y.png" group-title="CHANNEL | INDONESIA", ID: Trans 7
+#EXTINF:-1 tvg-logo ="" group-title="CHANNEL | INDONESIA", ID: Trans 7
 http://aflaxtv.xyz:8080/F33848/cbd9779b/162502
 
-#EXTINF:-1 tvg-logo ="https://i.imgur.com/pEDQ89y.png" group-title="CHANNEL | INDONESIA", ID: Trans TV
+#EXTINF:-1 tvg-logo ="" group-title="CHANNEL | INDONESIA", ID: Trans TV
 http://aflaxtv.xyz:8080/F33848/cbd9779b/162503
-
-========
-
-#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.postimg.cc/qvRQ11Pv/trans-7-id.png",TRANS 7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=7type=license
-##https://d2tjypxxy769fn.cloudfront.net/out/v1/0fd7b7d368bc44bc9b4dece20acc3e33/index.mpd
-
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-origin=https://www.rctiplus.com
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=7
-https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=7
-
-========
-
-#EXTINF:-1 group-title="CHANNEL | INDONESIA" tvg-logo="https://i.postimg.cc/CMGv5BCF/trans-tv-id.png",TRANS TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=6type=license
-##https://d2xz2v5wuvgur6.cloudfront.net/out/v1/7a69cfc9e135493f87ac4efd63000429/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/CMGv5BCF/trans-tv-id.png",TRANS TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-origin=https://www.rctiplus.com
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=6
-https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=6
 
 ========
 
