@@ -12295,36 +12295,16 @@ https://cctv.pekanbaru.go.id/hls/cam-10.200.45.2/index.m3u8
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
 //========================================================================
 // LIVE | BADMINTON
 //========================================================================
 
 #EXTINF:-1 group-logo="https://raw.githubusercontent.com/sinatra846/andrasinatra/refs/heads/main/WhatsApp%20Image%202026-04-29%20at%2006.41.09.jpeg?raw=true",LIVE | BADMINTON 2026
 
-##EXTINF:-1 group-title="LIVE | BADMINTON" tvg-logo="https://i1.hoopchina.com.cn/editor/07eab34e97e144039962b875069564df_w_3200_h_1800_.jpeg?x-oss-process=image/resize,w_1000/format,png", 13:00 WIB CHINA BADMINTON SUPER LEAGUE 2026
+#EXTINF:-1 group-title="LIVE | BADMINTON" tvg-logo="https://i1.hoopchina.com.cn/editor/07eab34e97e144039962b875069564df_w_3200_h_1800_.jpeg?x-oss-process=image/resize,w_1000/format,png", 13:00 WIB CHINA BADMINTON SUPER LEAGUE 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel60/off-tvc?is_off_add=false
-https://live1.zelvarmediatransit.com/live/channel60/playlist.m3u8?wsSecret=dee8512c4e4846af159b9db0d0746d81&wsABSTime=1798309116
-
-##EXTINF:-1 group-title="LIVE | BADMINTON" tvg-logo="https://i1.hoopchina.com.cn/editor/07eab34e97e144039962b875069564df_w_3200_h_1800_.jpeg?x-oss-process=image/resize,w_1000/format,png", 13:00 WIB CHINA BADMINTON SUPER LEAGUE 2026
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel61/off-tvc?is_off_add=false
-https://live1.zelvarmediatransit.com/live/channel61/playlist.m3u8?wsSecret=3ee9d2eb0498c028d5a2735eaac5149a&wsABSTime=1798309533
-
-
-
+https://live1.zelvarmediatransit.com/live/channel60/playlist.m3u8?wsSecret=74271700a358e123d1f411a4afd9fed9&wsABSTime=1798917825
 
 
 
@@ -12351,57 +12331,72 @@ https://live1080.nyxelledgepipeline.com/live/channel16.m3u8
 <=================================== LIVE EVENT 1 ===================================>
 #EXTINF:-1 group-logo="https://github.com/sinatra846/iptv-assets-/blob/main/Black%20and%20Dark%20Space%20Photo%20YouTube%20Thumbnail_20260424_222744_0000.png?raw=true", LIVE EVENT
 
-#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 01/JANUARI/2027" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 19:30 WIB |MILLWALL VS WOLVERHAMPTON - EFL CHAMPIONSHIP|
+#EXTINF:-1 group-title="EVENT 02/JANUARI/2027" tvg-logo="https://i1.hoopchina.com.cn/editor/07eab34e97e144039962b875069564df_w_3200_h_1800_.jpeg?x-oss-process=image/resize,w_1000/format,png", 13:00 WIB CHINA BADMINTON SUPER LEAGUE 2026
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel15.m3u8
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel60/off-tvc?is_off_add=false
+https://live1.zelvarmediatransit.com/live/channel60/playlist.m3u8?wsSecret=74271700a358e123d1f411a4afd9fed9&wsABSTime=1798917825
 
-#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 01/JANUARI/2027" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 22:00 WIB |SOUTHAMPTON VS CARDIFF CITY - EFL CHAMPIONSHIP|
+===================================
+
+#EXTINF:-1 tvg-id="SERIE A ITALIA" group-title="EVENT 02/JANUARI/2027" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/67q3q21679951383.png",🔥18:30 WIB |CAGLIARI - GENOA - SERIE A ITALIA|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel12.m3u8
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-15/off-tvc?is_off_add=false
+https://live2.vortexstreamnodecdn.com/livecdn/channel-15.m3u8?auth_key=3000001798870822-0-0-2c0789df9fae7bc51813c9c55f23899f
 
-#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 01/JANUARI/2027" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 22:00 WIB |BRISTOL CITY VS WEST HAM - EFL CHAMPIONSHIP|
+#EXTINF:-1 tvg-id="SERIE A ITALIA" group-title="EVENT 02/JANUARI/2027" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/67q3q21679951383.png",🔥21:00 WIB |TORINO VS VENEZIA - SERIE A ITALIA|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel2.m3u8
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false
+https://live2.vortexstreamnodecdn.com/livecdn/channel-8.m3u8?auth_key=3000001798873400-0-0-84376815a00483875261a817388b689c
 
-#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 01/JANUARI/2027" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 22:00 WIB |WATFORD VS QPR - EFL CHAMPIONSHIP|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel19.m3u8
-
-#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 01/JANUARI/2027" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 22:00 WIB |SWANSEA CITY VS CHARLTON ATHLETIC - EFL CHAMPIONSHIP|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel3/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel3.m3u8
-
-#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 01/JANUARI/2027" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 22:00 WIB |DERBY COUNTY VS BLACKBURN ROVERS - EFL CHAMPIONSHIP|
+#EXTINF:-1 tvg-id="SERIE A ITALIA" group-title="EVENT 02/JANUARI/2027" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/67q3q21679951383.png",🔥21:00 WIB |FIORENTINA VS LAZIO - SERIE A ITALIA|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel22.m3u8
 
-#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 01/JANUARI/2027" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 22:00 WIB |WEST BROM VS STOKE CITY - EFL CHAMPIONSHIP|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false
-https://live1.zelvarmediatransit.com/live/channel14/playlist.m3u8?wsSecret=c07983d73173df3c1b868edc01bf709e&wsABSTime=1798839827
+===================================
 
-#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 01/JANUARI/2027" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 22:00 WIB |BIRMINGHAM CITY VS PORTSMOUTH - EFL CHAMPIONSHIP|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false
-https://live1.zelvarmediatransit.com/live/channel8/playlist.m3u8?wsSecret=ba31e7a3261286c55df7274aadc65347&wsABSTime=1798840412
+#EXTINF:-1 tvg-id="LALIGA" group-title="EVENT 02/JANUARI/2027" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png", 🔥22:15 WIB |LEVANTE VS VALENCIA CF - LALIGA|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false
+https://live1.zelvarmediatransit.com/live/channel3/playlist.m3u8?wsSecret=50d2621583a3ecf6a0bdede41e826e64&wsABSTime=1798917525
 
-#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 01/JANUARI/2027" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 22:00 WIB |MIDDLESBROUGH VS PRESTON NORTH - EFL CHAMPIONSHIP|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel20/off-tvc?is_off_add=false
-https://live1.zelvarmediatransit.com/live/channel20/playlist.m3u8?wsSecret=cfec217281530d90afc3781df19e04cc&wsABSTime=1798840549
+===================================
 
-#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 01/JANUARI/2027" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 22:00 WIB |WREXHAM VS BOLTON WANDERERS - EFL CHAMPIONSHIP|
+#EXTINF:-1 tvg-id="PL-PREMIER LEAGUE" group-title="EVENT 02/JANUARI/2027" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",🔥19:30 WIB |BRIGHTON VS MANCHESTER UNITED - PREMIER LEAGUE|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false
-https://live1.zelvarmediatransit.com/live/channel9/playlist.m3u8?wsSecret=ec3cc950c4280807db7cdfc0655d2c50&wsABSTime=1798840810
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001798871300-0-0-22244d69794f788d60f30539014a81bf
 
-#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 01/JANUARI/2027" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 22:00 WIB |NORWICH CITY VS LINCOLN CITY - EFL CHAMPIONSHIP|
+#EXTINF:-1 tvg-id="PL-PREMIER LEAGUE" group-title="EVENT 02/JANUARI/2027" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",🔥22:00 WIB |BRENTFORD VS CRYSTAL PALACE - PREMIER LEAGUE|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel6.m3u8
+
+#EXTINF:-1 tvg-id="PL-PREMIER LEAGUE" group-title="EVENT 02/JANUARI/2027" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",🔥22:00 WIB |NOTTINGHAM FOREST VS FULHAM - PREMIER LEAGUE|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false
+https://live2.vortexstreamnodecdn.com/livecdn/channel-19.m3u8?auth_key=3000001798872640-0-0-d72173e4c30ab878a672131ac88bc319
+
+#EXTINF:-1 tvg-id="PL-PREMIER LEAGUE" group-title="EVENT 02/JANUARI/2027" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",🔥22:00 WIB |ARSENAL VS IPSWICH TOWN - PREMIER LEAGUE|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="PL-PREMIER LEAGUE" group-title="EVENT 02/JANUARI/2027" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",🔥22:00 WIB |LIVERPOOL VS COVENTRY CITY - PREMIER LEAGUE|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false
+https://live2.vortexstreamnodecdn.com/livecdn/channel-5.m3u8?auth_key=3000001798872796-0-0-885b7f31d6f55a81907f771d03b6acdb
+
+#EXTINF:-1 tvg-id="PL-PREMIER LEAGUE" group-title="EVENT 02/JANUARI/2027" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",🔥22:00 WIB |SUNDERLAND VS HULL CITY - PREMIER LEAGUE|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false
+https://live2.vortexstreamnodecdn.com/livecdn/channel-11.m3u8?auth_key=3000001798872889-0-0-d76cc810be7cc27ca916edbb23e270b5
+
+===================================
+
+===================================
+
+##EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 01/JANUARI/2027" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 22:00 WIB |NORWICH CITY VS LINCOLN CITY - EFL CHAMPIONSHIP|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel24/off-tvc?is_off_add=false
 https://live1.zelvarmediatransit.com/live/channel24/playlist.m3u8?wsSecret=180df23b347c1410698712d65e56a632&wsABSTime=1798840917
@@ -12412,23 +12407,6 @@ https://live1.zelvarmediatransit.com/live/channel24/playlist.m3u8?wsSecret=180df
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel18.m3u8
-
-#EXTINF:-1 tvg-id="SAUDI PRO LEAGUE-VDOG A-RAP" group-title="EVENT 01/JANUARI/2027" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png", 🔥21:00 WIB |NEOM SC VS AL AHLI SC - LIGA PRO ARAB SAUDI|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel18.m3u8
-
-#EXTINF:-1 tvg-id="SAUDI PRO LEAGUE-VDOG A-RAP" group-title="EVENT 01/JANUARI/2027" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/w67i621701772123.png", 🔥23:30 WIB |AL NASSR VS AL HILAL - LIGA PRO ARAB SAUDI|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false
-https://live2.vortexstreamnodecdn.com/livecdn/channel-5.m3u8?auth_key=3000001798798274-0-0-e327f1752edf705b364570449851b6fc
-
-===================================
-
-##EXTINF:-1 tvg-id="AFC CHAMPIONS LEAGUE ELITE" group-title="EVENT 027/DESEMBER/2026" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gsbq4k1719686780.png", 23:00 WIB |AL NASSR VS AL-WASL SC|
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false
-https://live2.vortexstreamnodecdn.com/livecdn/channel-11.m3u8?auth_key=3000001798348485-0-0-63992aed2002b7477ad31a3bf35c3b35
 
 ===================================
 
@@ -12589,14 +12567,47 @@ https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
 <=================================== LIVE EVENT 2 ===================================>
 #EXTINF:-1 group-logo="https://github.com/sinatra846/iptv-assets-/blob/main/Black%20and%20Dark%20Space%20Photo%20YouTube%20Thumbnail_20260424_222744_0000.png?raw=true", LIVE EVENT
 
-#EXTINF:-1 tvg-id="EFL CHAMPIONSHIP INGGRIS" group-title="EVENT 02/JANUARI/2027" tvg-logo="https://assets.football-logos.cc/logos/england/1500x1500/efl-championship.c50fa46f.png", 00:30 WIB |BURNLEY VS SHEFFIELD UNITED - EFL CHAMPIONSHIP|
+#EXTINF:-1 tvg-id="SERIE A ITALIA" group-title="EVENT 03/JANUARI/2027" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/67q3q21679951383.png",🔥00:00 WIB |AS ROMA VS FROSINONE - SERIE A ITALIA|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel16/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel16.m3u8
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel13.m3u8
+
+#EXTINF:-1 tvg-id="SERIE A ITALIA" group-title="EVENT 03/JANUARI/2027" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/67q3q21679951383.png",🔥02:45 WIB |MONZA VS AC MILAN - SERIE A ITALIA|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false
+https://live2.vortexstreamnodecdn.com/livecdn/channel-5.m3u8?auth_key=3000001798873938-0-0-c858727140cb9b8416cc1ba658550d03
 
 ===================================
 
-#EXTINF:-1 tvg-id="PL-PREMIER LEAGUE" group-title="EVENT 02/JANUARI/2027" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",🔥03:00 WIB |LEEDS UNITED VS EVERTON - PREMIER LEAGUE|
+#EXTINF:-1 tvg-id="LALIGA" group-title="EVENT 03/JANUARI/2027" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",🔥00:30 WIB |REAL SOCIEDAD VS OSASUNA - LALIGA SPANYOL|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false
+https://live2.vortexstreamnodecdn.com/livecdn/channel-6.m3u8?auth_key=3000001798874392-0-0-1403dc6cb1a2ab40f797147eb230575d
+
+#EXTINF:-1 tvg-id="LALIGA" group-title="EVENT 03/JANUARI/2027" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",🔥03:00 WIB |ESPANYOL VS BARCELONA - LALIGA SPANYOL|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.m3u8?auth_key=3000001798874467-0-0-068568a86fdcb7093931014e97f80857
+
+===================================
+
+#EXTINF:-1 tvg-id="PL-PREMIER LEAGUE" group-title="EVENT 03/JANUARI/2027" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",🔥00:30 WIB |AFC BOURNEMOUTH VS ASTON VILLA - PREMIER LEAGUE|
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false
+https://live1.zelvarmediatransit.com/live/channel15/playlist.m3u8?wsSecret=3c9a9dfe9bcbd9aa017f301456912937&wsABSTime=1798916447
+
+
+
+
+
+
+
+
+
+
+
+
+##EXTINF:-1 tvg-id="PL-PREMIER LEAGUE" group-title="EVENT 02/JANUARI/2027" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",🔥03:00 WIB |LEEDS UNITED VS EVERTON - PREMIER LEAGUE|
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel1.m3u8
